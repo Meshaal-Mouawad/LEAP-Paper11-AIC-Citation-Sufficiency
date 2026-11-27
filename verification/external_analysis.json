@@ -1,0 +1,162 @@
+{
+  "proposals": 29,
+  "repositories": 3,
+  "patches": 249,
+  "proposal_keys": {
+    "model": {
+      "distinct_keys": 3,
+      "singleton_rows": 0,
+      "ambiguous_identity_groups": 3,
+      "mixed_answer_groups": 0,
+      "rows_in_mixed_answer_groups": 0,
+      "answer_determined_rows": null
+    },
+    "repo|model": {
+      "distinct_keys": 7,
+      "singleton_rows": 2,
+      "ambiguous_identity_groups": 5,
+      "mixed_answer_groups": 0,
+      "rows_in_mixed_answer_groups": 0,
+      "answer_determined_rows": null
+    },
+    "repo|base_sha|model": {
+      "distinct_keys": 23,
+      "singleton_rows": 19,
+      "ambiguous_identity_groups": 4,
+      "mixed_answer_groups": 0,
+      "rows_in_mixed_answer_groups": 0,
+      "answer_determined_rows": null
+    },
+    "repo|pr": {
+      "distinct_keys": 29,
+      "singleton_rows": 29,
+      "ambiguous_identity_groups": 0,
+      "mixed_answer_groups": 0,
+      "rows_in_mixed_answer_groups": 0,
+      "answer_determined_rows": null
+    }
+  },
+  "patch_keys": {
+    "repo|model|path": {
+      "distinct_keys": 64,
+      "singleton_rows": 19,
+      "ambiguous_identity_groups": 45,
+      "mixed_answer_groups": 0,
+      "rows_in_mixed_answer_groups": 0,
+      "answer_determined_rows": null
+    },
+    "repo|base_sha|model|path": {
+      "distinct_keys": 191,
+      "singleton_rows": 155,
+      "ambiguous_identity_groups": 36,
+      "mixed_answer_groups": 0,
+      "rows_in_mixed_answer_groups": 0,
+      "answer_determined_rows": null
+    },
+    "repo|pr|path": {
+      "distinct_keys": 249,
+      "singleton_rows": 249,
+      "ambiguous_identity_groups": 0,
+      "mixed_answer_groups": 0,
+      "rows_in_mixed_answer_groups": 0,
+      "answer_determined_rows": null
+    }
+  },
+  "common_sources": 75,
+  "common_source_observations": 225,
+  "source_state_without_snapshot": {
+    "distinct_keys": 75,
+    "singleton_rows": 0,
+    "ambiguous_identity_groups": 75,
+    "mixed_answer_groups": 2,
+    "rows_in_mixed_answer_groups": 6,
+    "answer_determined_rows": 219
+  },
+  "source_state_with_snapshot": {
+    "distinct_keys": 225,
+    "singleton_rows": 225,
+    "ambiguous_identity_groups": 0,
+    "mixed_answer_groups": 0,
+    "rows_in_mixed_answer_groups": 0,
+    "answer_determined_rows": 225
+  },
+  "source_union_observations": 270,
+  "union_presence_without_snapshot": {
+    "distinct_keys": 90,
+    "singleton_rows": 0,
+    "ambiguous_identity_groups": 90,
+    "mixed_answer_groups": 15,
+    "rows_in_mixed_answer_groups": 45,
+    "answer_determined_rows": 225
+  },
+  "union_state_without_snapshot": {
+    "distinct_keys": 90,
+    "singleton_rows": 0,
+    "ambiguous_identity_groups": 90,
+    "mixed_answer_groups": 17,
+    "rows_in_mixed_answer_groups": 51,
+    "answer_determined_rows": 219
+  },
+  "claim_state_without_snapshot": {
+    "distinct_keys": 8,
+    "singleton_rows": 0,
+    "ambiguous_identity_groups": 8,
+    "mixed_answer_groups": 0,
+    "rows_in_mixed_answer_groups": 0,
+    "answer_determined_rows": 24
+  },
+  "changed_common_sources": {
+    "https://noheton.org/f-ai2-r/prov/source/aiprov-schema-ttl": [
+      {
+        "source_uri": "https://noheton.org/f-ai2-r/prov/source/aiprov-schema-ttl",
+        "snapshot": "historical",
+        "graph_sha256": "ae25a6a197db6a791675376753c0bb29e3d3fecbc27e4360551b9b0cd0f88ae7",
+        "present": "1",
+        "state": "NO_STATE_RECORDED",
+        "explicit_state_uri": ""
+      },
+      {
+        "source_uri": "https://noheton.org/f-ai2-r/prov/source/aiprov-schema-ttl",
+        "snapshot": "git_017",
+        "graph_sha256": "9b0910cc4102fbd9bec71ece20d9406eabaebedef5c5edd8c5f0f42789175314",
+        "present": "1",
+        "state": "source-vendored",
+        "explicit_state_uri": "https://noheton.org/f-ai2-r/prov/verification/source-vendored"
+      },
+      {
+        "source_uri": "https://noheton.org/f-ai2-r/prov/source/aiprov-schema-ttl",
+        "snapshot": "git_018",
+        "graph_sha256": "e7fbb4a4f01451be5cdec756320a2bababd2ee67d22a1d5fbdf43516380bdba1",
+        "present": "1",
+        "state": "source-vendored",
+        "explicit_state_uri": "https://noheton.org/f-ai2-r/prov/verification/source-vendored"
+      }
+    ],
+    "https://noheton.org/f-ai2-r/prov/source/panel-2026-07-28-json": [
+      {
+        "source_uri": "https://noheton.org/f-ai2-r/prov/source/panel-2026-07-28-json",
+        "snapshot": "historical",
+        "graph_sha256": "ae25a6a197db6a791675376753c0bb29e3d3fecbc27e4360551b9b0cd0f88ae7",
+        "present": "1",
+        "state": "NO_STATE_RECORDED",
+        "explicit_state_uri": ""
+      },
+      {
+        "source_uri": "https://noheton.org/f-ai2-r/prov/source/panel-2026-07-28-json",
+        "snapshot": "git_017",
+        "graph_sha256": "9b0910cc4102fbd9bec71ece20d9406eabaebedef5c5edd8c5f0f42789175314",
+        "present": "1",
+        "state": "source-vendored",
+        "explicit_state_uri": "https://noheton.org/f-ai2-r/prov/verification/source-vendored"
+      },
+      {
+        "source_uri": "https://noheton.org/f-ai2-r/prov/source/panel-2026-07-28-json",
+        "snapshot": "git_018",
+        "graph_sha256": "e7fbb4a4f01451be5cdec756320a2bababd2ee67d22a1d5fbdf43516380bdba1",
+        "present": "1",
+        "state": "source-vendored",
+        "explicit_state_uri": "https://noheton.org/f-ai2-r/prov/verification/source-vendored"
+      }
+    ]
+  }
+}

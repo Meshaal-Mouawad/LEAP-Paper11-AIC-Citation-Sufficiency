@@ -1,0 +1,254 @@
+{
+  "profile": "LEAP-AIC/0.2",
+  "generations": [
+    {
+      "id": "urn:example:g1",
+      "access": "open",
+      "agent": "Fixture agent 1",
+      "provider": null,
+      "model": "Demonstration label",
+      "snapshot": null,
+      "basis": "reported"
+    },
+    {
+      "id": "urn:example:g2",
+      "access": "open",
+      "agent": "Fixture agent 2",
+      "provider": null,
+      "model": "Demonstration label",
+      "snapshot": null,
+      "basis": "reported"
+    },
+    {
+      "id": "urn:example:g3",
+      "access": "open",
+      "agent": "Fixture agent 3",
+      "provider": null,
+      "model": "Demonstration label",
+      "snapshot": null,
+      "basis": "reported"
+    },
+    {
+      "id": "urn:example:g4",
+      "access": "open",
+      "agent": "Fixture agent 4",
+      "provider": null,
+      "model": "Demonstration label",
+      "snapshot": null,
+      "basis": "reported"
+    }
+  ],
+  "versions": [
+    {
+      "id": "urn:example:v1",
+      "access": "open",
+      "generation": "urn:example:g1",
+      "creator": "Fixture creator 1",
+      "media_type": "text/plain; charset=UTF-8",
+      "digest": "sha256:920223a5a425bbb21b7c3aaa0ebffd3b837ce2c80d166d4899d95cf6983b75e3",
+      "bytes_b64": "SW50ZXJtZWRpYXRlIHNlbnRlbmNlLg==",
+      "dependencies": []
+    },
+    {
+      "id": "urn:example:v2",
+      "access": "open",
+      "generation": "urn:example:g2",
+      "creator": "Fixture creator 2",
+      "media_type": "text/plain; charset=UTF-8",
+      "digest": "sha256:920223a5a425bbb21b7c3aaa0ebffd3b837ce2c80d166d4899d95cf6983b75e3",
+      "bytes_b64": "SW50ZXJtZWRpYXRlIHNlbnRlbmNlLg==",
+      "dependencies": []
+    },
+    {
+      "id": "urn:example:v3",
+      "access": "open",
+      "generation": "urn:example:g3",
+      "creator": "Fixture creator 3",
+      "media_type": "text/plain; charset=UTF-8",
+      "digest": "sha256:e91e74e5bcebfe751ba806481824dfa3fa14ee39e25ca07b02a268e39decf0e5",
+      "bytes_b64": "Q29tYmluZWQgc2VudGVuY2Uu",
+      "dependencies": [
+        {
+          "version": "urn:example:v1",
+          "role": "material"
+        },
+        {
+          "version": "urn:example:v2",
+          "role": "material"
+        }
+      ]
+    },
+    {
+      "id": "urn:example:v4",
+      "access": "open",
+      "generation": "urn:example:g3",
+      "creator": "Fixture creator 4",
+      "media_type": "text/plain; charset=UTF-8",
+      "digest": "sha256:a8f2baa138f0ac439f77d1d0ff6ccdc75ee157174ebdfaa3edcf0824c42e3a35",
+      "bytes_b64": "RWRpdGVkIHNlbnRlbmNlLg==",
+      "dependencies": [
+        {
+          "version": "urn:example:v3",
+          "role": "material"
+        }
+      ]
+    },
+    {
+      "id": "urn:example:v5",
+      "access": "open",
+      "generation": "urn:example:g4",
+      "creator": "Fixture creator 5",
+      "media_type": "text/plain; charset=UTF-8",
+      "digest": "sha256:1e9e1491e758aba3d448cc896944ab33e4bf0f831939e9487e471276ed65091a",
+      "bytes_b64": "U2VwYXJhdGUgdGV4dC4=",
+      "dependencies": [
+        {
+          "version": "urn:example:v1",
+          "role": "context"
+        }
+      ]
+    },
+    {
+      "id": "urn:example:v6",
+      "access": "restricted",
+      "generation": "urn:example:g4",
+      "creator": "Fixture creator 6",
+      "media_type": "text/plain; charset=UTF-8",
+      "digest": "sha256:be286cc2bd3dd830aafbf6c230ea852d74185a0a2b6d1a306900832e02daedfe",
+      "bytes_b64": "UHJpdmF0ZSBmaXh0dXJlIHRleHQu",
+      "dependencies": []
+    },
+    {
+      "id": "urn:example:v7",
+      "access": "open",
+      "generation": "urn:example:g4",
+      "creator": "Fixture creator 7",
+      "media_type": "text/plain; charset=UTF-8",
+      "digest": "sha256:6946fd590174c75e316f42eceb48bf7271b6f7172b4793051cee87ee64dee977",
+      "bytes_b64": "UHVibGljLXJlcXVlc3RlZCBkZXNjZW5kYW50Lg==",
+      "dependencies": [
+        {
+          "version": "urn:example:v6",
+          "role": "material"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "urn:example:s1",
+      "access": "open",
+      "label": "Constructed source in fixture",
+      "locator": "urn:example:appendix"
+    },
+    {
+      "id": "urn:example:s2",
+      "access": "open",
+      "label": "Constructed assessment note",
+      "locator": "urn:example:verification"
+    }
+  ],
+  "works": [
+    {
+      "id": "urn:example:w1",
+      "access": "open",
+      "label": "Fixture paper 1, version 1",
+      "media_type": "text/plain",
+      "digest": "sha256:7229de658d614a3299f0e0fd2a046efafa9c905630b11298406cdb6e5fd668b9"
+    },
+    {
+      "id": "urn:example:w2",
+      "access": "open",
+      "label": "Fixture paper 2, version 1",
+      "media_type": "text/plain",
+      "digest": "sha256:31dbe3c2d99d143687c38f5934b6b07916a74445ec0b6789c97c356621cb2ddb"
+    }
+  ],
+  "uses": [
+    {
+      "id": "urn:example:u1",
+      "access": "open",
+      "work": "urn:example:w1",
+      "version": "urn:example:v4",
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "First passage."
+      },
+      "relation": "uses"
+    },
+    {
+      "id": "urn:example:u2",
+      "access": "open",
+      "work": "urn:example:w1",
+      "version": "urn:example:v1",
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "Second passage."
+      },
+      "relation": "uses"
+    },
+    {
+      "id": "urn:example:u3",
+      "access": "open",
+      "work": "urn:example:w1",
+      "version": "urn:example:v5",
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "Third passage."
+      },
+      "relation": "uses"
+    },
+    {
+      "id": "urn:example:u4",
+      "access": "open",
+      "work": "urn:example:w2",
+      "version": "urn:example:v2",
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "Fourth passage."
+      },
+      "relation": "uses"
+    },
+    {
+      "id": "urn:example:u5",
+      "access": "open",
+      "work": "urn:example:w2",
+      "version": "urn:example:v7",
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "Fifth passage."
+      },
+      "relation": "uses"
+    }
+  ],
+  "supports": [
+    {
+      "id": "urn:example:support1",
+      "access": "open",
+      "use": "urn:example:u1",
+      "source": "urn:example:s1",
+      "source_selector": "Table 1, row 2",
+      "basis": "asserted"
+    }
+  ],
+  "reviews": [
+    {
+      "id": "urn:example:r1",
+      "access": "open",
+      "use": "urn:example:u1",
+      "version": "urn:example:v3",
+      "assessor": "Fixture analyst",
+      "assessment": "supported",
+      "evidence": "urn:example:s2"
+    },
+    {
+      "id": "urn:example:r2",
+      "access": "open",
+      "use": "urn:example:u1",
+      "version": "urn:example:v4",
+      "assessor": "Fixture analyst",
+      "assessment": "challenged",
+      "evidence": "urn:example:s2"
+    }
+  ]
+}

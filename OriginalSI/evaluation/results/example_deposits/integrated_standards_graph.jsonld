@@ -1,0 +1,612 @@
+[
+  {
+    "@id": "https://example.org/aic-benchmark/access/open",
+    "@type": [
+      "http://purl.org/dc/terms/RightsStatement"
+    ]
+  },
+  {
+    "@id": "https://example.org/aic-benchmark/access/restricted",
+    "@type": [
+      "http://purl.org/dc/terms/RightsStatement"
+    ]
+  },
+  {
+    "@id": "https://example.org/aic-benchmark/assessment/rev-1",
+    "@type": [
+      "http://www.w3.org/ns/prov#Activity"
+    ],
+    "http://www.w3.org/ns/prov#used": [
+      {
+        "@id": "https://example.org/aic-benchmark/v-a"
+      }
+    ]
+  },
+  {
+    "@id": "https://example.org/aic-benchmark/assessment/rev-2",
+    "@type": [
+      "http://www.w3.org/ns/prov#Activity"
+    ],
+    "http://www.w3.org/ns/prov#used": [
+      {
+        "@id": "https://example.org/aic-benchmark/v-twin"
+      }
+    ]
+  },
+  {
+    "@id": "https://example.org/aic-benchmark/g-a",
+    "@type": [
+      "http://www.w3.org/ns/prov#Activity"
+    ],
+    "http://www.w3.org/ns/prov#wasAssociatedWith": [
+      {
+        "@id": "https://example.org/aic-benchmark/model-m"
+      }
+    ]
+  },
+  {
+    "@id": "https://example.org/aic-benchmark/g-left",
+    "@type": [
+      "http://www.w3.org/ns/prov#Activity"
+    ],
+    "http://www.w3.org/ns/prov#wasAssociatedWith": [
+      {
+        "@id": "https://example.org/aic-benchmark/model-m"
+      }
+    ]
+  },
+  {
+    "@id": "https://example.org/aic-benchmark/g-right",
+    "@type": [
+      "http://www.w3.org/ns/prov#Activity"
+    ],
+    "http://www.w3.org/ns/prov#wasAssociatedWith": [
+      {
+        "@id": "https://example.org/aic-benchmark/model-m"
+      }
+    ]
+  },
+  {
+    "@id": "https://example.org/aic-benchmark/g-tip",
+    "@type": [
+      "http://www.w3.org/ns/prov#Activity"
+    ],
+    "http://www.w3.org/ns/prov#wasAssociatedWith": [
+      {
+        "@id": "https://example.org/aic-benchmark/model-m"
+      }
+    ]
+  },
+  {
+    "@id": "https://example.org/aic-benchmark/g-twin",
+    "@type": [
+      "http://www.w3.org/ns/prov#Activity"
+    ],
+    "http://www.w3.org/ns/prov#wasAssociatedWith": [
+      {
+        "@id": "https://example.org/aic-benchmark/model-m"
+      }
+    ]
+  },
+  {
+    "@id": "https://example.org/aic-benchmark/incorporation/1",
+    "@type": [
+      "http://www.w3.org/ns/oa#Annotation"
+    ],
+    "http://www.w3.org/ns/oa#hasBody": [
+      {
+        "@id": "https://example.org/aic-benchmark/v-a"
+      }
+    ],
+    "http://www.w3.org/ns/oa#hasTarget": [
+      {
+        "@id": "https://example.org/aic-benchmark/paper-A/v1#p1"
+      }
+    ],
+    "http://www.w3.org/ns/oa#motivatedBy": [
+      {
+        "@id": "http://www.w3.org/ns/oa#linking"
+      }
+    ]
+  },
+  {
+    "@id": "https://example.org/aic-benchmark/incorporation/2",
+    "@type": [
+      "http://www.w3.org/ns/oa#Annotation"
+    ],
+    "http://www.w3.org/ns/oa#hasBody": [
+      {
+        "@id": "https://example.org/aic-benchmark/v-twin"
+      }
+    ],
+    "http://www.w3.org/ns/oa#hasTarget": [
+      {
+        "@id": "https://example.org/aic-benchmark/paper-A/v1#p2"
+      }
+    ],
+    "http://www.w3.org/ns/oa#motivatedBy": [
+      {
+        "@id": "http://www.w3.org/ns/oa#linking"
+      }
+    ]
+  },
+  {
+    "@id": "https://example.org/aic-benchmark/incorporation/3",
+    "@type": [
+      "http://www.w3.org/ns/oa#Annotation"
+    ],
+    "http://www.w3.org/ns/oa#hasBody": [
+      {
+        "@id": "https://example.org/aic-benchmark/v-twin"
+      }
+    ],
+    "http://www.w3.org/ns/oa#hasTarget": [
+      {
+        "@id": "https://example.org/aic-benchmark/paper-A/v2#p1"
+      }
+    ],
+    "http://www.w3.org/ns/oa#motivatedBy": [
+      {
+        "@id": "http://www.w3.org/ns/oa#linking"
+      }
+    ]
+  },
+  {
+    "@id": "https://example.org/aic-benchmark/incorporation/4",
+    "@type": [
+      "http://www.w3.org/ns/oa#Annotation"
+    ],
+    "http://www.w3.org/ns/oa#hasBody": [
+      {
+        "@id": "https://example.org/aic-benchmark/v-left"
+      }
+    ],
+    "http://www.w3.org/ns/oa#hasTarget": [
+      {
+        "@id": "https://example.org/aic-benchmark/paper-B/v1#fig1"
+      }
+    ],
+    "http://www.w3.org/ns/oa#motivatedBy": [
+      {
+        "@id": "http://www.w3.org/ns/oa#linking"
+      }
+    ]
+  },
+  {
+    "@id": "https://example.org/aic-benchmark/incorporation/5",
+    "@type": [
+      "http://www.w3.org/ns/oa#Annotation"
+    ],
+    "http://www.w3.org/ns/oa#hasBody": [
+      {
+        "@id": "https://example.org/aic-benchmark/v-right"
+      }
+    ],
+    "http://www.w3.org/ns/oa#hasTarget": [
+      {
+        "@id": "https://example.org/aic-benchmark/paper-B/v1#methods"
+      }
+    ],
+    "http://www.w3.org/ns/oa#motivatedBy": [
+      {
+        "@id": "http://www.w3.org/ns/oa#linking"
+      }
+    ]
+  },
+  {
+    "@id": "https://example.org/aic-benchmark/incorporation/6",
+    "@type": [
+      "http://www.w3.org/ns/oa#Annotation"
+    ],
+    "http://www.w3.org/ns/oa#hasBody": [
+      {
+        "@id": "https://example.org/aic-benchmark/v-tip"
+      }
+    ],
+    "http://www.w3.org/ns/oa#hasTarget": [
+      {
+        "@id": "https://example.org/aic-benchmark/paper-C/v1#s2"
+      }
+    ],
+    "http://www.w3.org/ns/oa#motivatedBy": [
+      {
+        "@id": "http://www.w3.org/ns/oa#linking"
+      }
+    ]
+  },
+  {
+    "@id": "https://example.org/aic-benchmark/model-m",
+    "@type": [
+      "http://www.w3.org/ns/prov#SoftwareAgent"
+    ]
+  },
+  {
+    "@id": "https://example.org/aic-benchmark/paper-A/v1#p1",
+    "http://purl.org/spar/cito/citesAsEvidence": [
+      {
+        "@id": "https://example.org/aic-benchmark/study-X/v1#table1"
+      }
+    ]
+  },
+  {
+    "@id": "https://example.org/aic-benchmark/paper-A/v1#p2",
+    "http://purl.org/spar/cito/citesAsEvidence": [
+      {
+        "@id": "https://example.org/aic-benchmark/study-Y/v1#table2"
+      }
+    ]
+  },
+  {
+    "@id": "https://example.org/aic-benchmark/paper-A/v2#p1",
+    "http://purl.org/spar/cito/citesAsEvidence": [
+      {
+        "@id": "https://example.org/aic-benchmark/study-Y/v1#table2"
+      }
+    ]
+  },
+  {
+    "@id": "https://example.org/aic-benchmark/production/v-a",
+    "@type": [
+      "http://www.w3.org/ns/prov#Activity"
+    ],
+    "http://purl.org/dc/terms/isPartOf": [
+      {
+        "@id": "https://example.org/aic-benchmark/g-a"
+      }
+    ]
+  },
+  {
+    "@id": "https://example.org/aic-benchmark/production/v-left",
+    "@type": [
+      "http://www.w3.org/ns/prov#Activity"
+    ],
+    "http://purl.org/dc/terms/isPartOf": [
+      {
+        "@id": "https://example.org/aic-benchmark/g-left"
+      }
+    ],
+    "http://www.w3.org/ns/prov#qualifiedUsage": [
+      {
+        "@id": "https://example.org/aic-benchmark/qualified-usage/v-left/v-a"
+      },
+      {
+        "@id": "https://example.org/aic-benchmark/qualified-usage/v-left/v-twin"
+      }
+    ],
+    "http://www.w3.org/ns/prov#used": [
+      {
+        "@id": "https://example.org/aic-benchmark/v-a"
+      },
+      {
+        "@id": "https://example.org/aic-benchmark/v-twin"
+      }
+    ]
+  },
+  {
+    "@id": "https://example.org/aic-benchmark/production/v-right",
+    "@type": [
+      "http://www.w3.org/ns/prov#Activity"
+    ],
+    "http://purl.org/dc/terms/isPartOf": [
+      {
+        "@id": "https://example.org/aic-benchmark/g-right"
+      }
+    ],
+    "http://www.w3.org/ns/prov#qualifiedUsage": [
+      {
+        "@id": "https://example.org/aic-benchmark/qualified-usage/v-right/v-a"
+      },
+      {
+        "@id": "https://example.org/aic-benchmark/qualified-usage/v-right/v-twin"
+      }
+    ],
+    "http://www.w3.org/ns/prov#used": [
+      {
+        "@id": "https://example.org/aic-benchmark/v-a"
+      },
+      {
+        "@id": "https://example.org/aic-benchmark/v-twin"
+      }
+    ]
+  },
+  {
+    "@id": "https://example.org/aic-benchmark/production/v-tip",
+    "@type": [
+      "http://www.w3.org/ns/prov#Activity"
+    ],
+    "http://purl.org/dc/terms/isPartOf": [
+      {
+        "@id": "https://example.org/aic-benchmark/g-tip"
+      }
+    ],
+    "http://www.w3.org/ns/prov#qualifiedUsage": [
+      {
+        "@id": "https://example.org/aic-benchmark/qualified-usage/v-tip/v-left"
+      },
+      {
+        "@id": "https://example.org/aic-benchmark/qualified-usage/v-tip/v-right"
+      }
+    ],
+    "http://www.w3.org/ns/prov#used": [
+      {
+        "@id": "https://example.org/aic-benchmark/v-left"
+      },
+      {
+        "@id": "https://example.org/aic-benchmark/v-right"
+      }
+    ]
+  },
+  {
+    "@id": "https://example.org/aic-benchmark/production/v-twin",
+    "@type": [
+      "http://www.w3.org/ns/prov#Activity"
+    ],
+    "http://purl.org/dc/terms/isPartOf": [
+      {
+        "@id": "https://example.org/aic-benchmark/g-twin"
+      }
+    ]
+  },
+  {
+    "@id": "https://example.org/aic-benchmark/qualified-usage/v-left/v-a",
+    "@type": [
+      "http://www.w3.org/ns/prov#Usage"
+    ],
+    "http://www.w3.org/ns/prov#entity": [
+      {
+        "@id": "https://example.org/aic-benchmark/v-a"
+      }
+    ],
+    "http://www.w3.org/ns/prov#hadRole": [
+      {
+        "@id": "https://example.org/aic-benchmark/role/material"
+      }
+    ]
+  },
+  {
+    "@id": "https://example.org/aic-benchmark/qualified-usage/v-left/v-twin",
+    "@type": [
+      "http://www.w3.org/ns/prov#Usage"
+    ],
+    "http://www.w3.org/ns/prov#entity": [
+      {
+        "@id": "https://example.org/aic-benchmark/v-twin"
+      }
+    ],
+    "http://www.w3.org/ns/prov#hadRole": [
+      {
+        "@id": "https://example.org/aic-benchmark/role/context"
+      }
+    ]
+  },
+  {
+    "@id": "https://example.org/aic-benchmark/qualified-usage/v-right/v-a",
+    "@type": [
+      "http://www.w3.org/ns/prov#Usage"
+    ],
+    "http://www.w3.org/ns/prov#entity": [
+      {
+        "@id": "https://example.org/aic-benchmark/v-a"
+      }
+    ],
+    "http://www.w3.org/ns/prov#hadRole": [
+      {
+        "@id": "https://example.org/aic-benchmark/role/context"
+      }
+    ]
+  },
+  {
+    "@id": "https://example.org/aic-benchmark/qualified-usage/v-right/v-twin",
+    "@type": [
+      "http://www.w3.org/ns/prov#Usage"
+    ],
+    "http://www.w3.org/ns/prov#entity": [
+      {
+        "@id": "https://example.org/aic-benchmark/v-twin"
+      }
+    ],
+    "http://www.w3.org/ns/prov#hadRole": [
+      {
+        "@id": "https://example.org/aic-benchmark/role/material"
+      }
+    ]
+  },
+  {
+    "@id": "https://example.org/aic-benchmark/qualified-usage/v-tip/v-left",
+    "@type": [
+      "http://www.w3.org/ns/prov#Usage"
+    ],
+    "http://www.w3.org/ns/prov#entity": [
+      {
+        "@id": "https://example.org/aic-benchmark/v-left"
+      }
+    ],
+    "http://www.w3.org/ns/prov#hadRole": [
+      {
+        "@id": "https://example.org/aic-benchmark/role/material"
+      }
+    ]
+  },
+  {
+    "@id": "https://example.org/aic-benchmark/qualified-usage/v-tip/v-right",
+    "@type": [
+      "http://www.w3.org/ns/prov#Usage"
+    ],
+    "http://www.w3.org/ns/prov#entity": [
+      {
+        "@id": "https://example.org/aic-benchmark/v-right"
+      }
+    ],
+    "http://www.w3.org/ns/prov#hadRole": [
+      {
+        "@id": "https://example.org/aic-benchmark/role/context"
+      }
+    ]
+  },
+  {
+    "@id": "https://example.org/aic-benchmark/rev-1",
+    "@type": [
+      "http://www.w3.org/ns/oa#Annotation"
+    ],
+    "http://www.w3.org/ns/oa#hasBody": [
+      {
+        "@id": "https://example.org/aic-benchmark/decision/supported"
+      }
+    ],
+    "http://www.w3.org/ns/oa#hasTarget": [
+      {
+        "@id": "https://example.org/aic-benchmark/paper-A/v1#p1"
+      }
+    ],
+    "http://www.w3.org/ns/oa#motivatedBy": [
+      {
+        "@id": "http://www.w3.org/ns/oa#assessing"
+      }
+    ],
+    "http://www.w3.org/ns/prov#wasGeneratedBy": [
+      {
+        "@id": "https://example.org/aic-benchmark/assessment/rev-1"
+      }
+    ]
+  },
+  {
+    "@id": "https://example.org/aic-benchmark/rev-2",
+    "@type": [
+      "http://www.w3.org/ns/oa#Annotation"
+    ],
+    "http://www.w3.org/ns/oa#hasBody": [
+      {
+        "@id": "https://example.org/aic-benchmark/decision/challenged"
+      }
+    ],
+    "http://www.w3.org/ns/oa#hasTarget": [
+      {
+        "@id": "https://example.org/aic-benchmark/paper-A/v1#p1"
+      }
+    ],
+    "http://www.w3.org/ns/oa#motivatedBy": [
+      {
+        "@id": "http://www.w3.org/ns/oa#assessing"
+      }
+    ],
+    "http://www.w3.org/ns/prov#wasGeneratedBy": [
+      {
+        "@id": "https://example.org/aic-benchmark/assessment/rev-2"
+      }
+    ]
+  },
+  {
+    "@id": "https://example.org/aic-benchmark/role/context",
+    "@type": [
+      "http://www.w3.org/ns/prov#Role"
+    ]
+  },
+  {
+    "@id": "https://example.org/aic-benchmark/role/material",
+    "@type": [
+      "http://www.w3.org/ns/prov#Role"
+    ]
+  },
+  {
+    "@id": "https://example.org/aic-benchmark/study-X/v1#table1",
+    "@type": [
+      "http://www.w3.org/ns/prov#Entity"
+    ],
+    "http://purl.org/dc/terms/accessRights": [
+      {
+        "@id": "https://example.org/aic-benchmark/access/open"
+      }
+    ]
+  },
+  {
+    "@id": "https://example.org/aic-benchmark/study-Y/v1#table2",
+    "@type": [
+      "http://www.w3.org/ns/prov#Entity"
+    ],
+    "http://purl.org/dc/terms/accessRights": [
+      {
+        "@id": "https://example.org/aic-benchmark/access/restricted"
+      }
+    ]
+  },
+  {
+    "@id": "https://example.org/aic-benchmark/v-a",
+    "@type": [
+      "http://www.w3.org/ns/prov#Entity"
+    ],
+    "http://www.w3.org/ns/prov#value": [
+      {
+        "@value": "Coefficient 0.40.\n"
+      }
+    ],
+    "http://www.w3.org/ns/prov#wasGeneratedBy": [
+      {
+        "@id": "https://example.org/aic-benchmark/production/v-a"
+      }
+    ]
+  },
+  {
+    "@id": "https://example.org/aic-benchmark/v-left",
+    "@type": [
+      "http://www.w3.org/ns/prov#Entity"
+    ],
+    "http://www.w3.org/ns/prov#value": [
+      {
+        "@value": "Figure caption.\n"
+      }
+    ],
+    "http://www.w3.org/ns/prov#wasGeneratedBy": [
+      {
+        "@id": "https://example.org/aic-benchmark/production/v-left"
+      }
+    ]
+  },
+  {
+    "@id": "https://example.org/aic-benchmark/v-right",
+    "@type": [
+      "http://www.w3.org/ns/prov#Entity"
+    ],
+    "http://www.w3.org/ns/prov#value": [
+      {
+        "@value": "Method note.\n"
+      }
+    ],
+    "http://www.w3.org/ns/prov#wasGeneratedBy": [
+      {
+        "@id": "https://example.org/aic-benchmark/production/v-right"
+      }
+    ]
+  },
+  {
+    "@id": "https://example.org/aic-benchmark/v-tip",
+    "@type": [
+      "http://www.w3.org/ns/prov#Entity"
+    ],
+    "http://www.w3.org/ns/prov#value": [
+      {
+        "@value": "Derived summary.\n"
+      }
+    ],
+    "http://www.w3.org/ns/prov#wasGeneratedBy": [
+      {
+        "@id": "https://example.org/aic-benchmark/production/v-tip"
+      }
+    ]
+  },
+  {
+    "@id": "https://example.org/aic-benchmark/v-twin",
+    "@type": [
+      "http://www.w3.org/ns/prov#Entity"
+    ],
+    "http://www.w3.org/ns/prov#value": [
+      {
+        "@value": "Coefficient 0.40.\n"
+      }
+    ],
+    "http://www.w3.org/ns/prov#wasGeneratedBy": [
+      {
+        "@id": "https://example.org/aic-benchmark/production/v-twin"
+      }
+    ]
+  }
+]

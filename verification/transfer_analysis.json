@@ -1,0 +1,371 @@
+{
+  "histories": 512,
+  "development": 64,
+  "held_out": 448,
+  "tasks": 3584,
+  "semantic_replay_answers": 4096,
+  "failed_profiles": [
+    "generation",
+    "review",
+    "correction",
+    "model_at_use"
+  ],
+  "queries": {
+    "generation": {
+      "fields": [],
+      "development": {
+        "safe": 64,
+        "ambiguous": 0,
+        "witness": null
+      },
+      "held_out": {
+        "safe": 0,
+        "ambiguous": 448,
+        "witness": [
+          {
+            "world": "000000100",
+            "answer": 0
+          },
+          {
+            "world": "010000000",
+            "answer": 1
+          }
+        ]
+      },
+      "lookup": {
+        "exact": 192,
+        "wrong": 256
+      },
+      "wrong_examples": [
+        {
+          "world": "010000000",
+          "predicted": 0,
+          "actual": 1
+        },
+        {
+          "world": "010000001",
+          "predicted": 0,
+          "actual": 1
+        }
+      ],
+      "repairs": [
+        [
+          "anchor_map",
+          "generation_map"
+        ]
+      ],
+      "repaired": [
+        {
+          "safe": 512,
+          "ambiguous": 0,
+          "witness": null
+        }
+      ]
+    },
+    "adopted": {
+      "fields": [
+        "anchor_map"
+      ],
+      "development": {
+        "safe": 64,
+        "ambiguous": 0,
+        "witness": null
+      },
+      "held_out": {
+        "safe": 448,
+        "ambiguous": 0,
+        "witness": null
+      },
+      "lookup": {
+        "exact": 448
+      },
+      "wrong_examples": [],
+      "repairs": [
+        []
+      ],
+      "repaired": [
+        {
+          "safe": 512,
+          "ambiguous": 0,
+          "witness": null
+        }
+      ]
+    },
+    "evidence": {
+      "fields": [
+        "passage_evidence"
+      ],
+      "development": {
+        "safe": 64,
+        "ambiguous": 0,
+        "witness": null
+      },
+      "held_out": {
+        "safe": 448,
+        "ambiguous": 0,
+        "witness": null
+      },
+      "lookup": {
+        "exact": 448
+      },
+      "wrong_examples": [],
+      "repairs": [
+        []
+      ],
+      "repaired": [
+        {
+          "safe": 512,
+          "ambiguous": 0,
+          "witness": null
+        }
+      ]
+    },
+    "review": {
+      "fields": [
+        "anchor_map"
+      ],
+      "development": {
+        "safe": 64,
+        "ambiguous": 0,
+        "witness": null
+      },
+      "held_out": {
+        "safe": 0,
+        "ambiguous": 448,
+        "witness": [
+          {
+            "world": "000000100",
+            "answer": "supported"
+          },
+          {
+            "world": "000001000",
+            "answer": "challenged"
+          }
+        ]
+      },
+      "lookup": {
+        "exact": 192,
+        "wrong": 256
+      },
+      "wrong_examples": [
+        {
+          "world": "000001000",
+          "predicted": "supported",
+          "actual": "challenged"
+        },
+        {
+          "world": "000001001",
+          "predicted": "supported",
+          "actual": "challenged"
+        }
+      ],
+      "repairs": [
+        [
+          "review_scope",
+          "review_decision"
+        ]
+      ],
+      "repaired": [
+        {
+          "safe": 512,
+          "ambiguous": 0,
+          "witness": null
+        }
+      ]
+    },
+    "correction": {
+      "fields": [
+        "anchor_map",
+        "passage_evidence"
+      ],
+      "development": {
+        "safe": 64,
+        "ambiguous": 0,
+        "witness": null
+      },
+      "held_out": {
+        "safe": 0,
+        "ambiguous": 448,
+        "witness": [
+          {
+            "world": "000000100",
+            "answer": [
+              "P",
+              "P3"
+            ]
+          },
+          {
+            "world": "000001000",
+            "answer": [
+              "P",
+              "P2",
+              "P3"
+            ]
+          }
+        ]
+      },
+      "lookup": {
+        "wrong": 256,
+        "exact": 192
+      },
+      "wrong_examples": [
+        {
+          "world": "000000100",
+          "predicted": [
+            "P",
+            "P2",
+            "P3"
+          ],
+          "actual": [
+            "P",
+            "P3"
+          ]
+        },
+        {
+          "world": "000000101",
+          "predicted": [
+            "P",
+            "P2",
+            "P3"
+          ],
+          "actual": [
+            "P",
+            "P3"
+          ]
+        }
+      ],
+      "repairs": [
+        [
+          "material_roles"
+        ]
+      ],
+      "repaired": [
+        {
+          "safe": 512,
+          "ambiguous": 0,
+          "witness": null
+        }
+      ]
+    },
+    "model_at_use": {
+      "fields": [],
+      "development": {
+        "safe": 64,
+        "ambiguous": 0,
+        "witness": null
+      },
+      "held_out": {
+        "safe": 0,
+        "ambiguous": 448,
+        "witness": [
+          {
+            "world": "000000100",
+            "answer": "model-A"
+          },
+          {
+            "world": "011000000",
+            "answer": "model-B"
+          }
+        ]
+      },
+      "lookup": {
+        "exact": 320,
+        "wrong": 128
+      },
+      "wrong_examples": [
+        {
+          "world": "011000000",
+          "predicted": "model-A",
+          "actual": "model-B"
+        },
+        {
+          "world": "011000001",
+          "predicted": "model-A",
+          "actual": "model-B"
+        }
+      ],
+      "repairs": [
+        [
+          "anchor_map",
+          "generation_map",
+          "model_map"
+        ],
+        [
+          "anchor_map",
+          "generation_map",
+          "declared_models"
+        ]
+      ],
+      "repaired": [
+        {
+          "safe": 512,
+          "ambiguous": 0,
+          "witness": null
+        },
+        {
+          "safe": 512,
+          "ambiguous": 0,
+          "witness": null
+        }
+      ]
+    },
+    "fixity": {
+      "fields": [
+        "payload_bytes"
+      ],
+      "development": {
+        "safe": 64,
+        "ambiguous": 0,
+        "witness": null
+      },
+      "held_out": {
+        "safe": 448,
+        "ambiguous": 0,
+        "witness": null
+      },
+      "lookup": {
+        "exact": 448
+      },
+      "wrong_examples": [],
+      "repairs": [
+        []
+      ],
+      "repaired": [
+        {
+          "safe": 512,
+          "ambiguous": 0,
+          "witness": null
+        }
+      ]
+    },
+    "access": {
+      "fields": [
+        "access_catalog"
+      ],
+      "development": {
+        "safe": 64,
+        "ambiguous": 0,
+        "witness": null
+      },
+      "held_out": {
+        "safe": 448,
+        "ambiguous": 0,
+        "witness": null
+      },
+      "lookup": {
+        "exact": 448
+      },
+      "wrong_examples": [],
+      "repairs": [
+        []
+      ],
+      "repaired": [
+        {
+          "safe": 512,
+          "ambiguous": 0,
+          "witness": null
+        }
+      ]
+    }
+  }
+}

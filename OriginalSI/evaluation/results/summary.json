@@ -1,0 +1,142 @@
+{
+  "corrections": {
+    "assignments": 64,
+    "best_fixed_answer_count_by_seed": {
+      "v-a": 16,
+      "v-twin": 16
+    },
+    "candidate_set_metrics": {
+      "All parents": {
+        "exact": 24,
+        "fn": 0,
+        "fp": 200,
+        "tp": 376
+      },
+      "Graph": {
+        "exact": 128,
+        "fn": 0,
+        "fp": 0,
+        "tp": 376
+      },
+      "Register": {
+        "exact": 128,
+        "fn": 0,
+        "fp": 0,
+        "tp": 376
+      }
+    },
+    "distinct_answer_sets_by_seed": {
+      "v-a": 7,
+      "v-twin": 7
+    },
+    "distinct_archive_bytes": 1,
+    "distinct_graph_bytes": 64,
+    "distinct_register_bytes": 64,
+    "queries": 128,
+    "seed_queries_per_assignment": 2
+  },
+  "paired": {
+    "Declaration": {
+      "abstentions": 14,
+      "colliding_pairs": 7,
+      "exact": 2,
+      "forced_choice_upper_bound": 9,
+      "pairs": 8,
+      "tasks": 16,
+      "wrong": 0
+    },
+    "Integrated standards graph": {
+      "abstentions": 0,
+      "colliding_pairs": 0,
+      "exact": 16,
+      "forced_choice_upper_bound": 16,
+      "pairs": 8,
+      "tasks": 16,
+      "wrong": 0
+    },
+    "LEAP-AIC register": {
+      "abstentions": 0,
+      "colliding_pairs": 0,
+      "exact": 16,
+      "forced_choice_upper_bound": 16,
+      "pairs": 8,
+      "tasks": 16,
+      "wrong": 0
+    },
+    "Linked archive": {
+      "abstentions": 6,
+      "colliding_pairs": 3,
+      "exact": 10,
+      "forced_choice_upper_bound": 13,
+      "pairs": 8,
+      "tasks": 16,
+      "wrong": 0
+    }
+  },
+  "restorations": [
+    {
+      "abstain": 6,
+      "affected": 0,
+      "evidence": 0,
+      "exact": 10,
+      "review": 0,
+      "wrong": 0
+    },
+    {
+      "abstain": 4,
+      "affected": 1,
+      "evidence": 0,
+      "exact": 12,
+      "review": 0,
+      "wrong": 0
+    },
+    {
+      "abstain": 4,
+      "affected": 0,
+      "evidence": 0,
+      "exact": 12,
+      "review": 1,
+      "wrong": 0
+    },
+    {
+      "abstain": 2,
+      "affected": 1,
+      "evidence": 0,
+      "exact": 14,
+      "review": 1,
+      "wrong": 0
+    },
+    {
+      "abstain": 4,
+      "affected": 0,
+      "evidence": 1,
+      "exact": 12,
+      "review": 0,
+      "wrong": 0
+    },
+    {
+      "abstain": 2,
+      "affected": 1,
+      "evidence": 1,
+      "exact": 14,
+      "review": 0,
+      "wrong": 0
+    },
+    {
+      "abstain": 2,
+      "affected": 0,
+      "evidence": 1,
+      "exact": 14,
+      "review": 1,
+      "wrong": 0
+    },
+    {
+      "abstain": 0,
+      "affected": 1,
+      "evidence": 1,
+      "exact": 16,
+      "review": 1,
+      "wrong": 0
+    }
+  ]
+}

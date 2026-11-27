@@ -1,0 +1,15 @@
+root,expected,count
+v-a,"[""paper-A/v1#p1""]",16
+v-a,"[""paper-A/v1#p1"", ""paper-B/v1#fig1""]",8
+v-a,"[""paper-A/v1#p1"", ""paper-B/v1#fig1"", ""paper-B/v1#methods""]",4
+v-a,"[""paper-A/v1#p1"", ""paper-B/v1#fig1"", ""paper-B/v1#methods"", ""paper-C/v1#s2""]",12
+v-a,"[""paper-A/v1#p1"", ""paper-B/v1#fig1"", ""paper-C/v1#s2""]",8
+v-a,"[""paper-A/v1#p1"", ""paper-B/v1#methods""]",8
+v-a,"[""paper-A/v1#p1"", ""paper-B/v1#methods"", ""paper-C/v1#s2""]",8
+v-twin,"[""paper-A/v1#p2"", ""paper-A/v2#p1""]",16
+v-twin,"[""paper-A/v1#p2"", ""paper-A/v2#p1"", ""paper-B/v1#fig1""]",8
+v-twin,"[""paper-A/v1#p2"", ""paper-A/v2#p1"", ""paper-B/v1#fig1"", ""paper-B/v1#methods""]",4
+v-twin,"[""paper-A/v1#p2"", ""paper-A/v2#p1"", ""paper-B/v1#fig1"", ""paper-B/v1#methods"", ""paper-C/v1#s2""]",12
+v-twin,"[""paper-A/v1#p2"", ""paper-A/v2#p1"", ""paper-B/v1#fig1"", ""paper-C/v1#s2""]",8
+v-twin,"[""paper-A/v1#p2"", ""paper-A/v2#p1"", ""paper-B/v1#methods""]",8
+v-twin,"[""paper-A/v1#p2"", ""paper-A/v2#p1"", ""paper-B/v1#methods"", ""paper-C/v1#s2""]",8

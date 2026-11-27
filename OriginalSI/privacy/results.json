@@ -1,0 +1,12 @@
+{
+  "fixture": "constructed.json plus fictional restricted assessment and two descendant/use controls",
+  "custodian_rows": 26,
+  "released_rows": 17,
+  "released_restricted_sources": 0,
+  "released_private_locator_or_label": false,
+  "released_direct_or_descendant_uses": [],
+  "complete_current_review_count": 1,
+  "public_current_review_count": 0,
+  "reprojection_stable": true,
+  "worked_example_single_text_selector_verified": true
+}

@@ -1,0 +1,7 @@
+{
+  "decisions": 11664,
+  "material_positive": 4592,
+  "origin_only_positive": 2916,
+  "origin_only_false_negative": 1676,
+  "untyped_false_positive": 1632
+}

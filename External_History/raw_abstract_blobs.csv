@@ -1,0 +1,6 @@
+repo,path,locator,commit,git_blob_sha,utf16_units,lines_including_trailing_empty
+greenelab/ccc-manuscript,content/01.abstract.md,base,baabd493a6a1f28e2c82c1cd49f37bca8305e1b1,78dc8165f8fe4eed71dc3f83b94e686ca41b1db0,1415,11
+greenelab/ccc-manuscript,content/01.abstract.md,PR19,bc23061b0315ca23aa4504b2bb8d404b0733f248,4ef0876f253f5b61bc649036613eb5dce97eadc7,895,8
+greenelab/ccc-manuscript,content/01.abstract.md,PR21,3d498e79d6d0eb9259f22e51524cc4aaed69fa14,6d6fa5e0efa906bf64397fc515d35932ea4cf633,824,8
+greenelab/ccc-manuscript,content/01.abstract.md,PR22,48c0c82f1d0ff8953fd2824b9c0081358dd542bc,3489804e6bf333f7ecfc90eccf95538b51bb2b69,941,9
+greenelab/ccc-manuscript,content/01.abstract.md,PR23,bf9b1114e9b2af2abf221fd35c4fea11fdec8747,d6ffbe0118d256bc7ee5707d98488f36620f33a1,817,8

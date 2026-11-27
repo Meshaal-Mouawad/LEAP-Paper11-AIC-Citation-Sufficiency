@@ -1,0 +1,62 @@
+[
+  {
+    "case": "Adesso (2023)",
+    "doi": "10.1002/aaai.12113",
+    "unit": "Conceptual image published as Figure 1",
+    "generation": "The figure caption credits OpenAI DALL-E 2 and gives the image prompt.",
+    "public_output": "Inspectable publication rendering",
+    "input_or_evidence": "The caption provides the generation instruction. The illustration makes no empirical claim requiring a source check.",
+    "publication_use": "Figure 1 in the version of record. The author preprint also displays the image in Figure 1.",
+    "review_scope": "A judgment about this specific image was undetermined from the caption and article's human-authored appendix.",
+    "locators": ["Publisher Figure 1 caption; author appendix, methodological reflections", "Versioned preprint PDF, Figure 1, PDF page 12"],
+    "files": ["adesso.pdf"]
+  },
+  {
+    "case": "Walters and Wilder (2023)",
+    "doi": "10.1038/s41598-023-41032-5",
+    "unit": "First bibliography entry, GPT-3.5, topic 1 (Stonehenge)",
+    "generation": "The topic/model heading identifies the generated review. The original query and conversation continuations appear in Appendix 2.",
+    "public_output": "Inspectable text as archived",
+    "input_or_evidence": "Appendix 3 identifies the cited work as fabricated and explains a discrepancy between the generated authorship and a real work with the same title.",
+    "publication_use": "Supplementary Appendix 2, GPT-3.5, TOPIC 1, first bibliography entry; Appendix 3, Works cited in those papers, row 2, column E.",
+    "review_scope": "The original investigators' work-existence assessment is attached to the particular citation row (N2, V2). Row 224 uses the same local citation number under GPT-4 and has a different assessment.",
+    "locators": ["Appendix 2, GPT-3.5, TOPIC 1, Bibliography, first entry", "Appendix 3, Works cited in those papers, cells A2:F2, N2, V2; comparator row 224"],
+    "files": ["walters_s2.docx", "walters_s3.xlsx"]
+  },
+  {
+    "case": "Lu et al. (2026)",
+    "doi": "10.1038/s41586-026-10265-5",
+    "unit": "AI Scientist-v2 workshop manuscript on compositional regularization, excerpted in the Nature report",
+    "generation": "The Nature report identifies the generating system and the submitted paper by title.",
+    "public_output": "Inspectable submitted manuscript as archived",
+    "input_or_evidence": "The Nature supplement gives the generated study and analysis; the project team's public review compares the generated figure caption with the plotted behaviour.",
+    "publication_use": "The Nature version of record displays selected material in Figure 2 and names Supplementary Information D.2.1 for the generated paper.",
+    "review_scope": "The archive pairs the named workshop manuscript with the team review. The review identifies an error in that manuscript's Figure 3 caption, not in Figure 2 of the Nature report.",
+    "locators": ["Nature, Figure 2 and Supplementary Information D.2.1", "Pinned project README table, compositional-regularization row", "Pinned compositional-regularization/sakana_review.pdf, PDF page 1, lines 457–459"],
+    "files": ["nature.pdf", "nature_s1.pdf", "sakana_readme.md", "sakana_review.pdf", "sakana_annotation.pdf"]
+  },
+  {
+    "case": "Cwik (2026)",
+    "doi": "10.1186/s41073-026-00245-8",
+    "unit": "ChatGPT-assisted final revision of manuscript V4.1",
+    "generation": "AIUSE-005 identifies the task, date, ChatGPT Pro, OpenAI and the access route.",
+    "public_output": "Output categories documented; exact suggestion undetermined",
+    "input_or_evidence": "The task record gives revision instructions, input categories, the source-checking requirement and author-reported verification.",
+    "publication_use": "The detailed task record designates manuscript V4.1 and Additional file 1. Mapping one generated suggestion to a particular final passage was undetermined.",
+    "review_scope": "The author reports review and approval of changes for this revision. The public task record describes classes of suggestions.",
+    "locators": ["AI-use declaration in article", "Additional file 1, Detailed record for ChatGPT Pro use – manuscript V4.1, AIUSE-005, fields Relevant output, Output use, Human review"],
+    "files": ["cwik_s1.docx"]
+  },
+  {
+    "case": "Binkyte et al. (2026)",
+    "doi": "10.1109/SPW72489.2026.00039",
+    "unit": "AI-RO demonstration's synthesis stage; released OSF archive v1",
+    "generation": "The synthesis log identifies llama-3.1-8b-instant, generation parameters, and SHA-256 values for the prompt, response and inputs.",
+    "public_output": "Redacted demonstration text; original response not publicly identified by a matching byte stream in the named demonstration draft",
+    "input_or_evidence": "Structured reference notes and a verification table are public. The nine rows of the table have blank source-existence and claim-support verification cells.",
+    "publication_use": "The paper appendix points to this demonstrative workflow. The archive labels its public text as a redacted structural example.",
+    "review_scope": "The archive supplies the review checklist. A completed source check or accepted sentence in a research manuscript was undetermined from this release.",
+    "locators": ["Article appendix, Generated Artifacts and Log Redaction", "OSF zbrvu, file y56cb, version 1, ai-ro-artifact/ro-crate/logs/synthesis_log.json", "ro-crate/outputs/demo_draft_text.md; ro-crate/outputs/demo_audit_table.csv"],
+    "files": ["ai_ro.zip"]
+  }
+]

@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.venv/
+replay_new/
+P4_replay/inputs/*.docx
+P4_replay/inputs/*.xlsx
+P4_replay/inputs/*.ttl
+P4_replay/inputs/*.sha256
+.env

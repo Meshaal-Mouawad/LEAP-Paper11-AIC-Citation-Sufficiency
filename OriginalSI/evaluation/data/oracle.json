@@ -1,0 +1,10 @@
+{
+  "I": {"a":["g-a"], "b":["g-twin"]},
+  "E": {"a":["study-X/v1#table1"], "b":["study-Y/v1#table2"]},
+  "V": {"a":["supported"], "b":["challenged"]},
+  "M": {"a":["v-a"], "b":["v-twin"]},
+  "C": {"a":["paper-A/v1#p1","paper-B/v1#fig1","paper-C/v1#s2"], "b":["paper-A/v1#p1","paper-B/v1#methods"]},
+  "A": {"a":["open"], "b":["restricted"]},
+  "F": {"a":["agrees"], "b":["differs"]},
+  "D": {"a":["model-m"], "b":["model-n"]}
+}

@@ -1,0 +1,16 @@
+{
+  "exact": {
+    "unique_expected_paper": 553,
+    "ambiguous_including_expected": 1,
+    "no_match": 82,
+    "matched_other_papers_only": 0,
+    "total": 636
+  },
+  "folded": {
+    "unique_expected_paper": 545,
+    "ambiguous_including_expected": 10,
+    "no_match": 81,
+    "matched_other_papers_only": 0,
+    "total": 636
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "generation_models": {
+    "g-a": "model-m",
+    "g-twin": "model-m",
+    "g-left": "model-m",
+    "g-right": "model-m",
+    "g-tip": "model-m"
+  },
+  "versions": {
+    "v-a": {
+      "event": "g-a",
+      "text": "Coefficient 0.40.\n",
+      "inputs": {}
+    },
+    "v-twin": {
+      "event": "g-twin",
+      "text": "Coefficient 0.40.\n",
+      "inputs": {}
+    },
+    "v-left": {
+      "event": "g-left",
+      "text": "Figure caption.\n",
+      "inputs": {
+        "v-a": "material",
+        "v-twin": "context"
+      }
+    },
+    "v-right": {
+      "event": "g-right",
+      "text": "Method note.\n",
+      "inputs": {
+        "v-a": "context",
+        "v-twin": "material"
+      }
+    },
+    "v-tip": {
+      "event": "g-tip",
+      "text": "Derived summary.\n",
+      "inputs": {
+        "v-left": "material",
+        "v-right": "context"
+      }
+    }
+  },
+  "uses": {
+    "paper-A/v1#p1": {
+      "version": "v-a",
+      "evidence": [
+        "study-X/v1#table1"
+      ]
+    },
+    "paper-A/v2#p1": {
+      "version": "v-twin",
+      "evidence": [
+        "study-Y/v1#table2"
+      ]
+    },
+    "paper-B/v1#fig1": {
+      "version": "v-left",
+      "evidence": []
+    },
+    "paper-B/v1#methods": {
+      "version": "v-right",
+      "evidence": []
+    },
+    "paper-C/v1#s2": {
+      "version": "v-tip",
+      "evidence": []
+    },
+    "paper-A/v1#p2": {
+      "version": "v-twin",
+      "evidence": [
+        "study-Y/v1#table2"
+      ]
+    }
+  },
+  "sources": {
+    "study-X/v1#table1": "open",
+    "study-Y/v1#table2": "restricted"
+  },
+  "reviews": {
+    "rev-1": {
+      "target": "paper-A/v1#p1",
+      "version": "v-a",
+      "decision": "supported"
+    },
+    "rev-2": {
+      "target": "paper-A/v1#p1",
+      "version": "v-twin",
+      "decision": "challenged"
+    }
+  }
+}

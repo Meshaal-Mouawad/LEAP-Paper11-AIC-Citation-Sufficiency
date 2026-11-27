@@ -1,0 +1,242 @@
+{
+  "base": 512,
+  "challenge": 512,
+  "combined": 1024,
+  "queries": {
+    "generation": {
+      "base_minima_challenge": [
+        {
+          "fields": [
+            "anchor_map",
+            "generation_map"
+          ],
+          "determines": true,
+          "exact_safe": 1024,
+          "ambiguous": 0,
+          "forced_choice_ceiling": 1024,
+          "witness": null
+        }
+      ],
+      "combined_minima": [
+        [
+          "anchor_map",
+          "generation_map"
+        ]
+      ]
+    },
+    "adopted": {
+      "base_minima_challenge": [
+        {
+          "fields": [
+            "anchor_map"
+          ],
+          "determines": true,
+          "exact_safe": 1024,
+          "ambiguous": 0,
+          "forced_choice_ceiling": 1024,
+          "witness": null
+        }
+      ],
+      "combined_minima": [
+        [
+          "anchor_map"
+        ]
+      ]
+    },
+    "evidence": {
+      "base_minima_challenge": [
+        {
+          "fields": [
+            "passage_evidence"
+          ],
+          "determines": true,
+          "exact_safe": 1024,
+          "ambiguous": 0,
+          "forced_choice_ceiling": 1024,
+          "witness": null
+        }
+      ],
+      "combined_minima": [
+        [
+          "passage_evidence"
+        ]
+      ]
+    },
+    "review": {
+      "base_minima_challenge": [
+        {
+          "fields": [
+            "anchor_map",
+            "review_scope",
+            "review_decision"
+          ],
+          "determines": true,
+          "exact_safe": 1024,
+          "ambiguous": 0,
+          "forced_choice_ceiling": 1024,
+          "witness": null
+        }
+      ],
+      "combined_minima": [
+        [
+          "anchor_map",
+          "review_scope",
+          "review_decision"
+        ]
+      ]
+    },
+    "correction": {
+      "base_minima_challenge": [
+        {
+          "fields": [
+            "anchor_map",
+            "material_roles"
+          ],
+          "determines": true,
+          "exact_safe": 1024,
+          "ambiguous": 0,
+          "forced_choice_ceiling": 1024,
+          "witness": null
+        }
+      ],
+      "combined_minima": [
+        [
+          "anchor_map",
+          "material_roles"
+        ]
+      ]
+    },
+    "model_at_use": {
+      "base_minima_challenge": [
+        {
+          "fields": [
+            "anchor_map",
+            "generation_map",
+            "model_map"
+          ],
+          "determines": true,
+          "exact_safe": 1024,
+          "ambiguous": 0,
+          "forced_choice_ceiling": 1024,
+          "witness": null
+        },
+        {
+          "fields": [
+            "anchor_map",
+            "generation_map",
+            "declared_models"
+          ],
+          "determines": false,
+          "exact_safe": 384,
+          "ambiguous": 640,
+          "forced_choice_ceiling": 768,
+          "witness": [
+            {
+              "world": "001000000",
+              "answer": "model-A"
+            },
+            {
+              "world": "001000000M",
+              "answer": "model-B"
+            }
+          ]
+        }
+      ],
+      "combined_minima": [
+        [
+          "anchor_map",
+          "generation_map",
+          "model_map"
+        ]
+      ]
+    },
+    "fixity": {
+      "base_minima_challenge": [
+        {
+          "fields": [
+            "payload_bytes"
+          ],
+          "determines": true,
+          "exact_safe": 1024,
+          "ambiguous": 0,
+          "forced_choice_ceiling": 1024,
+          "witness": null
+        },
+        {
+          "fields": [
+            "content_digest"
+          ],
+          "determines": false,
+          "exact_safe": 384,
+          "ambiguous": 640,
+          "forced_choice_ceiling": 768,
+          "witness": [
+            {
+              "world": "000000000",
+              "answer": "agrees"
+            },
+            {
+              "world": "000000010D",
+              "answer": "differs"
+            }
+          ]
+        }
+      ],
+      "combined_minima": [
+        [
+          "payload_bytes"
+        ]
+      ]
+    },
+    "access": {
+      "base_minima_challenge": [
+        {
+          "fields": [
+            "access_catalog"
+          ],
+          "determines": true,
+          "exact_safe": 1024,
+          "ambiguous": 0,
+          "forced_choice_ceiling": 1024,
+          "witness": null
+        }
+      ],
+      "combined_minima": [
+        [
+          "access_catalog"
+        ]
+      ]
+    }
+  },
+  "greedy_counterexample": {
+    "deletion_order": [
+      "A",
+      "B",
+      "C"
+    ],
+    "greedy": [
+      "B",
+      "C"
+    ],
+    "minimum": [
+      "A"
+    ],
+    "alternative_inclusion_minimal": [
+      "B",
+      "C"
+    ]
+  },
+  "joint_minima": [
+    [
+      "anchor_map",
+      "generation_map",
+      "model_map",
+      "passage_evidence",
+      "review_scope",
+      "review_decision",
+      "material_roles",
+      "payload_bytes",
+      "access_catalog"
+    ]
+  ]
+}

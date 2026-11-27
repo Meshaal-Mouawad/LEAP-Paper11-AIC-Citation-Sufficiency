@@ -1,0 +1,65 @@
+case,member,question,target,representation,expected,retrieved,score
+I,a,generation,paper-A/v1#p1,Declaration,"[""g-a""]",null,abstain
+I,b,generation,paper-A/v1#p1,Declaration,"[""g-twin""]",null,abstain
+I,a,generation,paper-A/v1#p1,Linked archive,"[""g-a""]","[""g-a""]",exact
+I,b,generation,paper-A/v1#p1,Linked archive,"[""g-twin""]","[""g-twin""]",exact
+I,a,generation,paper-A/v1#p1,LEAP-AIC register,"[""g-a""]","[""g-a""]",exact
+I,b,generation,paper-A/v1#p1,LEAP-AIC register,"[""g-twin""]","[""g-twin""]",exact
+I,a,generation,paper-A/v1#p1,Integrated standards graph,"[""g-a""]","[""g-a""]",exact
+I,b,generation,paper-A/v1#p1,Integrated standards graph,"[""g-twin""]","[""g-twin""]",exact
+E,a,evidence,paper-A/v1#p1,Declaration,"[""study-X/v1#table1""]",null,abstain
+E,b,evidence,paper-A/v1#p1,Declaration,"[""study-Y/v1#table2""]",null,abstain
+E,a,evidence,paper-A/v1#p1,Linked archive,"[""study-X/v1#table1""]",null,abstain
+E,b,evidence,paper-A/v1#p1,Linked archive,"[""study-Y/v1#table2""]",null,abstain
+E,a,evidence,paper-A/v1#p1,LEAP-AIC register,"[""study-X/v1#table1""]","[""study-X/v1#table1""]",exact
+E,b,evidence,paper-A/v1#p1,LEAP-AIC register,"[""study-Y/v1#table2""]","[""study-Y/v1#table2""]",exact
+E,a,evidence,paper-A/v1#p1,Integrated standards graph,"[""study-X/v1#table1""]","[""study-X/v1#table1""]",exact
+E,b,evidence,paper-A/v1#p1,Integrated standards graph,"[""study-Y/v1#table2""]","[""study-Y/v1#table2""]",exact
+V,a,review,paper-A/v1#p1,Declaration,"[""supported""]",null,abstain
+V,b,review,paper-A/v1#p1,Declaration,"[""challenged""]",null,abstain
+V,a,review,paper-A/v1#p1,Linked archive,"[""supported""]",null,abstain
+V,b,review,paper-A/v1#p1,Linked archive,"[""challenged""]",null,abstain
+V,a,review,paper-A/v1#p1,LEAP-AIC register,"[""supported""]","[""supported""]",exact
+V,b,review,paper-A/v1#p1,LEAP-AIC register,"[""challenged""]","[""challenged""]",exact
+V,a,review,paper-A/v1#p1,Integrated standards graph,"[""supported""]","[""supported""]",exact
+V,b,review,paper-A/v1#p1,Integrated standards graph,"[""challenged""]","[""challenged""]",exact
+M,a,incorporated,paper-A/v1#p1,Declaration,"[""v-a""]",null,abstain
+M,b,incorporated,paper-A/v1#p1,Declaration,"[""v-twin""]",null,abstain
+M,a,incorporated,paper-A/v1#p1,Linked archive,"[""v-a""]","[""v-a""]",exact
+M,b,incorporated,paper-A/v1#p1,Linked archive,"[""v-twin""]","[""v-twin""]",exact
+M,a,incorporated,paper-A/v1#p1,LEAP-AIC register,"[""v-a""]","[""v-a""]",exact
+M,b,incorporated,paper-A/v1#p1,LEAP-AIC register,"[""v-twin""]","[""v-twin""]",exact
+M,a,incorporated,paper-A/v1#p1,Integrated standards graph,"[""v-a""]","[""v-a""]",exact
+M,b,incorporated,paper-A/v1#p1,Integrated standards graph,"[""v-twin""]","[""v-twin""]",exact
+C,a,affected,v-a,Declaration,"[""paper-A/v1#p1"", ""paper-B/v1#fig1"", ""paper-C/v1#s2""]",null,abstain
+C,b,affected,v-a,Declaration,"[""paper-A/v1#p1"", ""paper-B/v1#methods""]",null,abstain
+C,a,affected,v-a,Linked archive,"[""paper-A/v1#p1"", ""paper-B/v1#fig1"", ""paper-C/v1#s2""]",null,abstain
+C,b,affected,v-a,Linked archive,"[""paper-A/v1#p1"", ""paper-B/v1#methods""]",null,abstain
+C,a,affected,v-a,LEAP-AIC register,"[""paper-A/v1#p1"", ""paper-B/v1#fig1"", ""paper-C/v1#s2""]","[""paper-A/v1#p1"", ""paper-B/v1#fig1"", ""paper-C/v1#s2""]",exact
+C,b,affected,v-a,LEAP-AIC register,"[""paper-A/v1#p1"", ""paper-B/v1#methods""]","[""paper-A/v1#p1"", ""paper-B/v1#methods""]",exact
+C,a,affected,v-a,Integrated standards graph,"[""paper-A/v1#p1"", ""paper-B/v1#fig1"", ""paper-C/v1#s2""]","[""paper-A/v1#p1"", ""paper-B/v1#fig1"", ""paper-C/v1#s2""]",exact
+C,b,affected,v-a,Integrated standards graph,"[""paper-A/v1#p1"", ""paper-B/v1#methods""]","[""paper-A/v1#p1"", ""paper-B/v1#methods""]",exact
+A,a,access,study-X/v1#table1,Declaration,"[""open""]",null,abstain
+A,b,access,study-X/v1#table1,Declaration,"[""restricted""]",null,abstain
+A,a,access,study-X/v1#table1,Linked archive,"[""open""]","[""open""]",exact
+A,b,access,study-X/v1#table1,Linked archive,"[""restricted""]","[""restricted""]",exact
+A,a,access,study-X/v1#table1,LEAP-AIC register,"[""open""]","[""open""]",exact
+A,b,access,study-X/v1#table1,LEAP-AIC register,"[""restricted""]","[""restricted""]",exact
+A,a,access,study-X/v1#table1,Integrated standards graph,"[""open""]","[""open""]",exact
+A,b,access,study-X/v1#table1,Integrated standards graph,"[""restricted""]","[""restricted""]",exact
+F,a,fixity,v-a,Declaration,"[""agrees""]",null,abstain
+F,b,fixity,v-a,Declaration,"[""differs""]",null,abstain
+F,a,fixity,v-a,Linked archive,"[""agrees""]","[""agrees""]",exact
+F,b,fixity,v-a,Linked archive,"[""differs""]","[""differs""]",exact
+F,a,fixity,v-a,LEAP-AIC register,"[""agrees""]","[""agrees""]",exact
+F,b,fixity,v-a,LEAP-AIC register,"[""differs""]","[""differs""]",exact
+F,a,fixity,v-a,Integrated standards graph,"[""agrees""]","[""agrees""]",exact
+F,b,fixity,v-a,Integrated standards graph,"[""differs""]","[""differs""]",exact
+D,a,declared_models,deposit,Declaration,"[""model-m""]","[""model-m""]",exact
+D,b,declared_models,deposit,Declaration,"[""model-n""]","[""model-n""]",exact
+D,a,declared_models,deposit,Linked archive,"[""model-m""]","[""model-m""]",exact
+D,b,declared_models,deposit,Linked archive,"[""model-n""]","[""model-n""]",exact
+D,a,declared_models,deposit,LEAP-AIC register,"[""model-m""]","[""model-m""]",exact
+D,b,declared_models,deposit,LEAP-AIC register,"[""model-n""]","[""model-n""]",exact
+D,a,declared_models,deposit,Integrated standards graph,"[""model-m""]","[""model-m""]",exact
+D,b,declared_models,deposit,Integrated standards graph,"[""model-n""]","[""model-n""]",exact

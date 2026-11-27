@@ -1,0 +1,51 @@
+{
+  "profile": "LEAP-AIC/0.2",
+  "generations": [
+    {
+      "id": "urn:uuid:c1996829-d9dc-4b8c-94df-33fd79e93844",
+      "access": "open",
+      "agent": "A1 identifier specialist, LEAP-AIC authoring session",
+      "provider": "OpenAI",
+      "model": null,
+      "snapshot": null,
+      "basis": "reported"
+    }
+  ],
+  "versions": [
+    {
+      "id": "urn:uuid:6ded50a8-f2d0-4d8e-992d-18eb4b949fc5",
+      "access": "open",
+      "generation": "urn:uuid:c1996829-d9dc-4b8c-94df-33fd79e93844",
+      "creator": "A1 identifier specialist",
+      "media_type": "text/plain; charset=UTF-8",
+      "digest": "sha256:c791318022b1d5c60489eb19a843ec4e313fd83fc4907a30d137197fcb12796f",
+      "bytes_b64": "QSBjb3JyZWN0aW9uIGZvbGxvd3MgdGhlIHJlY29yZGVkIG1hdGVyaWFsIGRlcGVuZGVuY2llcyB0byB0aGUgbWFudXNjcmlwdCBwYXNzYWdlcyB0aGF0IHVzZWQgdGhlbS4=",
+      "dependencies": []
+    }
+  ],
+  "sources": [],
+  "works": [
+    {
+      "id": "urn:uuid:5af85a1e-7bee-5717-b691-a2343037c0c7",
+      "access": "open",
+      "label": "Citation Sufficiency for Scholarly AI Contributions Across Changing Publication Histories",
+      "media_type": "application/pdf",
+      "digest": "sha256:a3d7c7dd91121cb232aeb61ac40f9cb4046e246e32204af081665fe851baebc9"
+    }
+  ],
+  "uses": [
+    {
+      "id": "urn:uuid:5f49bc35-5ab1-58ca-804c-0660800c6904",
+      "access": "open",
+      "work": "urn:uuid:5af85a1e-7bee-5717-b691-a2343037c0c7",
+      "version": "urn:uuid:6ded50a8-f2d0-4d8e-992d-18eb4b949fc5",
+      "selector": {
+        "type": "TextQuoteSelector",
+        "exact": "A correction follows the recorded material dependencies to the manuscript passages that used them."
+      },
+      "relation": "quotes"
+    }
+  ],
+  "supports": [],
+  "reviews": []
+}

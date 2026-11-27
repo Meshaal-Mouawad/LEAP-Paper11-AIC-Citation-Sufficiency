@@ -1,0 +1,38 @@
+{
+  "paper-A/v1": {
+    "decisions": [
+      "challenged",
+      "supported"
+    ],
+    "models": [
+      "model-m"
+    ],
+    "references": [
+      "study-X/v1#table1",
+      "study-Y/v1#table2"
+    ]
+  },
+  "paper-A/v2": {
+    "decisions": [],
+    "models": [
+      "model-m"
+    ],
+    "references": [
+      "study-Y/v1#table2"
+    ]
+  },
+  "paper-B/v1": {
+    "decisions": [],
+    "models": [
+      "model-m"
+    ],
+    "references": []
+  },
+  "paper-C/v1": {
+    "decisions": [],
+    "models": [
+      "model-m"
+    ],
+    "references": []
+  }
+}

@@ -1,0 +1,219 @@
+[
+  {
+    "case": "I",
+    "question": "generation",
+    "target": "paper-A/v1#p1",
+    "change": [
+      [
+        [
+          "versions",
+          "v-a",
+          "event"
+        ],
+        "g-twin"
+      ],
+      [
+        [
+          "versions",
+          "v-twin",
+          "event"
+        ],
+        "g-a"
+      ]
+    ]
+  },
+  {
+    "case": "E",
+    "question": "evidence",
+    "target": "paper-A/v1#p1",
+    "change": [
+      [
+        [
+          "uses",
+          "paper-A/v1#p1",
+          "evidence"
+        ],
+        [
+          "study-Y/v1#table2"
+        ]
+      ],
+      [
+        [
+          "uses",
+          "paper-A/v1#p2",
+          "evidence"
+        ],
+        [
+          "study-X/v1#table1"
+        ]
+      ]
+    ]
+  },
+  {
+    "case": "V",
+    "question": "review",
+    "target": "paper-A/v1#p1",
+    "change": [
+      [
+        [
+          "reviews",
+          "rev-1",
+          "version"
+        ],
+        "v-twin"
+      ],
+      [
+        [
+          "reviews",
+          "rev-2",
+          "version"
+        ],
+        "v-a"
+      ]
+    ]
+  },
+  {
+    "case": "M",
+    "question": "incorporated",
+    "target": "paper-A/v1#p1",
+    "change": [
+      [
+        [
+          "uses",
+          "paper-A/v1#p1",
+          "version"
+        ],
+        "v-twin"
+      ],
+      [
+        [
+          "uses",
+          "paper-A/v2#p1",
+          "version"
+        ],
+        "v-a"
+      ]
+    ]
+  },
+  {
+    "case": "C",
+    "question": "affected",
+    "target": "v-a",
+    "change": [
+      [
+        [
+          "versions",
+          "v-left",
+          "inputs",
+          "v-a"
+        ],
+        "context"
+      ],
+      [
+        [
+          "versions",
+          "v-left",
+          "inputs",
+          "v-twin"
+        ],
+        "material"
+      ],
+      [
+        [
+          "versions",
+          "v-right",
+          "inputs",
+          "v-a"
+        ],
+        "material"
+      ],
+      [
+        [
+          "versions",
+          "v-right",
+          "inputs",
+          "v-twin"
+        ],
+        "context"
+      ]
+    ]
+  },
+  {
+    "case": "A",
+    "question": "access",
+    "target": "study-X/v1#table1",
+    "change": [
+      [
+        [
+          "sources",
+          "study-X/v1#table1"
+        ],
+        "restricted"
+      ],
+      [
+        [
+          "sources",
+          "study-Y/v1#table2"
+        ],
+        "open"
+      ]
+    ]
+  },
+  {
+    "case": "F",
+    "question": "fixity",
+    "target": "v-a",
+    "change": [
+      [
+        [
+          "versions",
+          "v-a",
+          "text"
+        ],
+        "Coefficient 0.41.\n"
+      ]
+    ]
+  },
+  {
+    "case": "D",
+    "question": "declared_models",
+    "target": "deposit",
+    "change": [
+      [
+        [
+          "generation_models",
+          "g-a"
+        ],
+        "model-n"
+      ],
+      [
+        [
+          "generation_models",
+          "g-twin"
+        ],
+        "model-n"
+      ],
+      [
+        [
+          "generation_models",
+          "g-left"
+        ],
+        "model-n"
+      ],
+      [
+        [
+          "generation_models",
+          "g-right"
+        ],
+        "model-n"
+      ],
+      [
+        [
+          "generation_models",
+          "g-tip"
+        ],
+        "model-n"
+      ]
+    ]
+  }
+]

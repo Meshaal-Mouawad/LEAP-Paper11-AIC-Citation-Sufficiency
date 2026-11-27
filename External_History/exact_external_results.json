@@ -1,0 +1,584 @@
+{
+  "pr_head": {
+    "n": 29,
+    "candidate_fields": [
+      "repo",
+      "model",
+      "base_sha",
+      "pr"
+    ],
+    "answer_fields": [
+      "head_sha"
+    ],
+    "subsets_tested": 16,
+    "sufficient_subsets": 7,
+    "minimal_sets": [
+      [
+        "base_sha",
+        "pr"
+      ],
+      [
+        "model",
+        "pr"
+      ],
+      [
+        "pr",
+        "repo"
+      ]
+    ],
+    "minimum_size": 2,
+    "starting_profile": [
+      "base_sha",
+      "model",
+      "repo"
+    ],
+    "minimal_additions": [
+      [
+        "pr"
+      ]
+    ],
+    "counterexample": {
+      "a": {
+        "repo": "greenelab/ccc-manuscript",
+        "pr": "19",
+        "model": "text-davinci-003",
+        "base_sha": "baabd493a6a1f28e2c82c1cd49f37bca8305e1b1",
+        "head_sha": "bc23061b0315ca23aa4504b2bb8d404b0733f248",
+        "url": "https://github.com/greenelab/ccc-manuscript/pull/19"
+      },
+      "b": {
+        "repo": "greenelab/ccc-manuscript",
+        "pr": "21",
+        "model": "text-davinci-003",
+        "base_sha": "baabd493a6a1f28e2c82c1cd49f37bca8305e1b1",
+        "head_sha": "3d498e79d6d0eb9259f22e51524cc4aaed69fa14",
+        "url": "https://github.com/greenelab/ccc-manuscript/pull/21"
+      },
+      "distinguishing_fields": [
+        "pr"
+      ]
+    }
+  },
+  "pr_merge": {
+    "n": 29,
+    "candidate_fields": [
+      "repo",
+      "model",
+      "base_sha",
+      "pr"
+    ],
+    "answer_fields": [
+      "merged"
+    ],
+    "subsets_tested": 16,
+    "sufficient_subsets": 11,
+    "minimal_sets": [
+      [
+        "base_sha"
+      ],
+      [
+        "model",
+        "pr"
+      ],
+      [
+        "pr",
+        "repo"
+      ]
+    ],
+    "minimum_size": 1,
+    "starting_profile": [
+      "model",
+      "repo"
+    ],
+    "minimal_additions": [
+      [
+        "base_sha"
+      ],
+      [
+        "pr"
+      ]
+    ],
+    "counterexample": {
+      "a": {
+        "repo": "greenelab/manubot-gpt-manuscript",
+        "pr": "3",
+        "model": "text-davinci-003",
+        "base_sha": "7187c7e62e90ce2b50e57bf7ecdf75532d993c99",
+        "merged": "0",
+        "url": "https://github.com/greenelab/manubot-gpt-manuscript/pull/3"
+      },
+      "b": {
+        "repo": "greenelab/manubot-gpt-manuscript",
+        "pr": "30",
+        "model": "text-davinci-003",
+        "base_sha": "74c419a464a2b0f3fd7aacc537db68ec8b112535",
+        "merged": "1",
+        "url": "https://github.com/greenelab/manubot-gpt-manuscript/pull/30"
+      },
+      "distinguishing_fields": [
+        "base_sha",
+        "pr"
+      ]
+    }
+  },
+  "pr_reviews": {
+    "n": 29,
+    "candidate_fields": [
+      "repo",
+      "model",
+      "base_sha",
+      "pr"
+    ],
+    "answer_fields": [
+      "review_count"
+    ],
+    "subsets_tested": 16,
+    "sufficient_subsets": 9,
+    "minimal_sets": [
+      [
+        "base_sha",
+        "model"
+      ],
+      [
+        "base_sha",
+        "pr"
+      ],
+      [
+        "model",
+        "pr"
+      ],
+      [
+        "pr",
+        "repo"
+      ]
+    ],
+    "minimum_size": 2,
+    "starting_profile": [
+      "model",
+      "repo"
+    ],
+    "minimal_additions": [
+      [
+        "base_sha"
+      ],
+      [
+        "pr"
+      ]
+    ],
+    "counterexample": {
+      "a": {
+        "repo": "greenelab/manubot-gpt-manuscript",
+        "pr": "3",
+        "model": "text-davinci-003",
+        "base_sha": "7187c7e62e90ce2b50e57bf7ecdf75532d993c99",
+        "review_count": "0",
+        "url": "https://github.com/greenelab/manubot-gpt-manuscript/pull/3"
+      },
+      "b": {
+        "repo": "greenelab/manubot-gpt-manuscript",
+        "pr": "30",
+        "model": "text-davinci-003",
+        "base_sha": "74c419a464a2b0f3fd7aacc537db68ec8b112535",
+        "review_count": "10",
+        "url": "https://github.com/greenelab/manubot-gpt-manuscript/pull/30"
+      },
+      "distinguishing_fields": [
+        "base_sha",
+        "pr"
+      ]
+    }
+  },
+  "patch_occurrence": {
+    "n": 249,
+    "candidate_fields": [
+      "repo",
+      "model",
+      "base_sha",
+      "pr",
+      "path"
+    ],
+    "answer_fields": [
+      "repo",
+      "pr",
+      "path"
+    ],
+    "subsets_tested": 32,
+    "sufficient_subsets": 7,
+    "minimal_sets": [
+      [
+        "base_sha",
+        "path",
+        "pr"
+      ],
+      [
+        "model",
+        "path",
+        "pr"
+      ],
+      [
+        "path",
+        "pr",
+        "repo"
+      ]
+    ],
+    "minimum_size": 3,
+    "starting_profile": [
+      "base_sha",
+      "model",
+      "path",
+      "repo"
+    ],
+    "minimal_additions": [
+      [
+        "pr"
+      ]
+    ],
+    "counterexample": {
+      "a": {
+        "repo": "greenelab/ccc-manuscript",
+        "pr": "19",
+        "model": "text-davinci-003",
+        "base_sha": "baabd493a6a1f28e2c82c1cd49f37bca8305e1b1",
+        "url": "https://github.com/greenelab/ccc-manuscript/pull/19",
+        "path": "content/01.abstract.md"
+      },
+      "b": {
+        "repo": "greenelab/ccc-manuscript",
+        "pr": "21",
+        "model": "text-davinci-003",
+        "base_sha": "baabd493a6a1f28e2c82c1cd49f37bca8305e1b1",
+        "url": "https://github.com/greenelab/ccc-manuscript/pull/21",
+        "path": "content/01.abstract.md"
+      },
+      "distinguishing_fields": [
+        "pr"
+      ]
+    }
+  },
+  "patch_length": {
+    "n": 249,
+    "candidate_fields": [
+      "repo",
+      "model",
+      "base_sha",
+      "pr",
+      "path"
+    ],
+    "answer_fields": [
+      "patch_utf16_units"
+    ],
+    "subsets_tested": 32,
+    "sufficient_subsets": 7,
+    "minimal_sets": [
+      [
+        "base_sha",
+        "path",
+        "pr"
+      ],
+      [
+        "model",
+        "path",
+        "pr"
+      ],
+      [
+        "path",
+        "pr",
+        "repo"
+      ]
+    ],
+    "minimum_size": 3,
+    "starting_profile": [
+      "base_sha",
+      "model",
+      "path",
+      "repo"
+    ],
+    "minimal_additions": [
+      [
+        "pr"
+      ]
+    ],
+    "counterexample": {
+      "a": {
+        "repo": "greenelab/ccc-manuscript",
+        "pr": "19",
+        "model": "text-davinci-003",
+        "base_sha": "baabd493a6a1f28e2c82c1cd49f37bca8305e1b1",
+        "url": "https://github.com/greenelab/ccc-manuscript/pull/19",
+        "path": "content/01.abstract.md",
+        "patch_utf16_units": "2307"
+      },
+      "b": {
+        "repo": "greenelab/ccc-manuscript",
+        "pr": "21",
+        "model": "text-davinci-003",
+        "base_sha": "baabd493a6a1f28e2c82c1cd49f37bca8305e1b1",
+        "url": "https://github.com/greenelab/ccc-manuscript/pull/21",
+        "path": "content/01.abstract.md",
+        "patch_utf16_units": "2236"
+      },
+      "distinguishing_fields": [
+        "pr"
+      ]
+    }
+  },
+  "graph_common_state": {
+    "n": 225,
+    "candidate_fields": [
+      "source_uri",
+      "snapshot",
+      "graph_sha256"
+    ],
+    "answer_fields": [
+      "state"
+    ],
+    "subsets_tested": 8,
+    "sufficient_subsets": 3,
+    "minimal_sets": [
+      [
+        "graph_sha256",
+        "source_uri"
+      ],
+      [
+        "snapshot",
+        "source_uri"
+      ]
+    ],
+    "minimum_size": 2,
+    "starting_profile": [
+      "source_uri"
+    ],
+    "minimal_additions": [
+      [
+        "graph_sha256"
+      ],
+      [
+        "snapshot"
+      ]
+    ],
+    "counterexample": {
+      "a": {
+        "source_uri": "https://noheton.org/f-ai2-r/prov/source/aiprov-schema-ttl",
+        "snapshot": "historical",
+        "graph_sha256": "ae25a6a197db6a791675376753c0bb29e3d3fecbc27e4360551b9b0cd0f88ae7",
+        "state": "NO_STATE_RECORDED"
+      },
+      "b": {
+        "source_uri": "https://noheton.org/f-ai2-r/prov/source/aiprov-schema-ttl",
+        "snapshot": "git_017",
+        "graph_sha256": "9b0910cc4102fbd9bec71ece20d9406eabaebedef5c5edd8c5f0f42789175314",
+        "state": "source-vendored"
+      },
+      "distinguishing_fields": [
+        "snapshot",
+        "graph_sha256"
+      ]
+    }
+  },
+  "graph_union_state": {
+    "n": 270,
+    "candidate_fields": [
+      "source_uri",
+      "snapshot",
+      "graph_sha256"
+    ],
+    "answer_fields": [
+      "state"
+    ],
+    "subsets_tested": 8,
+    "sufficient_subsets": 3,
+    "minimal_sets": [
+      [
+        "graph_sha256",
+        "source_uri"
+      ],
+      [
+        "snapshot",
+        "source_uri"
+      ]
+    ],
+    "minimum_size": 2,
+    "starting_profile": [
+      "source_uri"
+    ],
+    "minimal_additions": [
+      [
+        "graph_sha256"
+      ],
+      [
+        "snapshot"
+      ]
+    ],
+    "counterexample": {
+      "a": {
+        "source_uri": "https://noheton.org/f-ai2-r/prov/source/aiprov-schema-ttl",
+        "snapshot": "historical",
+        "graph_sha256": "ae25a6a197db6a791675376753c0bb29e3d3fecbc27e4360551b9b0cd0f88ae7",
+        "state": "NO_STATE_RECORDED"
+      },
+      "b": {
+        "source_uri": "https://noheton.org/f-ai2-r/prov/source/aiprov-schema-ttl",
+        "snapshot": "git_017",
+        "graph_sha256": "9b0910cc4102fbd9bec71ece20d9406eabaebedef5c5edd8c5f0f42789175314",
+        "state": "source-vendored"
+      },
+      "distinguishing_fields": [
+        "snapshot",
+        "graph_sha256"
+      ]
+    }
+  },
+  "graph_union_presence": {
+    "n": 270,
+    "candidate_fields": [
+      "source_uri",
+      "snapshot",
+      "graph_sha256"
+    ],
+    "answer_fields": [
+      "present"
+    ],
+    "subsets_tested": 8,
+    "sufficient_subsets": 3,
+    "minimal_sets": [
+      [
+        "graph_sha256",
+        "source_uri"
+      ],
+      [
+        "snapshot",
+        "source_uri"
+      ]
+    ],
+    "minimum_size": 2,
+    "starting_profile": [
+      "source_uri"
+    ],
+    "minimal_additions": [
+      [
+        "graph_sha256"
+      ],
+      [
+        "snapshot"
+      ]
+    ],
+    "counterexample": {
+      "a": {
+        "source_uri": "https://noheton.org/f-ai2-r/prov/source/bacon1620",
+        "snapshot": "historical",
+        "graph_sha256": "ae25a6a197db6a791675376753c0bb29e3d3fecbc27e4360551b9b0cd0f88ae7",
+        "present": "0"
+      },
+      "b": {
+        "source_uri": "https://noheton.org/f-ai2-r/prov/source/bacon1620",
+        "snapshot": "git_018",
+        "graph_sha256": "e7fbb4a4f01451be5cdec756320a2bababd2ee67d22a1d5fbdf43516380bdba1",
+        "present": "1"
+      },
+      "distinguishing_fields": [
+        "snapshot",
+        "graph_sha256"
+      ]
+    }
+  },
+  "claim_state": {
+    "n": 24,
+    "candidate_fields": [
+      "claim_uri",
+      "snapshot"
+    ],
+    "answer_fields": [
+      "verification_state"
+    ],
+    "subsets_tested": 4,
+    "sufficient_subsets": 4,
+    "minimal_sets": [
+      []
+    ],
+    "minimum_size": 0,
+    "starting_profile": [
+      "claim_uri"
+    ],
+    "minimal_additions": [
+      []
+    ],
+    "counterexample": null
+  },
+  "development_merge": {
+    "n": 24,
+    "candidate_fields": [
+      "repo",
+      "model",
+      "base_sha",
+      "pr"
+    ],
+    "answer_fields": [
+      "merged"
+    ],
+    "subsets_tested": 16,
+    "sufficient_subsets": 16,
+    "minimal_sets": [
+      []
+    ],
+    "minimum_size": 0,
+    "starting_profile": [],
+    "minimal_additions": [
+      []
+    ],
+    "counterexample": null
+  },
+  "heldout_merge": {
+    "n": 5,
+    "candidate_fields": [
+      "repo",
+      "model",
+      "base_sha",
+      "pr"
+    ],
+    "answer_fields": [
+      "merged"
+    ],
+    "subsets_tested": 16,
+    "sufficient_subsets": 12,
+    "minimal_sets": [
+      [
+        "base_sha"
+      ],
+      [
+        "pr"
+      ]
+    ],
+    "minimum_size": 1,
+    "starting_profile": [],
+    "minimal_additions": [
+      [
+        "base_sha"
+      ],
+      [
+        "pr"
+      ]
+    ],
+    "counterexample": {
+      "a": {
+        "repo": "greenelab/manubot-gpt-manuscript",
+        "pr": "3",
+        "model": "text-davinci-003",
+        "base_sha": "7187c7e62e90ce2b50e57bf7ecdf75532d993c99",
+        "merged": "0",
+        "url": "https://github.com/greenelab/manubot-gpt-manuscript/pull/3"
+      },
+      "b": {
+        "repo": "greenelab/manubot-gpt-manuscript",
+        "pr": "30",
+        "model": "text-davinci-003",
+        "base_sha": "74c419a464a2b0f3fd7aacc537db68ec8b112535",
+        "merged": "1",
+        "url": "https://github.com/greenelab/manubot-gpt-manuscript/pull/30"
+      },
+      "distinguishing_fields": [
+        "base_sha",
+        "pr"
+      ]
+    }
+  }
+}

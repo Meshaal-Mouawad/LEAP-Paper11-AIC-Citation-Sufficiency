@@ -1,0 +1,93 @@
+{
+  "base": 512,
+  "challenge": 512,
+  "combined": 1024,
+  "candidate_blocks": [
+    "anchor_map",
+    "generation_map",
+    "model_map",
+    "declared_models",
+    "passage_evidence",
+    "review_scope",
+    "review_decision",
+    "material_roles",
+    "payload_bytes",
+    "content_digest",
+    "access_catalog"
+  ],
+  "joint_minimum_blocks": 9,
+  "joint_minimum_sets": [
+    [
+      "anchor_map",
+      "generation_map",
+      "model_map",
+      "passage_evidence",
+      "review_scope",
+      "review_decision",
+      "material_roles",
+      "payload_bytes",
+      "access_catalog"
+    ]
+  ],
+  "shortcuts": {
+    "model_at_use": [
+      {
+        "fields": [
+          "anchor_map",
+          "generation_map",
+          "model_map"
+        ],
+        "safe": 1024,
+        "ambiguous": 0,
+        "witness": null
+      },
+      {
+        "fields": [
+          "anchor_map",
+          "generation_map",
+          "declared_models"
+        ],
+        "safe": 384,
+        "ambiguous": 640,
+        "witness": [
+          {
+            "world": "001000000",
+            "answer": "model-A"
+          },
+          {
+            "world": "001000000M",
+            "answer": "model-B"
+          }
+        ]
+      }
+    ],
+    "fixity": [
+      {
+        "fields": [
+          "payload_bytes"
+        ],
+        "safe": 1024,
+        "ambiguous": 0,
+        "witness": null
+      },
+      {
+        "fields": [
+          "content_digest"
+        ],
+        "safe": 384,
+        "ambiguous": 640,
+        "witness": [
+          {
+            "world": "000000000",
+            "answer": "agrees"
+          },
+          {
+            "world": "000000010D",
+            "answer": "differs"
+          }
+        ]
+      }
+    ]
+  },
+  "search": "All subsets of cardinality 0 through 9; stop after complete successful cardinality."
+}

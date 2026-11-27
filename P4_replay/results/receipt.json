@@ -1,0 +1,375 @@
+{
+  "stage": "P4",
+  "python": "3.12.14",
+  "rdflib": "7.5.0",
+  "checks": [
+    {
+      "check": "DOCX SHA256",
+      "match": true,
+      "actual": "ff3252bfc86242c6a687d9710d107512fca4b72bc58968c482685f81adeb51bb",
+      "expected": "ff3252bfc86242c6a687d9710d107512fca4b72bc58968c482685f81adeb51bb"
+    },
+    {
+      "check": "Workbook SHA256",
+      "match": true,
+      "actual": "c35535822a581e2692b572c6e3fd09f63b67fc6947a5d75d234ec5dbe7530cef",
+      "expected": "c35535822a581e2692b572c6e3fd09f63b67fc6947a5d75d234ec5dbe7530cef"
+    },
+    {
+      "check": "Graph SHA256",
+      "match": true,
+      "actual": "3052533609f6c73b4c0e686e45aa88abc388eeba827d02eb518cd47163535657",
+      "expected": "3052533609f6c73b4c0e686e45aa88abc388eeba827d02eb518cd47163535657"
+    },
+    {
+      "check": "Checksum manifest SHA256",
+      "match": true,
+      "actual": "627cd11960336f1ab4ae82626d213eeafec29b0bb60fee6c595abdc80a1ccfec",
+      "expected": "627cd11960336f1ab4ae82626d213eeafec29b0bb60fee6c595abdc80a1ccfec"
+    },
+    {
+      "check": "Publisher graph manifest",
+      "match": true,
+      "actual": "3052533609f6c73b4c0e686e45aa88abc388eeba827d02eb518cd47163535657",
+      "expected": "3052533609f6c73b4c0e686e45aa88abc388eeba827d02eb518cd47163535657"
+    },
+    {
+      "check": "literal exit status",
+      "match": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "check": "literal summary",
+      "match": true,
+      "actual": {
+        "exact": {
+          "unique_expected_paper": 553,
+          "ambiguous_including_expected": 1,
+          "no_match": 82,
+          "matched_other_papers_only": 0,
+          "total": 636
+        },
+        "folded": {
+          "unique_expected_paper": 545,
+          "ambiguous_including_expected": 10,
+          "no_match": 81,
+          "matched_other_papers_only": 0,
+          "total": 636
+        }
+      },
+      "expected": {
+        "exact": {
+          "unique_expected_paper": 553,
+          "ambiguous_including_expected": 1,
+          "no_match": 82,
+          "matched_other_papers_only": 0,
+          "total": 636
+        },
+        "folded": {
+          "unique_expected_paper": 545,
+          "ambiguous_including_expected": 10,
+          "no_match": 81,
+          "matched_other_papers_only": 0,
+          "total": 636
+        }
+      }
+    },
+    {
+      "check": "literal row count",
+      "match": true,
+      "actual": 1272,
+      "expected": 1272
+    },
+    {
+      "check": "literal row mismatch positions",
+      "match": true,
+      "actual": [],
+      "expected": []
+    },
+    {
+      "check": "ranked exit status",
+      "match": true,
+      "actual": 0,
+      "expected": 0
+    },
+    {
+      "check": "ranked summary",
+      "match": true,
+      "actual": {
+        "all_papers": {
+          "n": 636,
+          "unique_expected_top": 626,
+          "tied_top_including_expected": 9,
+          "expected_below_top": 1,
+          "worst_expected_rank": 2
+        },
+        "known_model": {
+          "n": 636,
+          "unique_expected_top": 636,
+          "tied_top_including_expected": 0,
+          "expected_below_top": 0,
+          "worst_expected_rank": 1
+        }
+      },
+      "expected": {
+        "all_papers": {
+          "n": 636,
+          "unique_expected_top": 626,
+          "tied_top_including_expected": 9,
+          "expected_below_top": 1,
+          "worst_expected_rank": 2
+        },
+        "known_model": {
+          "n": 636,
+          "unique_expected_top": 636,
+          "tied_top_including_expected": 0,
+          "expected_below_top": 0,
+          "worst_expected_rank": 1
+        }
+      }
+    },
+    {
+      "check": "ranked row count",
+      "match": true,
+      "actual": 1272,
+      "expected": 1272
+    },
+    {
+      "check": "ranked row mismatch positions",
+      "match": true,
+      "actual": [],
+      "expected": []
+    },
+    {
+      "check": "Released graph counts",
+      "match": true,
+      "actual": {
+        "triples": 3652,
+        "sources": 90,
+        "claims": 8
+      },
+      "expected": {
+        "triples": 3652,
+        "sources": 90,
+        "claims": 8
+      }
+    },
+    {
+      "check": "Released graph explicit claim records",
+      "match": true,
+      "actual": [
+        {
+          "claim": "https://noheton.org/f-ai2-r/prov/claim/c1",
+          "generating_activity": [
+            "https://noheton.org/f-ai2-r/prov/activity/s01-bootstrap"
+          ],
+          "attributed_agent": [
+            "https://noheton.org/f-ai2-r/prov/agent/claude-code"
+          ],
+          "verification_state": [
+            "https://noheton.org/f-ai2-r/prov/verification/ai-confirmed"
+          ]
+        },
+        {
+          "claim": "https://noheton.org/f-ai2-r/prov/claim/c2",
+          "generating_activity": [
+            "https://noheton.org/f-ai2-r/prov/activity/s01-bootstrap"
+          ],
+          "attributed_agent": [
+            "https://noheton.org/f-ai2-r/prov/agent/claude-code"
+          ],
+          "verification_state": [
+            "https://noheton.org/f-ai2-r/prov/verification/ai-confirmed"
+          ]
+        },
+        {
+          "claim": "https://noheton.org/f-ai2-r/prov/claim/c3",
+          "generating_activity": [
+            "https://noheton.org/f-ai2-r/prov/activity/s05-literature-sweep"
+          ],
+          "attributed_agent": [
+            "https://noheton.org/f-ai2-r/prov/agent/claude-code"
+          ],
+          "verification_state": [
+            "https://noheton.org/f-ai2-r/prov/verification/ai-confirmed"
+          ]
+        },
+        {
+          "claim": "https://noheton.org/f-ai2-r/prov/claim/c4",
+          "generating_activity": [
+            "https://noheton.org/f-ai2-r/prov/activity/s06-dilution-section"
+          ],
+          "attributed_agent": [
+            "https://noheton.org/f-ai2-r/prov/agent/claude-code"
+          ],
+          "verification_state": [
+            "https://noheton.org/f-ai2-r/prov/verification/ai-confirmed"
+          ]
+        },
+        {
+          "claim": "https://noheton.org/f-ai2-r/prov/claim/c5",
+          "generating_activity": [
+            "https://noheton.org/f-ai2-r/prov/activity/s07-eu-ai-act"
+          ],
+          "attributed_agent": [
+            "https://noheton.org/f-ai2-r/prov/agent/claude-code"
+          ],
+          "verification_state": [
+            "https://noheton.org/f-ai2-r/prov/verification/ai-confirmed"
+          ]
+        },
+        {
+          "claim": "https://noheton.org/f-ai2-r/prov/claim/c6",
+          "generating_activity": [
+            "https://noheton.org/f-ai2-r/prov/activity/s08-paper-scaffolding"
+          ],
+          "attributed_agent": [
+            "https://noheton.org/f-ai2-r/prov/agent/claude-code"
+          ],
+          "verification_state": [
+            "https://noheton.org/f-ai2-r/prov/verification/ai-confirmed"
+          ]
+        },
+        {
+          "claim": "https://noheton.org/f-ai2-r/prov/claim/c7",
+          "generating_activity": [
+            "https://noheton.org/f-ai2-r/prov/activity/s22-vendored-gate"
+          ],
+          "attributed_agent": [
+            "https://noheton.org/f-ai2-r/prov/agent/claude-code"
+          ],
+          "verification_state": [
+            "https://noheton.org/f-ai2-r/prov/verification/ai-confirmed"
+          ]
+        },
+        {
+          "claim": "https://noheton.org/f-ai2-r/prov/claim/c8",
+          "generating_activity": [
+            "https://noheton.org/f-ai2-r/prov/activity/s47-novelty-sweep"
+          ],
+          "attributed_agent": [
+            "https://noheton.org/f-ai2-r/prov/agent/claude-code"
+          ],
+          "verification_state": [
+            "https://noheton.org/f-ai2-r/prov/verification/ai-confirmed"
+          ]
+        }
+      ],
+      "expected": [
+        {
+          "claim": "https://noheton.org/f-ai2-r/prov/claim/c1",
+          "generating_activity": [
+            "https://noheton.org/f-ai2-r/prov/activity/s01-bootstrap"
+          ],
+          "attributed_agent": [
+            "https://noheton.org/f-ai2-r/prov/agent/claude-code"
+          ],
+          "verification_state": [
+            "https://noheton.org/f-ai2-r/prov/verification/ai-confirmed"
+          ]
+        },
+        {
+          "claim": "https://noheton.org/f-ai2-r/prov/claim/c2",
+          "generating_activity": [
+            "https://noheton.org/f-ai2-r/prov/activity/s01-bootstrap"
+          ],
+          "attributed_agent": [
+            "https://noheton.org/f-ai2-r/prov/agent/claude-code"
+          ],
+          "verification_state": [
+            "https://noheton.org/f-ai2-r/prov/verification/ai-confirmed"
+          ]
+        },
+        {
+          "claim": "https://noheton.org/f-ai2-r/prov/claim/c3",
+          "generating_activity": [
+            "https://noheton.org/f-ai2-r/prov/activity/s05-literature-sweep"
+          ],
+          "attributed_agent": [
+            "https://noheton.org/f-ai2-r/prov/agent/claude-code"
+          ],
+          "verification_state": [
+            "https://noheton.org/f-ai2-r/prov/verification/ai-confirmed"
+          ]
+        },
+        {
+          "claim": "https://noheton.org/f-ai2-r/prov/claim/c4",
+          "generating_activity": [
+            "https://noheton.org/f-ai2-r/prov/activity/s06-dilution-section"
+          ],
+          "attributed_agent": [
+            "https://noheton.org/f-ai2-r/prov/agent/claude-code"
+          ],
+          "verification_state": [
+            "https://noheton.org/f-ai2-r/prov/verification/ai-confirmed"
+          ]
+        },
+        {
+          "claim": "https://noheton.org/f-ai2-r/prov/claim/c5",
+          "generating_activity": [
+            "https://noheton.org/f-ai2-r/prov/activity/s07-eu-ai-act"
+          ],
+          "attributed_agent": [
+            "https://noheton.org/f-ai2-r/prov/agent/claude-code"
+          ],
+          "verification_state": [
+            "https://noheton.org/f-ai2-r/prov/verification/ai-confirmed"
+          ]
+        },
+        {
+          "claim": "https://noheton.org/f-ai2-r/prov/claim/c6",
+          "generating_activity": [
+            "https://noheton.org/f-ai2-r/prov/activity/s08-paper-scaffolding"
+          ],
+          "attributed_agent": [
+            "https://noheton.org/f-ai2-r/prov/agent/claude-code"
+          ],
+          "verification_state": [
+            "https://noheton.org/f-ai2-r/prov/verification/ai-confirmed"
+          ]
+        },
+        {
+          "claim": "https://noheton.org/f-ai2-r/prov/claim/c7",
+          "generating_activity": [
+            "https://noheton.org/f-ai2-r/prov/activity/s22-vendored-gate"
+          ],
+          "attributed_agent": [
+            "https://noheton.org/f-ai2-r/prov/agent/claude-code"
+          ],
+          "verification_state": [
+            "https://noheton.org/f-ai2-r/prov/verification/ai-confirmed"
+          ]
+        },
+        {
+          "claim": "https://noheton.org/f-ai2-r/prov/claim/c8",
+          "generating_activity": [
+            "https://noheton.org/f-ai2-r/prov/activity/s47-novelty-sweep"
+          ],
+          "attributed_agent": [
+            "https://noheton.org/f-ai2-r/prov/agent/claude-code"
+          ],
+          "verification_state": [
+            "https://noheton.org/f-ai2-r/prov/verification/ai-confirmed"
+          ]
+        }
+      ]
+    },
+    {
+      "check": "SPARQL count cross-check",
+      "match": true,
+      "actual": {
+        "triples": 3652,
+        "sources": 90,
+        "claims": 8
+      },
+      "expected": {
+        "triples": 3652,
+        "sources": 90,
+        "claims": 8
+      }
+    }
+  ],
+  "status": "PASS",
+  "boundary": "Exact released graph only; earlier historical and Git-tree graph receipts are retained separately. Transcript replay targets archived parent-document retrieval, not bibliographic truth."
+}

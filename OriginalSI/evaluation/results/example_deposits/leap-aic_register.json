@@ -1,0 +1,293 @@
+{
+  "generations": [
+    {
+      "access": "open",
+      "agent": "Synthetic drafting activity",
+      "basis": "reported",
+      "id": "https://example.org/aic-benchmark/g-a",
+      "model": "model-m",
+      "provider": null,
+      "snapshot": null
+    },
+    {
+      "access": "open",
+      "agent": "Synthetic drafting activity",
+      "basis": "reported",
+      "id": "https://example.org/aic-benchmark/g-left",
+      "model": "model-m",
+      "provider": null,
+      "snapshot": null
+    },
+    {
+      "access": "open",
+      "agent": "Synthetic drafting activity",
+      "basis": "reported",
+      "id": "https://example.org/aic-benchmark/g-right",
+      "model": "model-m",
+      "provider": null,
+      "snapshot": null
+    },
+    {
+      "access": "open",
+      "agent": "Synthetic drafting activity",
+      "basis": "reported",
+      "id": "https://example.org/aic-benchmark/g-tip",
+      "model": "model-m",
+      "provider": null,
+      "snapshot": null
+    },
+    {
+      "access": "open",
+      "agent": "Synthetic drafting activity",
+      "basis": "reported",
+      "id": "https://example.org/aic-benchmark/g-twin",
+      "model": "model-m",
+      "provider": null,
+      "snapshot": null
+    }
+  ],
+  "profile": "LEAP-AIC/0.2",
+  "reviews": [
+    {
+      "access": "open",
+      "assessment": "supported",
+      "assessor": "Fixture procedure",
+      "evidence": "https://example.org/aic-benchmark/synthetic-assessment-record",
+      "id": "https://example.org/aic-benchmark/rev-1",
+      "use": "https://example.org/aic-benchmark/paper-A/v1#p1",
+      "version": "https://example.org/aic-benchmark/v-a"
+    },
+    {
+      "access": "open",
+      "assessment": "challenged",
+      "assessor": "Fixture procedure",
+      "evidence": "https://example.org/aic-benchmark/synthetic-assessment-record",
+      "id": "https://example.org/aic-benchmark/rev-2",
+      "use": "https://example.org/aic-benchmark/paper-A/v1#p1",
+      "version": "https://example.org/aic-benchmark/v-twin"
+    }
+  ],
+  "sources": [
+    {
+      "access": "open",
+      "id": "https://example.org/aic-benchmark/study-X/v1#table1",
+      "label": "Synthetic source passage",
+      "locator": "https://example.org/aic-benchmark/study-X/v1#table1"
+    },
+    {
+      "access": "restricted",
+      "id": "https://example.org/aic-benchmark/study-Y/v1#table2",
+      "label": "Synthetic source passage",
+      "locator": "https://example.org/aic-benchmark/study-Y/v1#table2"
+    },
+    {
+      "access": "open",
+      "id": "https://example.org/aic-benchmark/synthetic-assessment-record",
+      "label": "Fixture assessment record; supplied as test input",
+      "locator": "https://example.org/aic-benchmark/synthetic-assessment-record"
+    }
+  ],
+  "supports": [
+    {
+      "access": "open",
+      "basis": "asserted",
+      "id": "https://example.org/aic-benchmark/support-1",
+      "source": "https://example.org/aic-benchmark/study-X/v1#table1",
+      "source_selector": "table1",
+      "use": "https://example.org/aic-benchmark/paper-A/v1#p1"
+    },
+    {
+      "access": "open",
+      "basis": "asserted",
+      "id": "https://example.org/aic-benchmark/support-2",
+      "source": "https://example.org/aic-benchmark/study-Y/v1#table2",
+      "source_selector": "table2",
+      "use": "https://example.org/aic-benchmark/paper-A/v1#p2"
+    },
+    {
+      "access": "open",
+      "basis": "asserted",
+      "id": "https://example.org/aic-benchmark/support-3",
+      "source": "https://example.org/aic-benchmark/study-Y/v1#table2",
+      "source_selector": "table2",
+      "use": "https://example.org/aic-benchmark/paper-A/v2#p1"
+    }
+  ],
+  "uses": [
+    {
+      "access": "open",
+      "id": "https://example.org/aic-benchmark/paper-A/v1#p1",
+      "relation": "uses",
+      "selector": {
+        "exact": "Synthetic manuscript passage paper-A/v1#p1.",
+        "type": "TextQuoteSelector"
+      },
+      "version": "https://example.org/aic-benchmark/v-a",
+      "work": "https://example.org/aic-benchmark/paper-A/v1"
+    },
+    {
+      "access": "open",
+      "id": "https://example.org/aic-benchmark/paper-A/v1#p2",
+      "relation": "uses",
+      "selector": {
+        "exact": "Synthetic manuscript passage paper-A/v1#p2.",
+        "type": "TextQuoteSelector"
+      },
+      "version": "https://example.org/aic-benchmark/v-twin",
+      "work": "https://example.org/aic-benchmark/paper-A/v1"
+    },
+    {
+      "access": "open",
+      "id": "https://example.org/aic-benchmark/paper-A/v2#p1",
+      "relation": "uses",
+      "selector": {
+        "exact": "Synthetic manuscript passage paper-A/v2#p1.",
+        "type": "TextQuoteSelector"
+      },
+      "version": "https://example.org/aic-benchmark/v-twin",
+      "work": "https://example.org/aic-benchmark/paper-A/v2"
+    },
+    {
+      "access": "open",
+      "id": "https://example.org/aic-benchmark/paper-B/v1#fig1",
+      "relation": "uses",
+      "selector": {
+        "exact": "Synthetic manuscript passage paper-B/v1#fig1.",
+        "type": "TextQuoteSelector"
+      },
+      "version": "https://example.org/aic-benchmark/v-left",
+      "work": "https://example.org/aic-benchmark/paper-B/v1"
+    },
+    {
+      "access": "open",
+      "id": "https://example.org/aic-benchmark/paper-B/v1#methods",
+      "relation": "uses",
+      "selector": {
+        "exact": "Synthetic manuscript passage paper-B/v1#methods.",
+        "type": "TextQuoteSelector"
+      },
+      "version": "https://example.org/aic-benchmark/v-right",
+      "work": "https://example.org/aic-benchmark/paper-B/v1"
+    },
+    {
+      "access": "open",
+      "id": "https://example.org/aic-benchmark/paper-C/v1#s2",
+      "relation": "uses",
+      "selector": {
+        "exact": "Synthetic manuscript passage paper-C/v1#s2.",
+        "type": "TextQuoteSelector"
+      },
+      "version": "https://example.org/aic-benchmark/v-tip",
+      "work": "https://example.org/aic-benchmark/paper-C/v1"
+    }
+  ],
+  "versions": [
+    {
+      "access": "open",
+      "bytes_b64": "Q29lZmZpY2llbnQgMC40MC4K",
+      "creator": "Synthetic generator",
+      "dependencies": [],
+      "digest": "sha256:4e5ffc773959f406b5c478e6c2f75af93059510abbee6beb6e14000fb12f6121",
+      "generation": "https://example.org/aic-benchmark/g-a",
+      "id": "https://example.org/aic-benchmark/v-a",
+      "media_type": "text/plain; charset=utf-8"
+    },
+    {
+      "access": "open",
+      "bytes_b64": "RmlndXJlIGNhcHRpb24uCg==",
+      "creator": "Synthetic generator",
+      "dependencies": [
+        {
+          "role": "material",
+          "version": "https://example.org/aic-benchmark/v-a"
+        },
+        {
+          "role": "context",
+          "version": "https://example.org/aic-benchmark/v-twin"
+        }
+      ],
+      "digest": "sha256:8474713861fc05e183167b2ec7c963235e03528a5d65911b4bf8a1ce7d25efd4",
+      "generation": "https://example.org/aic-benchmark/g-left",
+      "id": "https://example.org/aic-benchmark/v-left",
+      "media_type": "text/plain; charset=utf-8"
+    },
+    {
+      "access": "open",
+      "bytes_b64": "TWV0aG9kIG5vdGUuCg==",
+      "creator": "Synthetic generator",
+      "dependencies": [
+        {
+          "role": "context",
+          "version": "https://example.org/aic-benchmark/v-a"
+        },
+        {
+          "role": "material",
+          "version": "https://example.org/aic-benchmark/v-twin"
+        }
+      ],
+      "digest": "sha256:b04a3a172a50cf059b2ebe3dffe7831be8ee0bfdb1d5400e802942fcd8b872cc",
+      "generation": "https://example.org/aic-benchmark/g-right",
+      "id": "https://example.org/aic-benchmark/v-right",
+      "media_type": "text/plain; charset=utf-8"
+    },
+    {
+      "access": "open",
+      "bytes_b64": "RGVyaXZlZCBzdW1tYXJ5Lgo=",
+      "creator": "Synthetic generator",
+      "dependencies": [
+        {
+          "role": "material",
+          "version": "https://example.org/aic-benchmark/v-left"
+        },
+        {
+          "role": "context",
+          "version": "https://example.org/aic-benchmark/v-right"
+        }
+      ],
+      "digest": "sha256:7a153e15c355be0303ff89b2f3a45b993c6a2cb735e633f97c580ecbf8c19525",
+      "generation": "https://example.org/aic-benchmark/g-tip",
+      "id": "https://example.org/aic-benchmark/v-tip",
+      "media_type": "text/plain; charset=utf-8"
+    },
+    {
+      "access": "open",
+      "bytes_b64": "Q29lZmZpY2llbnQgMC40MC4K",
+      "creator": "Synthetic generator",
+      "dependencies": [],
+      "digest": "sha256:4e5ffc773959f406b5c478e6c2f75af93059510abbee6beb6e14000fb12f6121",
+      "generation": "https://example.org/aic-benchmark/g-twin",
+      "id": "https://example.org/aic-benchmark/v-twin",
+      "media_type": "text/plain; charset=utf-8"
+    }
+  ],
+  "works": [
+    {
+      "access": "open",
+      "digest": "sha256:0d8551e675104d85b7f1b4cfa0c30364ec368846623243d507a01b71be348674",
+      "id": "https://example.org/aic-benchmark/paper-A/v1",
+      "label": "paper-A/v1",
+      "media_type": "text/plain; charset=utf-8"
+    },
+    {
+      "access": "open",
+      "digest": "sha256:14a4dc683a372e1898dd3a7a36978d6544d4994e74b0e433c182d271ed4e968c",
+      "id": "https://example.org/aic-benchmark/paper-A/v2",
+      "label": "paper-A/v2",
+      "media_type": "text/plain; charset=utf-8"
+    },
+    {
+      "access": "open",
+      "digest": "sha256:11b4ebecbf8e252528e83b18f413bcfe49f1cb52ef2a72614b18c6eb0154ffd4",
+      "id": "https://example.org/aic-benchmark/paper-B/v1",
+      "label": "paper-B/v1",
+      "media_type": "text/plain; charset=utf-8"
+    },
+    {
+      "access": "open",
+      "digest": "sha256:6fb87d1d0fe889d3040d688c04888427870da1c87393bea3b7c8120dc3a3e1dc",
+      "id": "https://example.org/aic-benchmark/paper-C/v1",
+      "label": "paper-C/v1",
+      "media_type": "text/plain; charset=utf-8"
+    }
+  ]
+}

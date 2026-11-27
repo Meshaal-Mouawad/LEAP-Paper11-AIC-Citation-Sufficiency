@@ -1,0 +1,16 @@
+{
+  "all_papers": {
+    "n": 636,
+    "unique_expected_top": 626,
+    "tied_top_including_expected": 9,
+    "expected_below_top": 1,
+    "worst_expected_rank": 2
+  },
+  "known_model": {
+    "n": 636,
+    "unique_expected_top": 636,
+    "tied_top_including_expected": 0,
+    "expected_below_top": 0,
+    "worst_expected_rank": 1
+  }
+}

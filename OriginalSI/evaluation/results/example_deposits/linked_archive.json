@@ -1,0 +1,115 @@
+{
+  "access_catalog": {
+    "study-X/v1#table1": "open",
+    "study-Y/v1#table2": "restricted"
+  },
+  "anchors": {
+    "paper-A/v1#p1": "v-a",
+    "paper-A/v1#p2": "v-twin",
+    "paper-A/v2#p1": "v-twin",
+    "paper-B/v1#fig1": "v-left",
+    "paper-B/v1#methods": "v-right",
+    "paper-C/v1#s2": "v-tip"
+  },
+  "declarations": {
+    "paper-A/v1": {
+      "decisions": [
+        "challenged",
+        "supported"
+      ],
+      "models": [
+        "model-m"
+      ],
+      "references": [
+        "study-X/v1#table1",
+        "study-Y/v1#table2"
+      ]
+    },
+    "paper-A/v2": {
+      "decisions": [],
+      "models": [
+        "model-m"
+      ],
+      "references": [
+        "study-Y/v1#table2"
+      ]
+    },
+    "paper-B/v1": {
+      "decisions": [],
+      "models": [
+        "model-m"
+      ],
+      "references": []
+    },
+    "paper-C/v1": {
+      "decisions": [],
+      "models": [
+        "model-m"
+      ],
+      "references": []
+    }
+  },
+  "events": [
+    {
+      "identifier": "g-a",
+      "model": "model-m"
+    },
+    {
+      "identifier": "g-left",
+      "model": "model-m"
+    },
+    {
+      "identifier": "g-right",
+      "model": "model-m"
+    },
+    {
+      "identifier": "g-tip",
+      "model": "model-m"
+    },
+    {
+      "identifier": "g-twin",
+      "model": "model-m"
+    }
+  ],
+  "outputs": {
+    "v-a": {
+      "event": "g-a",
+      "parents": [],
+      "payload_base64": "Q29lZmZpY2llbnQgMC40MC4K",
+      "sha256": "4e5ffc773959f406b5c478e6c2f75af93059510abbee6beb6e14000fb12f6121"
+    },
+    "v-left": {
+      "event": "g-left",
+      "parents": [
+        "v-a",
+        "v-twin"
+      ],
+      "payload_base64": "RmlndXJlIGNhcHRpb24uCg==",
+      "sha256": "8474713861fc05e183167b2ec7c963235e03528a5d65911b4bf8a1ce7d25efd4"
+    },
+    "v-right": {
+      "event": "g-right",
+      "parents": [
+        "v-a",
+        "v-twin"
+      ],
+      "payload_base64": "TWV0aG9kIG5vdGUuCg==",
+      "sha256": "b04a3a172a50cf059b2ebe3dffe7831be8ee0bfdb1d5400e802942fcd8b872cc"
+    },
+    "v-tip": {
+      "event": "g-tip",
+      "parents": [
+        "v-left",
+        "v-right"
+      ],
+      "payload_base64": "RGVyaXZlZCBzdW1tYXJ5Lgo=",
+      "sha256": "7a153e15c355be0303ff89b2f3a45b993c6a2cb735e633f97c580ecbf8c19525"
+    },
+    "v-twin": {
+      "event": "g-twin",
+      "parents": [],
+      "payload_base64": "Q29lZmZpY2llbnQgMC40MC4K",
+      "sha256": "4e5ffc773959f406b5c478e6c2f75af93059510abbee6beb6e14000fb12f6121"
+    }
+  }
+}

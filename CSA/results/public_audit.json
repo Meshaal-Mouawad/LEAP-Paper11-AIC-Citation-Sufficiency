@@ -1,0 +1,2547 @@
+{
+  "all": {
+    "document": {
+      "identity": {
+        "n": 30,
+        "determined": 0,
+        "ambiguous": 30,
+        "groups": 6,
+        "mixed": [
+          {
+            "selector": [
+              "Donner"
+            ],
+            "units": [
+              "Donner-01",
+              "Donner-02",
+              "Donner-03",
+              "Donner-04",
+              "Donner-05",
+              "Donner-06"
+            ],
+            "answers": [
+              "Donner-01",
+              "Donner-02",
+              "Donner-03",
+              "Donner-04",
+              "Donner-05",
+              "Donner-06"
+            ]
+          },
+          {
+            "selector": [
+              "Colombo"
+            ],
+            "units": [
+              "Colombo-01",
+              "Colombo-02",
+              "Colombo-03",
+              "Colombo-04",
+              "Colombo-05",
+              "Colombo-06"
+            ],
+            "answers": [
+              "Colombo-01",
+              "Colombo-02",
+              "Colombo-03",
+              "Colombo-04",
+              "Colombo-05",
+              "Colombo-06"
+            ]
+          },
+          {
+            "selector": [
+              "Joynt"
+            ],
+            "units": [
+              "Joynt-01",
+              "Joynt-02",
+              "Joynt-03"
+            ],
+            "answers": [
+              "Joynt-01",
+              "Joynt-02",
+              "Joynt-03"
+            ]
+          },
+          {
+            "selector": [
+              "Lee"
+            ],
+            "units": [
+              "Lee-01",
+              "Lee-02",
+              "Lee-03",
+              "Lee-04",
+              "Lee-05",
+              "Lee-06"
+            ],
+            "answers": [
+              "Lee-01",
+              "Lee-02",
+              "Lee-03",
+              "Lee-04",
+              "Lee-05",
+              "Lee-06"
+            ]
+          },
+          {
+            "selector": [
+              "Sabounchi"
+            ],
+            "units": [
+              "Sabounchi-01",
+              "Sabounchi-02",
+              "Sabounchi-03",
+              "Sabounchi-04",
+              "Sabounchi-05",
+              "Sabounchi-06"
+            ],
+            "answers": [
+              "Sabounchi-01",
+              "Sabounchi-02",
+              "Sabounchi-03",
+              "Sabounchi-04",
+              "Sabounchi-05",
+              "Sabounchi-06"
+            ]
+          },
+          {
+            "selector": [
+              "Winberg"
+            ],
+            "units": [
+              "Winberg-01",
+              "Winberg-02",
+              "Winberg-03"
+            ],
+            "answers": [
+              "Winberg-01",
+              "Winberg-02",
+              "Winberg-03"
+            ]
+          }
+        ]
+      },
+      "reported_answer": {
+        "n": 30,
+        "determined": 0,
+        "ambiguous": 30,
+        "groups": 6,
+        "mixed": [
+          {
+            "selector": [
+              "Donner"
+            ],
+            "units": [
+              "Donner-01",
+              "Donner-02",
+              "Donner-03",
+              "Donner-04",
+              "Donner-05",
+              "Donner-06"
+            ],
+            "answers": [
+              "conditions for documentary status",
+              "five requirements for ANNA",
+              "machine-in-world thought experiment",
+              "preserve or redact before deletion",
+              "three positions on human/machine distinction",
+              "understanding alone insufficient"
+            ]
+          },
+          {
+            "selector": [
+              "Colombo"
+            ],
+            "units": [
+              "Colombo-01",
+              "Colombo-02",
+              "Colombo-03",
+              "Colombo-04",
+              "Colombo-05",
+              "Colombo-06"
+            ],
+            "answers": [
+              "greater emphasis on mist",
+              "greater emphasis on sunrise",
+              "initial biodiversity request",
+              "request more biodiversity"
+            ]
+          },
+          {
+            "selector": [
+              "Joynt"
+            ],
+            "units": [
+              "Joynt-01",
+              "Joynt-02",
+              "Joynt-03"
+            ],
+            "answers": [
+              "happy nuclear plant worker without risks",
+              "nuclear power plant",
+              "turkey inside cooling tower"
+            ]
+          },
+          {
+            "selector": [
+              "Lee"
+            ],
+            "units": [
+              "Lee-01",
+              "Lee-02",
+              "Lee-03",
+              "Lee-04",
+              "Lee-05",
+              "Lee-06"
+            ],
+            "answers": [
+              "543 nm",
+              "color instead of wavelength",
+              "incorrect percentage"
+            ]
+          },
+          {
+            "selector": [
+              "Sabounchi"
+            ],
+            "units": [
+              "Sabounchi-01",
+              "Sabounchi-02",
+              "Sabounchi-03",
+              "Sabounchi-04",
+              "Sabounchi-05",
+              "Sabounchi-06"
+            ],
+            "answers": [
+              "incorrect output persisted",
+              "individual rather than population summaries",
+              "mode and some values omitted",
+              "mode omitted",
+              "regenerated values inconsistent with CSV",
+              "values truncated"
+            ]
+          },
+          {
+            "selector": [
+              "Winberg"
+            ],
+            "units": [
+              "Winberg-01",
+              "Winberg-02",
+              "Winberg-03"
+            ],
+            "answers": [
+              "50%",
+              "67%",
+              "76%"
+            ]
+          }
+        ]
+      }
+    },
+    "model": {
+      "identity": {
+        "n": 30,
+        "determined": 1,
+        "ambiguous": 29,
+        "groups": 8,
+        "mixed": [
+          {
+            "selector": [
+              "Donner",
+              "ChatGPT-4o"
+            ],
+            "units": [
+              "Donner-01",
+              "Donner-02",
+              "Donner-03",
+              "Donner-04",
+              "Donner-05",
+              "Donner-06"
+            ],
+            "answers": [
+              "Donner-01",
+              "Donner-02",
+              "Donner-03",
+              "Donner-04",
+              "Donner-05",
+              "Donner-06"
+            ]
+          },
+          {
+            "selector": [
+              "Colombo",
+              "SDXL"
+            ],
+            "units": [
+              "Colombo-01",
+              "Colombo-02"
+            ],
+            "answers": [
+              "Colombo-01",
+              "Colombo-02"
+            ]
+          },
+          {
+            "selector": [
+              "Colombo",
+              "ChatGPT-4o"
+            ],
+            "units": [
+              "Colombo-03",
+              "Colombo-04",
+              "Colombo-05",
+              "Colombo-06"
+            ],
+            "answers": [
+              "Colombo-03",
+              "Colombo-04",
+              "Colombo-05",
+              "Colombo-06"
+            ]
+          },
+          {
+            "selector": [
+              "Joynt",
+              "DALL-E 2"
+            ],
+            "units": [
+              "Joynt-01",
+              "Joynt-02"
+            ],
+            "answers": [
+              "Joynt-01",
+              "Joynt-02"
+            ]
+          },
+          {
+            "selector": [
+              "Lee",
+              "ChatGPT 3.5"
+            ],
+            "units": [
+              "Lee-01",
+              "Lee-02",
+              "Lee-03",
+              "Lee-04",
+              "Lee-05",
+              "Lee-06"
+            ],
+            "answers": [
+              "Lee-01",
+              "Lee-02",
+              "Lee-03",
+              "Lee-04",
+              "Lee-05",
+              "Lee-06"
+            ]
+          },
+          {
+            "selector": [
+              "Sabounchi",
+              "ChatGPT 5.3"
+            ],
+            "units": [
+              "Sabounchi-01",
+              "Sabounchi-02",
+              "Sabounchi-03",
+              "Sabounchi-04",
+              "Sabounchi-05",
+              "Sabounchi-06"
+            ],
+            "answers": [
+              "Sabounchi-01",
+              "Sabounchi-02",
+              "Sabounchi-03",
+              "Sabounchi-04",
+              "Sabounchi-05",
+              "Sabounchi-06"
+            ]
+          },
+          {
+            "selector": [
+              "Winberg",
+              "ChatGPT4.0 Pro (as reported)"
+            ],
+            "units": [
+              "Winberg-01",
+              "Winberg-02",
+              "Winberg-03"
+            ],
+            "answers": [
+              "Winberg-01",
+              "Winberg-02",
+              "Winberg-03"
+            ]
+          }
+        ]
+      },
+      "reported_answer": {
+        "n": 30,
+        "determined": 1,
+        "ambiguous": 29,
+        "groups": 8,
+        "mixed": [
+          {
+            "selector": [
+              "Donner",
+              "ChatGPT-4o"
+            ],
+            "units": [
+              "Donner-01",
+              "Donner-02",
+              "Donner-03",
+              "Donner-04",
+              "Donner-05",
+              "Donner-06"
+            ],
+            "answers": [
+              "conditions for documentary status",
+              "five requirements for ANNA",
+              "machine-in-world thought experiment",
+              "preserve or redact before deletion",
+              "three positions on human/machine distinction",
+              "understanding alone insufficient"
+            ]
+          },
+          {
+            "selector": [
+              "Colombo",
+              "SDXL"
+            ],
+            "units": [
+              "Colombo-01",
+              "Colombo-02"
+            ],
+            "answers": [
+              "greater emphasis on mist",
+              "greater emphasis on sunrise"
+            ]
+          },
+          {
+            "selector": [
+              "Colombo",
+              "ChatGPT-4o"
+            ],
+            "units": [
+              "Colombo-03",
+              "Colombo-04",
+              "Colombo-05",
+              "Colombo-06"
+            ],
+            "answers": [
+              "initial biodiversity request",
+              "request more biodiversity"
+            ]
+          },
+          {
+            "selector": [
+              "Joynt",
+              "DALL-E 2"
+            ],
+            "units": [
+              "Joynt-01",
+              "Joynt-02"
+            ],
+            "answers": [
+              "happy nuclear plant worker without risks",
+              "turkey inside cooling tower"
+            ]
+          },
+          {
+            "selector": [
+              "Lee",
+              "ChatGPT 3.5"
+            ],
+            "units": [
+              "Lee-01",
+              "Lee-02",
+              "Lee-03",
+              "Lee-04",
+              "Lee-05",
+              "Lee-06"
+            ],
+            "answers": [
+              "543 nm",
+              "color instead of wavelength",
+              "incorrect percentage"
+            ]
+          },
+          {
+            "selector": [
+              "Sabounchi",
+              "ChatGPT 5.3"
+            ],
+            "units": [
+              "Sabounchi-01",
+              "Sabounchi-02",
+              "Sabounchi-03",
+              "Sabounchi-04",
+              "Sabounchi-05",
+              "Sabounchi-06"
+            ],
+            "answers": [
+              "incorrect output persisted",
+              "individual rather than population summaries",
+              "mode and some values omitted",
+              "mode omitted",
+              "regenerated values inconsistent with CSV",
+              "values truncated"
+            ]
+          },
+          {
+            "selector": [
+              "Winberg",
+              "ChatGPT4.0 Pro (as reported)"
+            ],
+            "units": [
+              "Winberg-01",
+              "Winberg-02",
+              "Winberg-03"
+            ],
+            "answers": [
+              "50%",
+              "67%",
+              "76%"
+            ]
+          }
+        ]
+      }
+    },
+    "task": {
+      "identity": {
+        "n": 30,
+        "determined": 15,
+        "ambiguous": 15,
+        "groups": 20,
+        "mixed": [
+          {
+            "selector": [
+              "Donner",
+              "ChatGPT-4o",
+              "dialogue proper",
+              "AI turn"
+            ],
+            "units": [
+              "Donner-01",
+              "Donner-02",
+              "Donner-03",
+              "Donner-04",
+              "Donner-05",
+              "Donner-06"
+            ],
+            "answers": [
+              "Donner-01",
+              "Donner-02",
+              "Donner-03",
+              "Donner-04",
+              "Donner-05",
+              "Donner-06"
+            ]
+          },
+          {
+            "selector": [
+              "Colombo",
+              "SDXL",
+              "weighted prompt experiment",
+              "weighting"
+            ],
+            "units": [
+              "Colombo-01",
+              "Colombo-02"
+            ],
+            "answers": [
+              "Colombo-01",
+              "Colombo-02"
+            ]
+          },
+          {
+            "selector": [
+              "Colombo",
+              "ChatGPT-4o",
+              "biodiversity sequence",
+              "repeat"
+            ],
+            "units": [
+              "Colombo-04",
+              "Colombo-05",
+              "Colombo-06"
+            ],
+            "answers": [
+              "Colombo-04",
+              "Colombo-05",
+              "Colombo-06"
+            ]
+          },
+          {
+            "selector": [
+              "Joynt",
+              "DALL-E 2",
+              "nuclear images",
+              "illustration"
+            ],
+            "units": [
+              "Joynt-01",
+              "Joynt-02"
+            ],
+            "answers": [
+              "Joynt-01",
+              "Joynt-02"
+            ]
+          },
+          {
+            "selector": [
+              "Lee",
+              "ChatGPT 3.5",
+              "quantum efficiency",
+              "Prompt 3"
+            ],
+            "units": [
+              "Lee-05",
+              "Lee-06"
+            ],
+            "answers": [
+              "Lee-05",
+              "Lee-06"
+            ]
+          }
+        ]
+      },
+      "reported_answer": {
+        "n": 30,
+        "determined": 20,
+        "ambiguous": 10,
+        "groups": 20,
+        "mixed": [
+          {
+            "selector": [
+              "Donner",
+              "ChatGPT-4o",
+              "dialogue proper",
+              "AI turn"
+            ],
+            "units": [
+              "Donner-01",
+              "Donner-02",
+              "Donner-03",
+              "Donner-04",
+              "Donner-05",
+              "Donner-06"
+            ],
+            "answers": [
+              "conditions for documentary status",
+              "five requirements for ANNA",
+              "machine-in-world thought experiment",
+              "preserve or redact before deletion",
+              "three positions on human/machine distinction",
+              "understanding alone insufficient"
+            ]
+          },
+          {
+            "selector": [
+              "Colombo",
+              "SDXL",
+              "weighted prompt experiment",
+              "weighting"
+            ],
+            "units": [
+              "Colombo-01",
+              "Colombo-02"
+            ],
+            "answers": [
+              "greater emphasis on mist",
+              "greater emphasis on sunrise"
+            ]
+          },
+          {
+            "selector": [
+              "Joynt",
+              "DALL-E 2",
+              "nuclear images",
+              "illustration"
+            ],
+            "units": [
+              "Joynt-01",
+              "Joynt-02"
+            ],
+            "answers": [
+              "happy nuclear plant worker without risks",
+              "turkey inside cooling tower"
+            ]
+          }
+        ]
+      }
+    },
+    "component": {
+      "identity": {
+        "n": 30,
+        "determined": 30,
+        "ambiguous": 0,
+        "groups": 30,
+        "mixed": []
+      },
+      "reported_answer": {
+        "n": 30,
+        "determined": 30,
+        "ambiguous": 0,
+        "groups": 30,
+        "mixed": []
+      }
+    }
+  },
+  "development": {
+    "document": {
+      "identity": {
+        "n": 15,
+        "determined": 0,
+        "ambiguous": 15,
+        "groups": 3,
+        "mixed": [
+          {
+            "selector": [
+              "Donner"
+            ],
+            "units": [
+              "Donner-01",
+              "Donner-02",
+              "Donner-03",
+              "Donner-04",
+              "Donner-05",
+              "Donner-06"
+            ],
+            "answers": [
+              "Donner-01",
+              "Donner-02",
+              "Donner-03",
+              "Donner-04",
+              "Donner-05",
+              "Donner-06"
+            ]
+          },
+          {
+            "selector": [
+              "Colombo"
+            ],
+            "units": [
+              "Colombo-01",
+              "Colombo-02",
+              "Colombo-03",
+              "Colombo-04",
+              "Colombo-05",
+              "Colombo-06"
+            ],
+            "answers": [
+              "Colombo-01",
+              "Colombo-02",
+              "Colombo-03",
+              "Colombo-04",
+              "Colombo-05",
+              "Colombo-06"
+            ]
+          },
+          {
+            "selector": [
+              "Winberg"
+            ],
+            "units": [
+              "Winberg-01",
+              "Winberg-02",
+              "Winberg-03"
+            ],
+            "answers": [
+              "Winberg-01",
+              "Winberg-02",
+              "Winberg-03"
+            ]
+          }
+        ]
+      },
+      "reported_answer": {
+        "n": 15,
+        "determined": 0,
+        "ambiguous": 15,
+        "groups": 3,
+        "mixed": [
+          {
+            "selector": [
+              "Donner"
+            ],
+            "units": [
+              "Donner-01",
+              "Donner-02",
+              "Donner-03",
+              "Donner-04",
+              "Donner-05",
+              "Donner-06"
+            ],
+            "answers": [
+              "conditions for documentary status",
+              "five requirements for ANNA",
+              "machine-in-world thought experiment",
+              "preserve or redact before deletion",
+              "three positions on human/machine distinction",
+              "understanding alone insufficient"
+            ]
+          },
+          {
+            "selector": [
+              "Colombo"
+            ],
+            "units": [
+              "Colombo-01",
+              "Colombo-02",
+              "Colombo-03",
+              "Colombo-04",
+              "Colombo-05",
+              "Colombo-06"
+            ],
+            "answers": [
+              "greater emphasis on mist",
+              "greater emphasis on sunrise",
+              "initial biodiversity request",
+              "request more biodiversity"
+            ]
+          },
+          {
+            "selector": [
+              "Winberg"
+            ],
+            "units": [
+              "Winberg-01",
+              "Winberg-02",
+              "Winberg-03"
+            ],
+            "answers": [
+              "50%",
+              "67%",
+              "76%"
+            ]
+          }
+        ]
+      }
+    },
+    "model": {
+      "identity": {
+        "n": 15,
+        "determined": 0,
+        "ambiguous": 15,
+        "groups": 4,
+        "mixed": [
+          {
+            "selector": [
+              "Donner",
+              "ChatGPT-4o"
+            ],
+            "units": [
+              "Donner-01",
+              "Donner-02",
+              "Donner-03",
+              "Donner-04",
+              "Donner-05",
+              "Donner-06"
+            ],
+            "answers": [
+              "Donner-01",
+              "Donner-02",
+              "Donner-03",
+              "Donner-04",
+              "Donner-05",
+              "Donner-06"
+            ]
+          },
+          {
+            "selector": [
+              "Colombo",
+              "SDXL"
+            ],
+            "units": [
+              "Colombo-01",
+              "Colombo-02"
+            ],
+            "answers": [
+              "Colombo-01",
+              "Colombo-02"
+            ]
+          },
+          {
+            "selector": [
+              "Colombo",
+              "ChatGPT-4o"
+            ],
+            "units": [
+              "Colombo-03",
+              "Colombo-04",
+              "Colombo-05",
+              "Colombo-06"
+            ],
+            "answers": [
+              "Colombo-03",
+              "Colombo-04",
+              "Colombo-05",
+              "Colombo-06"
+            ]
+          },
+          {
+            "selector": [
+              "Winberg",
+              "ChatGPT4.0 Pro (as reported)"
+            ],
+            "units": [
+              "Winberg-01",
+              "Winberg-02",
+              "Winberg-03"
+            ],
+            "answers": [
+              "Winberg-01",
+              "Winberg-02",
+              "Winberg-03"
+            ]
+          }
+        ]
+      },
+      "reported_answer": {
+        "n": 15,
+        "determined": 0,
+        "ambiguous": 15,
+        "groups": 4,
+        "mixed": [
+          {
+            "selector": [
+              "Donner",
+              "ChatGPT-4o"
+            ],
+            "units": [
+              "Donner-01",
+              "Donner-02",
+              "Donner-03",
+              "Donner-04",
+              "Donner-05",
+              "Donner-06"
+            ],
+            "answers": [
+              "conditions for documentary status",
+              "five requirements for ANNA",
+              "machine-in-world thought experiment",
+              "preserve or redact before deletion",
+              "three positions on human/machine distinction",
+              "understanding alone insufficient"
+            ]
+          },
+          {
+            "selector": [
+              "Colombo",
+              "SDXL"
+            ],
+            "units": [
+              "Colombo-01",
+              "Colombo-02"
+            ],
+            "answers": [
+              "greater emphasis on mist",
+              "greater emphasis on sunrise"
+            ]
+          },
+          {
+            "selector": [
+              "Colombo",
+              "ChatGPT-4o"
+            ],
+            "units": [
+              "Colombo-03",
+              "Colombo-04",
+              "Colombo-05",
+              "Colombo-06"
+            ],
+            "answers": [
+              "initial biodiversity request",
+              "request more biodiversity"
+            ]
+          },
+          {
+            "selector": [
+              "Winberg",
+              "ChatGPT4.0 Pro (as reported)"
+            ],
+            "units": [
+              "Winberg-01",
+              "Winberg-02",
+              "Winberg-03"
+            ],
+            "answers": [
+              "50%",
+              "67%",
+              "76%"
+            ]
+          }
+        ]
+      }
+    },
+    "task": {
+      "identity": {
+        "n": 15,
+        "determined": 4,
+        "ambiguous": 11,
+        "groups": 7,
+        "mixed": [
+          {
+            "selector": [
+              "Donner",
+              "ChatGPT-4o",
+              "dialogue proper",
+              "AI turn"
+            ],
+            "units": [
+              "Donner-01",
+              "Donner-02",
+              "Donner-03",
+              "Donner-04",
+              "Donner-05",
+              "Donner-06"
+            ],
+            "answers": [
+              "Donner-01",
+              "Donner-02",
+              "Donner-03",
+              "Donner-04",
+              "Donner-05",
+              "Donner-06"
+            ]
+          },
+          {
+            "selector": [
+              "Colombo",
+              "SDXL",
+              "weighted prompt experiment",
+              "weighting"
+            ],
+            "units": [
+              "Colombo-01",
+              "Colombo-02"
+            ],
+            "answers": [
+              "Colombo-01",
+              "Colombo-02"
+            ]
+          },
+          {
+            "selector": [
+              "Colombo",
+              "ChatGPT-4o",
+              "biodiversity sequence",
+              "repeat"
+            ],
+            "units": [
+              "Colombo-04",
+              "Colombo-05",
+              "Colombo-06"
+            ],
+            "answers": [
+              "Colombo-04",
+              "Colombo-05",
+              "Colombo-06"
+            ]
+          }
+        ]
+      },
+      "reported_answer": {
+        "n": 15,
+        "determined": 7,
+        "ambiguous": 8,
+        "groups": 7,
+        "mixed": [
+          {
+            "selector": [
+              "Donner",
+              "ChatGPT-4o",
+              "dialogue proper",
+              "AI turn"
+            ],
+            "units": [
+              "Donner-01",
+              "Donner-02",
+              "Donner-03",
+              "Donner-04",
+              "Donner-05",
+              "Donner-06"
+            ],
+            "answers": [
+              "conditions for documentary status",
+              "five requirements for ANNA",
+              "machine-in-world thought experiment",
+              "preserve or redact before deletion",
+              "three positions on human/machine distinction",
+              "understanding alone insufficient"
+            ]
+          },
+          {
+            "selector": [
+              "Colombo",
+              "SDXL",
+              "weighted prompt experiment",
+              "weighting"
+            ],
+            "units": [
+              "Colombo-01",
+              "Colombo-02"
+            ],
+            "answers": [
+              "greater emphasis on mist",
+              "greater emphasis on sunrise"
+            ]
+          }
+        ]
+      }
+    },
+    "component": {
+      "identity": {
+        "n": 15,
+        "determined": 15,
+        "ambiguous": 0,
+        "groups": 15,
+        "mixed": []
+      },
+      "reported_answer": {
+        "n": 15,
+        "determined": 15,
+        "ambiguous": 0,
+        "groups": 15,
+        "mixed": []
+      }
+    }
+  },
+  "held_out": {
+    "document": {
+      "identity": {
+        "n": 15,
+        "determined": 0,
+        "ambiguous": 15,
+        "groups": 3,
+        "mixed": [
+          {
+            "selector": [
+              "Joynt"
+            ],
+            "units": [
+              "Joynt-01",
+              "Joynt-02",
+              "Joynt-03"
+            ],
+            "answers": [
+              "Joynt-01",
+              "Joynt-02",
+              "Joynt-03"
+            ]
+          },
+          {
+            "selector": [
+              "Lee"
+            ],
+            "units": [
+              "Lee-01",
+              "Lee-02",
+              "Lee-03",
+              "Lee-04",
+              "Lee-05",
+              "Lee-06"
+            ],
+            "answers": [
+              "Lee-01",
+              "Lee-02",
+              "Lee-03",
+              "Lee-04",
+              "Lee-05",
+              "Lee-06"
+            ]
+          },
+          {
+            "selector": [
+              "Sabounchi"
+            ],
+            "units": [
+              "Sabounchi-01",
+              "Sabounchi-02",
+              "Sabounchi-03",
+              "Sabounchi-04",
+              "Sabounchi-05",
+              "Sabounchi-06"
+            ],
+            "answers": [
+              "Sabounchi-01",
+              "Sabounchi-02",
+              "Sabounchi-03",
+              "Sabounchi-04",
+              "Sabounchi-05",
+              "Sabounchi-06"
+            ]
+          }
+        ]
+      },
+      "reported_answer": {
+        "n": 15,
+        "determined": 0,
+        "ambiguous": 15,
+        "groups": 3,
+        "mixed": [
+          {
+            "selector": [
+              "Joynt"
+            ],
+            "units": [
+              "Joynt-01",
+              "Joynt-02",
+              "Joynt-03"
+            ],
+            "answers": [
+              "happy nuclear plant worker without risks",
+              "nuclear power plant",
+              "turkey inside cooling tower"
+            ]
+          },
+          {
+            "selector": [
+              "Lee"
+            ],
+            "units": [
+              "Lee-01",
+              "Lee-02",
+              "Lee-03",
+              "Lee-04",
+              "Lee-05",
+              "Lee-06"
+            ],
+            "answers": [
+              "543 nm",
+              "color instead of wavelength",
+              "incorrect percentage"
+            ]
+          },
+          {
+            "selector": [
+              "Sabounchi"
+            ],
+            "units": [
+              "Sabounchi-01",
+              "Sabounchi-02",
+              "Sabounchi-03",
+              "Sabounchi-04",
+              "Sabounchi-05",
+              "Sabounchi-06"
+            ],
+            "answers": [
+              "incorrect output persisted",
+              "individual rather than population summaries",
+              "mode and some values omitted",
+              "mode omitted",
+              "regenerated values inconsistent with CSV",
+              "values truncated"
+            ]
+          }
+        ]
+      }
+    },
+    "model": {
+      "identity": {
+        "n": 15,
+        "determined": 1,
+        "ambiguous": 14,
+        "groups": 4,
+        "mixed": [
+          {
+            "selector": [
+              "Joynt",
+              "DALL-E 2"
+            ],
+            "units": [
+              "Joynt-01",
+              "Joynt-02"
+            ],
+            "answers": [
+              "Joynt-01",
+              "Joynt-02"
+            ]
+          },
+          {
+            "selector": [
+              "Lee",
+              "ChatGPT 3.5"
+            ],
+            "units": [
+              "Lee-01",
+              "Lee-02",
+              "Lee-03",
+              "Lee-04",
+              "Lee-05",
+              "Lee-06"
+            ],
+            "answers": [
+              "Lee-01",
+              "Lee-02",
+              "Lee-03",
+              "Lee-04",
+              "Lee-05",
+              "Lee-06"
+            ]
+          },
+          {
+            "selector": [
+              "Sabounchi",
+              "ChatGPT 5.3"
+            ],
+            "units": [
+              "Sabounchi-01",
+              "Sabounchi-02",
+              "Sabounchi-03",
+              "Sabounchi-04",
+              "Sabounchi-05",
+              "Sabounchi-06"
+            ],
+            "answers": [
+              "Sabounchi-01",
+              "Sabounchi-02",
+              "Sabounchi-03",
+              "Sabounchi-04",
+              "Sabounchi-05",
+              "Sabounchi-06"
+            ]
+          }
+        ]
+      },
+      "reported_answer": {
+        "n": 15,
+        "determined": 1,
+        "ambiguous": 14,
+        "groups": 4,
+        "mixed": [
+          {
+            "selector": [
+              "Joynt",
+              "DALL-E 2"
+            ],
+            "units": [
+              "Joynt-01",
+              "Joynt-02"
+            ],
+            "answers": [
+              "happy nuclear plant worker without risks",
+              "turkey inside cooling tower"
+            ]
+          },
+          {
+            "selector": [
+              "Lee",
+              "ChatGPT 3.5"
+            ],
+            "units": [
+              "Lee-01",
+              "Lee-02",
+              "Lee-03",
+              "Lee-04",
+              "Lee-05",
+              "Lee-06"
+            ],
+            "answers": [
+              "543 nm",
+              "color instead of wavelength",
+              "incorrect percentage"
+            ]
+          },
+          {
+            "selector": [
+              "Sabounchi",
+              "ChatGPT 5.3"
+            ],
+            "units": [
+              "Sabounchi-01",
+              "Sabounchi-02",
+              "Sabounchi-03",
+              "Sabounchi-04",
+              "Sabounchi-05",
+              "Sabounchi-06"
+            ],
+            "answers": [
+              "incorrect output persisted",
+              "individual rather than population summaries",
+              "mode and some values omitted",
+              "mode omitted",
+              "regenerated values inconsistent with CSV",
+              "values truncated"
+            ]
+          }
+        ]
+      }
+    },
+    "task": {
+      "identity": {
+        "n": 15,
+        "determined": 11,
+        "ambiguous": 4,
+        "groups": 13,
+        "mixed": [
+          {
+            "selector": [
+              "Joynt",
+              "DALL-E 2",
+              "nuclear images",
+              "illustration"
+            ],
+            "units": [
+              "Joynt-01",
+              "Joynt-02"
+            ],
+            "answers": [
+              "Joynt-01",
+              "Joynt-02"
+            ]
+          },
+          {
+            "selector": [
+              "Lee",
+              "ChatGPT 3.5",
+              "quantum efficiency",
+              "Prompt 3"
+            ],
+            "units": [
+              "Lee-05",
+              "Lee-06"
+            ],
+            "answers": [
+              "Lee-05",
+              "Lee-06"
+            ]
+          }
+        ]
+      },
+      "reported_answer": {
+        "n": 15,
+        "determined": 13,
+        "ambiguous": 2,
+        "groups": 13,
+        "mixed": [
+          {
+            "selector": [
+              "Joynt",
+              "DALL-E 2",
+              "nuclear images",
+              "illustration"
+            ],
+            "units": [
+              "Joynt-01",
+              "Joynt-02"
+            ],
+            "answers": [
+              "happy nuclear plant worker without risks",
+              "turkey inside cooling tower"
+            ]
+          }
+        ]
+      }
+    },
+    "component": {
+      "identity": {
+        "n": 15,
+        "determined": 15,
+        "ambiguous": 0,
+        "groups": 15,
+        "mixed": []
+      },
+      "reported_answer": {
+        "n": 15,
+        "determined": 15,
+        "ambiguous": 0,
+        "groups": 15,
+        "mixed": []
+      }
+    }
+  },
+  "Donner": {
+    "document": {
+      "identity": {
+        "n": 6,
+        "determined": 0,
+        "ambiguous": 6,
+        "groups": 1,
+        "mixed": [
+          {
+            "selector": [
+              "Donner"
+            ],
+            "units": [
+              "Donner-01",
+              "Donner-02",
+              "Donner-03",
+              "Donner-04",
+              "Donner-05",
+              "Donner-06"
+            ],
+            "answers": [
+              "Donner-01",
+              "Donner-02",
+              "Donner-03",
+              "Donner-04",
+              "Donner-05",
+              "Donner-06"
+            ]
+          }
+        ]
+      },
+      "reported_answer": {
+        "n": 6,
+        "determined": 0,
+        "ambiguous": 6,
+        "groups": 1,
+        "mixed": [
+          {
+            "selector": [
+              "Donner"
+            ],
+            "units": [
+              "Donner-01",
+              "Donner-02",
+              "Donner-03",
+              "Donner-04",
+              "Donner-05",
+              "Donner-06"
+            ],
+            "answers": [
+              "conditions for documentary status",
+              "five requirements for ANNA",
+              "machine-in-world thought experiment",
+              "preserve or redact before deletion",
+              "three positions on human/machine distinction",
+              "understanding alone insufficient"
+            ]
+          }
+        ]
+      }
+    },
+    "model": {
+      "identity": {
+        "n": 6,
+        "determined": 0,
+        "ambiguous": 6,
+        "groups": 1,
+        "mixed": [
+          {
+            "selector": [
+              "Donner",
+              "ChatGPT-4o"
+            ],
+            "units": [
+              "Donner-01",
+              "Donner-02",
+              "Donner-03",
+              "Donner-04",
+              "Donner-05",
+              "Donner-06"
+            ],
+            "answers": [
+              "Donner-01",
+              "Donner-02",
+              "Donner-03",
+              "Donner-04",
+              "Donner-05",
+              "Donner-06"
+            ]
+          }
+        ]
+      },
+      "reported_answer": {
+        "n": 6,
+        "determined": 0,
+        "ambiguous": 6,
+        "groups": 1,
+        "mixed": [
+          {
+            "selector": [
+              "Donner",
+              "ChatGPT-4o"
+            ],
+            "units": [
+              "Donner-01",
+              "Donner-02",
+              "Donner-03",
+              "Donner-04",
+              "Donner-05",
+              "Donner-06"
+            ],
+            "answers": [
+              "conditions for documentary status",
+              "five requirements for ANNA",
+              "machine-in-world thought experiment",
+              "preserve or redact before deletion",
+              "three positions on human/machine distinction",
+              "understanding alone insufficient"
+            ]
+          }
+        ]
+      }
+    },
+    "task": {
+      "identity": {
+        "n": 6,
+        "determined": 0,
+        "ambiguous": 6,
+        "groups": 1,
+        "mixed": [
+          {
+            "selector": [
+              "Donner",
+              "ChatGPT-4o",
+              "dialogue proper",
+              "AI turn"
+            ],
+            "units": [
+              "Donner-01",
+              "Donner-02",
+              "Donner-03",
+              "Donner-04",
+              "Donner-05",
+              "Donner-06"
+            ],
+            "answers": [
+              "Donner-01",
+              "Donner-02",
+              "Donner-03",
+              "Donner-04",
+              "Donner-05",
+              "Donner-06"
+            ]
+          }
+        ]
+      },
+      "reported_answer": {
+        "n": 6,
+        "determined": 0,
+        "ambiguous": 6,
+        "groups": 1,
+        "mixed": [
+          {
+            "selector": [
+              "Donner",
+              "ChatGPT-4o",
+              "dialogue proper",
+              "AI turn"
+            ],
+            "units": [
+              "Donner-01",
+              "Donner-02",
+              "Donner-03",
+              "Donner-04",
+              "Donner-05",
+              "Donner-06"
+            ],
+            "answers": [
+              "conditions for documentary status",
+              "five requirements for ANNA",
+              "machine-in-world thought experiment",
+              "preserve or redact before deletion",
+              "three positions on human/machine distinction",
+              "understanding alone insufficient"
+            ]
+          }
+        ]
+      }
+    },
+    "component": {
+      "identity": {
+        "n": 6,
+        "determined": 6,
+        "ambiguous": 0,
+        "groups": 6,
+        "mixed": []
+      },
+      "reported_answer": {
+        "n": 6,
+        "determined": 6,
+        "ambiguous": 0,
+        "groups": 6,
+        "mixed": []
+      }
+    }
+  },
+  "Colombo": {
+    "document": {
+      "identity": {
+        "n": 6,
+        "determined": 0,
+        "ambiguous": 6,
+        "groups": 1,
+        "mixed": [
+          {
+            "selector": [
+              "Colombo"
+            ],
+            "units": [
+              "Colombo-01",
+              "Colombo-02",
+              "Colombo-03",
+              "Colombo-04",
+              "Colombo-05",
+              "Colombo-06"
+            ],
+            "answers": [
+              "Colombo-01",
+              "Colombo-02",
+              "Colombo-03",
+              "Colombo-04",
+              "Colombo-05",
+              "Colombo-06"
+            ]
+          }
+        ]
+      },
+      "reported_answer": {
+        "n": 6,
+        "determined": 0,
+        "ambiguous": 6,
+        "groups": 1,
+        "mixed": [
+          {
+            "selector": [
+              "Colombo"
+            ],
+            "units": [
+              "Colombo-01",
+              "Colombo-02",
+              "Colombo-03",
+              "Colombo-04",
+              "Colombo-05",
+              "Colombo-06"
+            ],
+            "answers": [
+              "greater emphasis on mist",
+              "greater emphasis on sunrise",
+              "initial biodiversity request",
+              "request more biodiversity"
+            ]
+          }
+        ]
+      }
+    },
+    "model": {
+      "identity": {
+        "n": 6,
+        "determined": 0,
+        "ambiguous": 6,
+        "groups": 2,
+        "mixed": [
+          {
+            "selector": [
+              "Colombo",
+              "SDXL"
+            ],
+            "units": [
+              "Colombo-01",
+              "Colombo-02"
+            ],
+            "answers": [
+              "Colombo-01",
+              "Colombo-02"
+            ]
+          },
+          {
+            "selector": [
+              "Colombo",
+              "ChatGPT-4o"
+            ],
+            "units": [
+              "Colombo-03",
+              "Colombo-04",
+              "Colombo-05",
+              "Colombo-06"
+            ],
+            "answers": [
+              "Colombo-03",
+              "Colombo-04",
+              "Colombo-05",
+              "Colombo-06"
+            ]
+          }
+        ]
+      },
+      "reported_answer": {
+        "n": 6,
+        "determined": 0,
+        "ambiguous": 6,
+        "groups": 2,
+        "mixed": [
+          {
+            "selector": [
+              "Colombo",
+              "SDXL"
+            ],
+            "units": [
+              "Colombo-01",
+              "Colombo-02"
+            ],
+            "answers": [
+              "greater emphasis on mist",
+              "greater emphasis on sunrise"
+            ]
+          },
+          {
+            "selector": [
+              "Colombo",
+              "ChatGPT-4o"
+            ],
+            "units": [
+              "Colombo-03",
+              "Colombo-04",
+              "Colombo-05",
+              "Colombo-06"
+            ],
+            "answers": [
+              "initial biodiversity request",
+              "request more biodiversity"
+            ]
+          }
+        ]
+      }
+    },
+    "task": {
+      "identity": {
+        "n": 6,
+        "determined": 1,
+        "ambiguous": 5,
+        "groups": 3,
+        "mixed": [
+          {
+            "selector": [
+              "Colombo",
+              "SDXL",
+              "weighted prompt experiment",
+              "weighting"
+            ],
+            "units": [
+              "Colombo-01",
+              "Colombo-02"
+            ],
+            "answers": [
+              "Colombo-01",
+              "Colombo-02"
+            ]
+          },
+          {
+            "selector": [
+              "Colombo",
+              "ChatGPT-4o",
+              "biodiversity sequence",
+              "repeat"
+            ],
+            "units": [
+              "Colombo-04",
+              "Colombo-05",
+              "Colombo-06"
+            ],
+            "answers": [
+              "Colombo-04",
+              "Colombo-05",
+              "Colombo-06"
+            ]
+          }
+        ]
+      },
+      "reported_answer": {
+        "n": 6,
+        "determined": 4,
+        "ambiguous": 2,
+        "groups": 3,
+        "mixed": [
+          {
+            "selector": [
+              "Colombo",
+              "SDXL",
+              "weighted prompt experiment",
+              "weighting"
+            ],
+            "units": [
+              "Colombo-01",
+              "Colombo-02"
+            ],
+            "answers": [
+              "greater emphasis on mist",
+              "greater emphasis on sunrise"
+            ]
+          }
+        ]
+      }
+    },
+    "component": {
+      "identity": {
+        "n": 6,
+        "determined": 6,
+        "ambiguous": 0,
+        "groups": 6,
+        "mixed": []
+      },
+      "reported_answer": {
+        "n": 6,
+        "determined": 6,
+        "ambiguous": 0,
+        "groups": 6,
+        "mixed": []
+      }
+    }
+  },
+  "Joynt": {
+    "document": {
+      "identity": {
+        "n": 3,
+        "determined": 0,
+        "ambiguous": 3,
+        "groups": 1,
+        "mixed": [
+          {
+            "selector": [
+              "Joynt"
+            ],
+            "units": [
+              "Joynt-01",
+              "Joynt-02",
+              "Joynt-03"
+            ],
+            "answers": [
+              "Joynt-01",
+              "Joynt-02",
+              "Joynt-03"
+            ]
+          }
+        ]
+      },
+      "reported_answer": {
+        "n": 3,
+        "determined": 0,
+        "ambiguous": 3,
+        "groups": 1,
+        "mixed": [
+          {
+            "selector": [
+              "Joynt"
+            ],
+            "units": [
+              "Joynt-01",
+              "Joynt-02",
+              "Joynt-03"
+            ],
+            "answers": [
+              "happy nuclear plant worker without risks",
+              "nuclear power plant",
+              "turkey inside cooling tower"
+            ]
+          }
+        ]
+      }
+    },
+    "model": {
+      "identity": {
+        "n": 3,
+        "determined": 1,
+        "ambiguous": 2,
+        "groups": 2,
+        "mixed": [
+          {
+            "selector": [
+              "Joynt",
+              "DALL-E 2"
+            ],
+            "units": [
+              "Joynt-01",
+              "Joynt-02"
+            ],
+            "answers": [
+              "Joynt-01",
+              "Joynt-02"
+            ]
+          }
+        ]
+      },
+      "reported_answer": {
+        "n": 3,
+        "determined": 1,
+        "ambiguous": 2,
+        "groups": 2,
+        "mixed": [
+          {
+            "selector": [
+              "Joynt",
+              "DALL-E 2"
+            ],
+            "units": [
+              "Joynt-01",
+              "Joynt-02"
+            ],
+            "answers": [
+              "happy nuclear plant worker without risks",
+              "turkey inside cooling tower"
+            ]
+          }
+        ]
+      }
+    },
+    "task": {
+      "identity": {
+        "n": 3,
+        "determined": 1,
+        "ambiguous": 2,
+        "groups": 2,
+        "mixed": [
+          {
+            "selector": [
+              "Joynt",
+              "DALL-E 2",
+              "nuclear images",
+              "illustration"
+            ],
+            "units": [
+              "Joynt-01",
+              "Joynt-02"
+            ],
+            "answers": [
+              "Joynt-01",
+              "Joynt-02"
+            ]
+          }
+        ]
+      },
+      "reported_answer": {
+        "n": 3,
+        "determined": 1,
+        "ambiguous": 2,
+        "groups": 2,
+        "mixed": [
+          {
+            "selector": [
+              "Joynt",
+              "DALL-E 2",
+              "nuclear images",
+              "illustration"
+            ],
+            "units": [
+              "Joynt-01",
+              "Joynt-02"
+            ],
+            "answers": [
+              "happy nuclear plant worker without risks",
+              "turkey inside cooling tower"
+            ]
+          }
+        ]
+      }
+    },
+    "component": {
+      "identity": {
+        "n": 3,
+        "determined": 3,
+        "ambiguous": 0,
+        "groups": 3,
+        "mixed": []
+      },
+      "reported_answer": {
+        "n": 3,
+        "determined": 3,
+        "ambiguous": 0,
+        "groups": 3,
+        "mixed": []
+      }
+    }
+  },
+  "Lee": {
+    "document": {
+      "identity": {
+        "n": 6,
+        "determined": 0,
+        "ambiguous": 6,
+        "groups": 1,
+        "mixed": [
+          {
+            "selector": [
+              "Lee"
+            ],
+            "units": [
+              "Lee-01",
+              "Lee-02",
+              "Lee-03",
+              "Lee-04",
+              "Lee-05",
+              "Lee-06"
+            ],
+            "answers": [
+              "Lee-01",
+              "Lee-02",
+              "Lee-03",
+              "Lee-04",
+              "Lee-05",
+              "Lee-06"
+            ]
+          }
+        ]
+      },
+      "reported_answer": {
+        "n": 6,
+        "determined": 0,
+        "ambiguous": 6,
+        "groups": 1,
+        "mixed": [
+          {
+            "selector": [
+              "Lee"
+            ],
+            "units": [
+              "Lee-01",
+              "Lee-02",
+              "Lee-03",
+              "Lee-04",
+              "Lee-05",
+              "Lee-06"
+            ],
+            "answers": [
+              "543 nm",
+              "color instead of wavelength",
+              "incorrect percentage"
+            ]
+          }
+        ]
+      }
+    },
+    "model": {
+      "identity": {
+        "n": 6,
+        "determined": 0,
+        "ambiguous": 6,
+        "groups": 1,
+        "mixed": [
+          {
+            "selector": [
+              "Lee",
+              "ChatGPT 3.5"
+            ],
+            "units": [
+              "Lee-01",
+              "Lee-02",
+              "Lee-03",
+              "Lee-04",
+              "Lee-05",
+              "Lee-06"
+            ],
+            "answers": [
+              "Lee-01",
+              "Lee-02",
+              "Lee-03",
+              "Lee-04",
+              "Lee-05",
+              "Lee-06"
+            ]
+          }
+        ]
+      },
+      "reported_answer": {
+        "n": 6,
+        "determined": 0,
+        "ambiguous": 6,
+        "groups": 1,
+        "mixed": [
+          {
+            "selector": [
+              "Lee",
+              "ChatGPT 3.5"
+            ],
+            "units": [
+              "Lee-01",
+              "Lee-02",
+              "Lee-03",
+              "Lee-04",
+              "Lee-05",
+              "Lee-06"
+            ],
+            "answers": [
+              "543 nm",
+              "color instead of wavelength",
+              "incorrect percentage"
+            ]
+          }
+        ]
+      }
+    },
+    "task": {
+      "identity": {
+        "n": 6,
+        "determined": 4,
+        "ambiguous": 2,
+        "groups": 5,
+        "mixed": [
+          {
+            "selector": [
+              "Lee",
+              "ChatGPT 3.5",
+              "quantum efficiency",
+              "Prompt 3"
+            ],
+            "units": [
+              "Lee-05",
+              "Lee-06"
+            ],
+            "answers": [
+              "Lee-05",
+              "Lee-06"
+            ]
+          }
+        ]
+      },
+      "reported_answer": {
+        "n": 6,
+        "determined": 6,
+        "ambiguous": 0,
+        "groups": 5,
+        "mixed": []
+      }
+    },
+    "component": {
+      "identity": {
+        "n": 6,
+        "determined": 6,
+        "ambiguous": 0,
+        "groups": 6,
+        "mixed": []
+      },
+      "reported_answer": {
+        "n": 6,
+        "determined": 6,
+        "ambiguous": 0,
+        "groups": 6,
+        "mixed": []
+      }
+    }
+  },
+  "Sabounchi": {
+    "document": {
+      "identity": {
+        "n": 6,
+        "determined": 0,
+        "ambiguous": 6,
+        "groups": 1,
+        "mixed": [
+          {
+            "selector": [
+              "Sabounchi"
+            ],
+            "units": [
+              "Sabounchi-01",
+              "Sabounchi-02",
+              "Sabounchi-03",
+              "Sabounchi-04",
+              "Sabounchi-05",
+              "Sabounchi-06"
+            ],
+            "answers": [
+              "Sabounchi-01",
+              "Sabounchi-02",
+              "Sabounchi-03",
+              "Sabounchi-04",
+              "Sabounchi-05",
+              "Sabounchi-06"
+            ]
+          }
+        ]
+      },
+      "reported_answer": {
+        "n": 6,
+        "determined": 0,
+        "ambiguous": 6,
+        "groups": 1,
+        "mixed": [
+          {
+            "selector": [
+              "Sabounchi"
+            ],
+            "units": [
+              "Sabounchi-01",
+              "Sabounchi-02",
+              "Sabounchi-03",
+              "Sabounchi-04",
+              "Sabounchi-05",
+              "Sabounchi-06"
+            ],
+            "answers": [
+              "incorrect output persisted",
+              "individual rather than population summaries",
+              "mode and some values omitted",
+              "mode omitted",
+              "regenerated values inconsistent with CSV",
+              "values truncated"
+            ]
+          }
+        ]
+      }
+    },
+    "model": {
+      "identity": {
+        "n": 6,
+        "determined": 0,
+        "ambiguous": 6,
+        "groups": 1,
+        "mixed": [
+          {
+            "selector": [
+              "Sabounchi",
+              "ChatGPT 5.3"
+            ],
+            "units": [
+              "Sabounchi-01",
+              "Sabounchi-02",
+              "Sabounchi-03",
+              "Sabounchi-04",
+              "Sabounchi-05",
+              "Sabounchi-06"
+            ],
+            "answers": [
+              "Sabounchi-01",
+              "Sabounchi-02",
+              "Sabounchi-03",
+              "Sabounchi-04",
+              "Sabounchi-05",
+              "Sabounchi-06"
+            ]
+          }
+        ]
+      },
+      "reported_answer": {
+        "n": 6,
+        "determined": 0,
+        "ambiguous": 6,
+        "groups": 1,
+        "mixed": [
+          {
+            "selector": [
+              "Sabounchi",
+              "ChatGPT 5.3"
+            ],
+            "units": [
+              "Sabounchi-01",
+              "Sabounchi-02",
+              "Sabounchi-03",
+              "Sabounchi-04",
+              "Sabounchi-05",
+              "Sabounchi-06"
+            ],
+            "answers": [
+              "incorrect output persisted",
+              "individual rather than population summaries",
+              "mode and some values omitted",
+              "mode omitted",
+              "regenerated values inconsistent with CSV",
+              "values truncated"
+            ]
+          }
+        ]
+      }
+    },
+    "task": {
+      "identity": {
+        "n": 6,
+        "determined": 6,
+        "ambiguous": 0,
+        "groups": 6,
+        "mixed": []
+      },
+      "reported_answer": {
+        "n": 6,
+        "determined": 6,
+        "ambiguous": 0,
+        "groups": 6,
+        "mixed": []
+      }
+    },
+    "component": {
+      "identity": {
+        "n": 6,
+        "determined": 6,
+        "ambiguous": 0,
+        "groups": 6,
+        "mixed": []
+      },
+      "reported_answer": {
+        "n": 6,
+        "determined": 6,
+        "ambiguous": 0,
+        "groups": 6,
+        "mixed": []
+      }
+    }
+  },
+  "Winberg": {
+    "document": {
+      "identity": {
+        "n": 3,
+        "determined": 0,
+        "ambiguous": 3,
+        "groups": 1,
+        "mixed": [
+          {
+            "selector": [
+              "Winberg"
+            ],
+            "units": [
+              "Winberg-01",
+              "Winberg-02",
+              "Winberg-03"
+            ],
+            "answers": [
+              "Winberg-01",
+              "Winberg-02",
+              "Winberg-03"
+            ]
+          }
+        ]
+      },
+      "reported_answer": {
+        "n": 3,
+        "determined": 0,
+        "ambiguous": 3,
+        "groups": 1,
+        "mixed": [
+          {
+            "selector": [
+              "Winberg"
+            ],
+            "units": [
+              "Winberg-01",
+              "Winberg-02",
+              "Winberg-03"
+            ],
+            "answers": [
+              "50%",
+              "67%",
+              "76%"
+            ]
+          }
+        ]
+      }
+    },
+    "model": {
+      "identity": {
+        "n": 3,
+        "determined": 0,
+        "ambiguous": 3,
+        "groups": 1,
+        "mixed": [
+          {
+            "selector": [
+              "Winberg",
+              "ChatGPT4.0 Pro (as reported)"
+            ],
+            "units": [
+              "Winberg-01",
+              "Winberg-02",
+              "Winberg-03"
+            ],
+            "answers": [
+              "Winberg-01",
+              "Winberg-02",
+              "Winberg-03"
+            ]
+          }
+        ]
+      },
+      "reported_answer": {
+        "n": 3,
+        "determined": 0,
+        "ambiguous": 3,
+        "groups": 1,
+        "mixed": [
+          {
+            "selector": [
+              "Winberg",
+              "ChatGPT4.0 Pro (as reported)"
+            ],
+            "units": [
+              "Winberg-01",
+              "Winberg-02",
+              "Winberg-03"
+            ],
+            "answers": [
+              "50%",
+              "67%",
+              "76%"
+            ]
+          }
+        ]
+      }
+    },
+    "task": {
+      "identity": {
+        "n": 3,
+        "determined": 3,
+        "ambiguous": 0,
+        "groups": 3,
+        "mixed": []
+      },
+      "reported_answer": {
+        "n": 3,
+        "determined": 3,
+        "ambiguous": 0,
+        "groups": 3,
+        "mixed": []
+      }
+    },
+    "component": {
+      "identity": {
+        "n": 3,
+        "determined": 3,
+        "ambiguous": 0,
+        "groups": 3,
+        "mixed": []
+      },
+      "reported_answer": {
+        "n": 3,
+        "determined": 3,
+        "ambiguous": 0,
+        "groups": 3,
+        "mixed": []
+      }
+    }
+  },
+  "transfer_id": [
+    {
+      "fields": [
+        "locator"
+      ],
+      "development": {
+        "n": 15,
+        "determined": 15,
+        "ambiguous": 0,
+        "groups": 15,
+        "mixed": []
+      },
+      "held_out": {
+        "n": 15,
+        "determined": 15,
+        "ambiguous": 0,
+        "groups": 15,
+        "mixed": []
+      }
+    }
+  ],
+  "transfer_reported_answer": [
+    {
+      "fields": [
+        "locator"
+      ],
+      "development": {
+        "n": 15,
+        "determined": 15,
+        "ambiguous": 0,
+        "groups": 15,
+        "mixed": []
+      },
+      "held_out": {
+        "n": 15,
+        "determined": 15,
+        "ambiguous": 0,
+        "groups": 15,
+        "mixed": []
+      }
+    }
+  ]
+}

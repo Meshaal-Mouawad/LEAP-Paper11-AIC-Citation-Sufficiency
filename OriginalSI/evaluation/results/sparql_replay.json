@@ -1,0 +1,1268 @@
+{
+  "census": [
+    {
+      "answer": [
+        "paper-A/v1#p1"
+      ],
+      "mask": "000000",
+      "seed": "v-a"
+    },
+    {
+      "answer": [
+        "paper-A/v1#p2",
+        "paper-A/v2#p1"
+      ],
+      "mask": "000000",
+      "seed": "v-twin"
+    },
+    {
+      "answer": [
+        "paper-A/v1#p1"
+      ],
+      "mask": "000001",
+      "seed": "v-a"
+    },
+    {
+      "answer": [
+        "paper-A/v1#p2",
+        "paper-A/v2#p1"
+      ],
+      "mask": "000001",
+      "seed": "v-twin"
+    },
+    {
+      "answer": [
+        "paper-A/v1#p1"
+      ],
+      "mask": "000010",
+      "seed": "v-a"
+    },
+    {
+      "answer": [
+        "paper-A/v1#p2",
+        "paper-A/v2#p1"
+      ],
+      "mask": "000010",
+      "seed": "v-twin"
+    },
+    {
+      "answer": [
+        "paper-A/v1#p1"
+      ],
+      "mask": "000011",
+      "seed": "v-a"
+    },
+    {
+      "answer": [
+        "paper-A/v1#p2",
+        "paper-A/v2#p1"
+      ],
+      "mask": "000011",
+      "seed": "v-twin"
+    },
+    {
+      "answer": [
+        "paper-A/v1#p1"
+      ],
+      "mask": "000100",
+      "seed": "v-a"
+    },
+    {
+      "answer": [
+        "paper-A/v1#p2",
+        "paper-A/v2#p1",
+        "paper-B/v1#methods"
+      ],
+      "mask": "000100",
+      "seed": "v-twin"
+    },
+    {
+      "answer": [
+        "paper-A/v1#p1"
+      ],
+      "mask": "000101",
+      "seed": "v-a"
+    },
+    {
+      "answer": [
+        "paper-A/v1#p2",
+        "paper-A/v2#p1",
+        "paper-B/v1#methods",
+        "paper-C/v1#s2"
+      ],
+      "mask": "000101",
+      "seed": "v-twin"
+    },
+    {
+      "answer": [
+        "paper-A/v1#p1"
+      ],
+      "mask": "000110",
+      "seed": "v-a"
+    },
+    {
+      "answer": [
+        "paper-A/v1#p2",
+        "paper-A/v2#p1",
+        "paper-B/v1#methods"
+      ],
+      "mask": "000110",
+      "seed": "v-twin"
+    },
+    {
+      "answer": [
+        "paper-A/v1#p1"
+      ],
+      "mask": "000111",
+      "seed": "v-a"
+    },
+    {
+      "answer": [
+        "paper-A/v1#p2",
+        "paper-A/v2#p1",
+        "paper-B/v1#methods",
+        "paper-C/v1#s2"
+      ],
+      "mask": "000111",
+      "seed": "v-twin"
+    },
+    {
+      "answer": [
+        "paper-A/v1#p1",
+        "paper-B/v1#methods"
+      ],
+      "mask": "001000",
+      "seed": "v-a"
+    },
+    {
+      "answer": [
+        "paper-A/v1#p2",
+        "paper-A/v2#p1"
+      ],
+      "mask": "001000",
+      "seed": "v-twin"
+    },
+    {
+      "answer": [
+        "paper-A/v1#p1",
+        "paper-B/v1#methods",
+        "paper-C/v1#s2"
+      ],
+      "mask": "001001",
+      "seed": "v-a"
+    },
+    {
+      "answer": [
+        "paper-A/v1#p2",
+        "paper-A/v2#p1"
+      ],
+      "mask": "001001",
+      "seed": "v-twin"
+    },
+    {
+      "answer": [
+        "paper-A/v1#p1",
+        "paper-B/v1#methods"
+      ],
+      "mask": "001010",
+      "seed": "v-a"
+    },
+    {
+      "answer": [
+        "paper-A/v1#p2",
+        "paper-A/v2#p1"
+      ],
+      "mask": "001010",
+      "seed": "v-twin"
+    },
+    {
+      "answer": [
+        "paper-A/v1#p1",
+        "paper-B/v1#methods",
+        "paper-C/v1#s2"
+      ],
+      "mask": "001011",
+      "seed": "v-a"
+    },
+    {
+      "answer": [
+        "paper-A/v1#p2",
+        "paper-A/v2#p1"
+      ],
+      "mask": "001011",
+      "seed": "v-twin"
+    },
+    {
+      "answer": [
+        "paper-A/v1#p1",
+        "paper-B/v1#methods"
+      ],
+      "mask": "001100",
+      "seed": "v-a"
+    },
+    {
+      "answer": [
+        "paper-A/v1#p2",
+        "paper-A/v2#p1",
+        "paper-B/v1#methods"
+      ],
+      "mask": "001100",
+      "seed": "v-twin"
+    },
+    {
+      "answer": [
+        "paper-A/v1#p1",
+        "paper-B/v1#methods",
+        "paper-C/v1#s2"
+      ],
+      "mask": "001101",
+      "seed": "v-a"
+    },
+    {
+      "answer": [
+        "paper-A/v1#p2",
+        "paper-A/v2#p1",
+        "paper-B/v1#methods",
+        "paper-C/v1#s2"
+      ],
+      "mask": "001101",
+      "seed": "v-twin"
+    },
+    {
+      "answer": [
+        "paper-A/v1#p1",
+        "paper-B/v1#methods"
+      ],
+      "mask": "001110",
+      "seed": "v-a"
+    },
+    {
+      "answer": [
+        "paper-A/v1#p2",
+        "paper-A/v2#p1",
+        "paper-B/v1#methods"
+      ],
+      "mask": "001110",
+      "seed": "v-twin"
+    },
+    {
+      "answer": [
+        "paper-A/v1#p1",
+        "paper-B/v1#methods",
+        "paper-C/v1#s2"
+      ],
+      "mask": "001111",
+      "seed": "v-a"
+    },
+    {
+      "answer": [
+        "paper-A/v1#p2",
+        "paper-A/v2#p1",
+        "paper-B/v1#methods",
+        "paper-C/v1#s2"
+      ],
+      "mask": "001111",
+      "seed": "v-twin"
+    },
+    {
+      "answer": [
+        "paper-A/v1#p1"
+      ],
+      "mask": "010000",
+      "seed": "v-a"
+    },
+    {
+      "answer": [
+        "paper-A/v1#p2",
+        "paper-A/v2#p1",
+        "paper-B/v1#fig1"
+      ],
+      "mask": "010000",
+      "seed": "v-twin"
+    },
+    {
+      "answer": [
+        "paper-A/v1#p1"
+      ],
+      "mask": "010001",
+      "seed": "v-a"
+    },
+    {
+      "answer": [
+        "paper-A/v1#p2",
+        "paper-A/v2#p1",
+        "paper-B/v1#fig1"
+      ],
+      "mask": "010001",
+      "seed": "v-twin"
+    },
+    {
+      "answer": [
+        "paper-A/v1#p1"
+      ],
+      "mask": "010010",
+      "seed": "v-a"
+    },
+    {
+      "answer": [
+        "paper-A/v1#p2",
+        "paper-A/v2#p1",
+        "paper-B/v1#fig1",
+        "paper-C/v1#s2"
+      ],
+      "mask": "010010",
+      "seed": "v-twin"
+    },
+    {
+      "answer": [
+        "paper-A/v1#p1"
+      ],
+      "mask": "010011",
+      "seed": "v-a"
+    },
+    {
+      "answer": [
+        "paper-A/v1#p2",
+        "paper-A/v2#p1",
+        "paper-B/v1#fig1",
+        "paper-C/v1#s2"
+      ],
+      "mask": "010011",
+      "seed": "v-twin"
+    },
+    {
+      "answer": [
+        "paper-A/v1#p1"
+      ],
+      "mask": "010100",
+      "seed": "v-a"
+    },
+    {
+      "answer": [
+        "paper-A/v1#p2",
+        "paper-A/v2#p1",
+        "paper-B/v1#fig1",
+        "paper-B/v1#methods"
+      ],
+      "mask": "010100",
+      "seed": "v-twin"
+    },
+    {
+      "answer": [
+        "paper-A/v1#p1"
+      ],
+      "mask": "010101",
+      "seed": "v-a"
+    },
+    {
+      "answer": [
+        "paper-A/v1#p2",
+        "paper-A/v2#p1",
+        "paper-B/v1#fig1",
+        "paper-B/v1#methods",
+        "paper-C/v1#s2"
+      ],
+      "mask": "010101",
+      "seed": "v-twin"
+    },
+    {
+      "answer": [
+        "paper-A/v1#p1"
+      ],
+      "mask": "010110",
+      "seed": "v-a"
+    },
+    {
+      "answer": [
+        "paper-A/v1#p2",
+        "paper-A/v2#p1",
+        "paper-B/v1#fig1",
+        "paper-B/v1#methods",
+        "paper-C/v1#s2"
+      ],
+      "mask": "010110",
+      "seed": "v-twin"
+    },
+    {
+      "answer": [
+        "paper-A/v1#p1"
+      ],
+      "mask": "010111",
+      "seed": "v-a"
+    },
+    {
+      "answer": [
+        "paper-A/v1#p2",
+        "paper-A/v2#p1",
+        "paper-B/v1#fig1",
+        "paper-B/v1#methods",
+        "paper-C/v1#s2"
+      ],
+      "mask": "010111",
+      "seed": "v-twin"
+    },
+    {
+      "answer": [
+        "paper-A/v1#p1",
+        "paper-B/v1#methods"
+      ],
+      "mask": "011000",
+      "seed": "v-a"
+    },
+    {
+      "answer": [
+        "paper-A/v1#p2",
+        "paper-A/v2#p1",
+        "paper-B/v1#fig1"
+      ],
+      "mask": "011000",
+      "seed": "v-twin"
+    },
+    {
+      "answer": [
+        "paper-A/v1#p1",
+        "paper-B/v1#methods",
+        "paper-C/v1#s2"
+      ],
+      "mask": "011001",
+      "seed": "v-a"
+    },
+    {
+      "answer": [
+        "paper-A/v1#p2",
+        "paper-A/v2#p1",
+        "paper-B/v1#fig1"
+      ],
+      "mask": "011001",
+      "seed": "v-twin"
+    },
+    {
+      "answer": [
+        "paper-A/v1#p1",
+        "paper-B/v1#methods"
+      ],
+      "mask": "011010",
+      "seed": "v-a"
+    },
+    {
+      "answer": [
+        "paper-A/v1#p2",
+        "paper-A/v2#p1",
+        "paper-B/v1#fig1",
+        "paper-C/v1#s2"
+      ],
+      "mask": "011010",
+      "seed": "v-twin"
+    },
+    {
+      "answer": [
+        "paper-A/v1#p1",
+        "paper-B/v1#methods",
+        "paper-C/v1#s2"
+      ],
+      "mask": "011011",
+      "seed": "v-a"
+    },
+    {
+      "answer": [
+        "paper-A/v1#p2",
+        "paper-A/v2#p1",
+        "paper-B/v1#fig1",
+        "paper-C/v1#s2"
+      ],
+      "mask": "011011",
+      "seed": "v-twin"
+    },
+    {
+      "answer": [
+        "paper-A/v1#p1",
+        "paper-B/v1#methods"
+      ],
+      "mask": "011100",
+      "seed": "v-a"
+    },
+    {
+      "answer": [
+        "paper-A/v1#p2",
+        "paper-A/v2#p1",
+        "paper-B/v1#fig1",
+        "paper-B/v1#methods"
+      ],
+      "mask": "011100",
+      "seed": "v-twin"
+    },
+    {
+      "answer": [
+        "paper-A/v1#p1",
+        "paper-B/v1#methods",
+        "paper-C/v1#s2"
+      ],
+      "mask": "011101",
+      "seed": "v-a"
+    },
+    {
+      "answer": [
+        "paper-A/v1#p2",
+        "paper-A/v2#p1",
+        "paper-B/v1#fig1",
+        "paper-B/v1#methods",
+        "paper-C/v1#s2"
+      ],
+      "mask": "011101",
+      "seed": "v-twin"
+    },
+    {
+      "answer": [
+        "paper-A/v1#p1",
+        "paper-B/v1#methods"
+      ],
+      "mask": "011110",
+      "seed": "v-a"
+    },
+    {
+      "answer": [
+        "paper-A/v1#p2",
+        "paper-A/v2#p1",
+        "paper-B/v1#fig1",
+        "paper-B/v1#methods",
+        "paper-C/v1#s2"
+      ],
+      "mask": "011110",
+      "seed": "v-twin"
+    },
+    {
+      "answer": [
+        "paper-A/v1#p1",
+        "paper-B/v1#methods",
+        "paper-C/v1#s2"
+      ],
+      "mask": "011111",
+      "seed": "v-a"
+    },
+    {
+      "answer": [
+        "paper-A/v1#p2",
+        "paper-A/v2#p1",
+        "paper-B/v1#fig1",
+        "paper-B/v1#methods",
+        "paper-C/v1#s2"
+      ],
+      "mask": "011111",
+      "seed": "v-twin"
+    },
+    {
+      "answer": [
+        "paper-A/v1#p1",
+        "paper-B/v1#fig1"
+      ],
+      "mask": "100000",
+      "seed": "v-a"
+    },
+    {
+      "answer": [
+        "paper-A/v1#p2",
+        "paper-A/v2#p1"
+      ],
+      "mask": "100000",
+      "seed": "v-twin"
+    },
+    {
+      "answer": [
+        "paper-A/v1#p1",
+        "paper-B/v1#fig1"
+      ],
+      "mask": "100001",
+      "seed": "v-a"
+    },
+    {
+      "answer": [
+        "paper-A/v1#p2",
+        "paper-A/v2#p1"
+      ],
+      "mask": "100001",
+      "seed": "v-twin"
+    },
+    {
+      "answer": [
+        "paper-A/v1#p1",
+        "paper-B/v1#fig1",
+        "paper-C/v1#s2"
+      ],
+      "mask": "100010",
+      "seed": "v-a"
+    },
+    {
+      "answer": [
+        "paper-A/v1#p2",
+        "paper-A/v2#p1"
+      ],
+      "mask": "100010",
+      "seed": "v-twin"
+    },
+    {
+      "answer": [
+        "paper-A/v1#p1",
+        "paper-B/v1#fig1",
+        "paper-C/v1#s2"
+      ],
+      "mask": "100011",
+      "seed": "v-a"
+    },
+    {
+      "answer": [
+        "paper-A/v1#p2",
+        "paper-A/v2#p1"
+      ],
+      "mask": "100011",
+      "seed": "v-twin"
+    },
+    {
+      "answer": [
+        "paper-A/v1#p1",
+        "paper-B/v1#fig1"
+      ],
+      "mask": "100100",
+      "seed": "v-a"
+    },
+    {
+      "answer": [
+        "paper-A/v1#p2",
+        "paper-A/v2#p1",
+        "paper-B/v1#methods"
+      ],
+      "mask": "100100",
+      "seed": "v-twin"
+    },
+    {
+      "answer": [
+        "paper-A/v1#p1",
+        "paper-B/v1#fig1"
+      ],
+      "mask": "100101",
+      "seed": "v-a"
+    },
+    {
+      "answer": [
+        "paper-A/v1#p2",
+        "paper-A/v2#p1",
+        "paper-B/v1#methods",
+        "paper-C/v1#s2"
+      ],
+      "mask": "100101",
+      "seed": "v-twin"
+    },
+    {
+      "answer": [
+        "paper-A/v1#p1",
+        "paper-B/v1#fig1",
+        "paper-C/v1#s2"
+      ],
+      "mask": "100110",
+      "seed": "v-a"
+    },
+    {
+      "answer": [
+        "paper-A/v1#p2",
+        "paper-A/v2#p1",
+        "paper-B/v1#methods"
+      ],
+      "mask": "100110",
+      "seed": "v-twin"
+    },
+    {
+      "answer": [
+        "paper-A/v1#p1",
+        "paper-B/v1#fig1",
+        "paper-C/v1#s2"
+      ],
+      "mask": "100111",
+      "seed": "v-a"
+    },
+    {
+      "answer": [
+        "paper-A/v1#p2",
+        "paper-A/v2#p1",
+        "paper-B/v1#methods",
+        "paper-C/v1#s2"
+      ],
+      "mask": "100111",
+      "seed": "v-twin"
+    },
+    {
+      "answer": [
+        "paper-A/v1#p1",
+        "paper-B/v1#fig1",
+        "paper-B/v1#methods"
+      ],
+      "mask": "101000",
+      "seed": "v-a"
+    },
+    {
+      "answer": [
+        "paper-A/v1#p2",
+        "paper-A/v2#p1"
+      ],
+      "mask": "101000",
+      "seed": "v-twin"
+    },
+    {
+      "answer": [
+        "paper-A/v1#p1",
+        "paper-B/v1#fig1",
+        "paper-B/v1#methods",
+        "paper-C/v1#s2"
+      ],
+      "mask": "101001",
+      "seed": "v-a"
+    },
+    {
+      "answer": [
+        "paper-A/v1#p2",
+        "paper-A/v2#p1"
+      ],
+      "mask": "101001",
+      "seed": "v-twin"
+    },
+    {
+      "answer": [
+        "paper-A/v1#p1",
+        "paper-B/v1#fig1",
+        "paper-B/v1#methods",
+        "paper-C/v1#s2"
+      ],
+      "mask": "101010",
+      "seed": "v-a"
+    },
+    {
+      "answer": [
+        "paper-A/v1#p2",
+        "paper-A/v2#p1"
+      ],
+      "mask": "101010",
+      "seed": "v-twin"
+    },
+    {
+      "answer": [
+        "paper-A/v1#p1",
+        "paper-B/v1#fig1",
+        "paper-B/v1#methods",
+        "paper-C/v1#s2"
+      ],
+      "mask": "101011",
+      "seed": "v-a"
+    },
+    {
+      "answer": [
+        "paper-A/v1#p2",
+        "paper-A/v2#p1"
+      ],
+      "mask": "101011",
+      "seed": "v-twin"
+    },
+    {
+      "answer": [
+        "paper-A/v1#p1",
+        "paper-B/v1#fig1",
+        "paper-B/v1#methods"
+      ],
+      "mask": "101100",
+      "seed": "v-a"
+    },
+    {
+      "answer": [
+        "paper-A/v1#p2",
+        "paper-A/v2#p1",
+        "paper-B/v1#methods"
+      ],
+      "mask": "101100",
+      "seed": "v-twin"
+    },
+    {
+      "answer": [
+        "paper-A/v1#p1",
+        "paper-B/v1#fig1",
+        "paper-B/v1#methods",
+        "paper-C/v1#s2"
+      ],
+      "mask": "101101",
+      "seed": "v-a"
+    },
+    {
+      "answer": [
+        "paper-A/v1#p2",
+        "paper-A/v2#p1",
+        "paper-B/v1#methods",
+        "paper-C/v1#s2"
+      ],
+      "mask": "101101",
+      "seed": "v-twin"
+    },
+    {
+      "answer": [
+        "paper-A/v1#p1",
+        "paper-B/v1#fig1",
+        "paper-B/v1#methods",
+        "paper-C/v1#s2"
+      ],
+      "mask": "101110",
+      "seed": "v-a"
+    },
+    {
+      "answer": [
+        "paper-A/v1#p2",
+        "paper-A/v2#p1",
+        "paper-B/v1#methods"
+      ],
+      "mask": "101110",
+      "seed": "v-twin"
+    },
+    {
+      "answer": [
+        "paper-A/v1#p1",
+        "paper-B/v1#fig1",
+        "paper-B/v1#methods",
+        "paper-C/v1#s2"
+      ],
+      "mask": "101111",
+      "seed": "v-a"
+    },
+    {
+      "answer": [
+        "paper-A/v1#p2",
+        "paper-A/v2#p1",
+        "paper-B/v1#methods",
+        "paper-C/v1#s2"
+      ],
+      "mask": "101111",
+      "seed": "v-twin"
+    },
+    {
+      "answer": [
+        "paper-A/v1#p1",
+        "paper-B/v1#fig1"
+      ],
+      "mask": "110000",
+      "seed": "v-a"
+    },
+    {
+      "answer": [
+        "paper-A/v1#p2",
+        "paper-A/v2#p1",
+        "paper-B/v1#fig1"
+      ],
+      "mask": "110000",
+      "seed": "v-twin"
+    },
+    {
+      "answer": [
+        "paper-A/v1#p1",
+        "paper-B/v1#fig1"
+      ],
+      "mask": "110001",
+      "seed": "v-a"
+    },
+    {
+      "answer": [
+        "paper-A/v1#p2",
+        "paper-A/v2#p1",
+        "paper-B/v1#fig1"
+      ],
+      "mask": "110001",
+      "seed": "v-twin"
+    },
+    {
+      "answer": [
+        "paper-A/v1#p1",
+        "paper-B/v1#fig1",
+        "paper-C/v1#s2"
+      ],
+      "mask": "110010",
+      "seed": "v-a"
+    },
+    {
+      "answer": [
+        "paper-A/v1#p2",
+        "paper-A/v2#p1",
+        "paper-B/v1#fig1",
+        "paper-C/v1#s2"
+      ],
+      "mask": "110010",
+      "seed": "v-twin"
+    },
+    {
+      "answer": [
+        "paper-A/v1#p1",
+        "paper-B/v1#fig1",
+        "paper-C/v1#s2"
+      ],
+      "mask": "110011",
+      "seed": "v-a"
+    },
+    {
+      "answer": [
+        "paper-A/v1#p2",
+        "paper-A/v2#p1",
+        "paper-B/v1#fig1",
+        "paper-C/v1#s2"
+      ],
+      "mask": "110011",
+      "seed": "v-twin"
+    },
+    {
+      "answer": [
+        "paper-A/v1#p1",
+        "paper-B/v1#fig1"
+      ],
+      "mask": "110100",
+      "seed": "v-a"
+    },
+    {
+      "answer": [
+        "paper-A/v1#p2",
+        "paper-A/v2#p1",
+        "paper-B/v1#fig1",
+        "paper-B/v1#methods"
+      ],
+      "mask": "110100",
+      "seed": "v-twin"
+    },
+    {
+      "answer": [
+        "paper-A/v1#p1",
+        "paper-B/v1#fig1"
+      ],
+      "mask": "110101",
+      "seed": "v-a"
+    },
+    {
+      "answer": [
+        "paper-A/v1#p2",
+        "paper-A/v2#p1",
+        "paper-B/v1#fig1",
+        "paper-B/v1#methods",
+        "paper-C/v1#s2"
+      ],
+      "mask": "110101",
+      "seed": "v-twin"
+    },
+    {
+      "answer": [
+        "paper-A/v1#p1",
+        "paper-B/v1#fig1",
+        "paper-C/v1#s2"
+      ],
+      "mask": "110110",
+      "seed": "v-a"
+    },
+    {
+      "answer": [
+        "paper-A/v1#p2",
+        "paper-A/v2#p1",
+        "paper-B/v1#fig1",
+        "paper-B/v1#methods",
+        "paper-C/v1#s2"
+      ],
+      "mask": "110110",
+      "seed": "v-twin"
+    },
+    {
+      "answer": [
+        "paper-A/v1#p1",
+        "paper-B/v1#fig1",
+        "paper-C/v1#s2"
+      ],
+      "mask": "110111",
+      "seed": "v-a"
+    },
+    {
+      "answer": [
+        "paper-A/v1#p2",
+        "paper-A/v2#p1",
+        "paper-B/v1#fig1",
+        "paper-B/v1#methods",
+        "paper-C/v1#s2"
+      ],
+      "mask": "110111",
+      "seed": "v-twin"
+    },
+    {
+      "answer": [
+        "paper-A/v1#p1",
+        "paper-B/v1#fig1",
+        "paper-B/v1#methods"
+      ],
+      "mask": "111000",
+      "seed": "v-a"
+    },
+    {
+      "answer": [
+        "paper-A/v1#p2",
+        "paper-A/v2#p1",
+        "paper-B/v1#fig1"
+      ],
+      "mask": "111000",
+      "seed": "v-twin"
+    },
+    {
+      "answer": [
+        "paper-A/v1#p1",
+        "paper-B/v1#fig1",
+        "paper-B/v1#methods",
+        "paper-C/v1#s2"
+      ],
+      "mask": "111001",
+      "seed": "v-a"
+    },
+    {
+      "answer": [
+        "paper-A/v1#p2",
+        "paper-A/v2#p1",
+        "paper-B/v1#fig1"
+      ],
+      "mask": "111001",
+      "seed": "v-twin"
+    },
+    {
+      "answer": [
+        "paper-A/v1#p1",
+        "paper-B/v1#fig1",
+        "paper-B/v1#methods",
+        "paper-C/v1#s2"
+      ],
+      "mask": "111010",
+      "seed": "v-a"
+    },
+    {
+      "answer": [
+        "paper-A/v1#p2",
+        "paper-A/v2#p1",
+        "paper-B/v1#fig1",
+        "paper-C/v1#s2"
+      ],
+      "mask": "111010",
+      "seed": "v-twin"
+    },
+    {
+      "answer": [
+        "paper-A/v1#p1",
+        "paper-B/v1#fig1",
+        "paper-B/v1#methods",
+        "paper-C/v1#s2"
+      ],
+      "mask": "111011",
+      "seed": "v-a"
+    },
+    {
+      "answer": [
+        "paper-A/v1#p2",
+        "paper-A/v2#p1",
+        "paper-B/v1#fig1",
+        "paper-C/v1#s2"
+      ],
+      "mask": "111011",
+      "seed": "v-twin"
+    },
+    {
+      "answer": [
+        "paper-A/v1#p1",
+        "paper-B/v1#fig1",
+        "paper-B/v1#methods"
+      ],
+      "mask": "111100",
+      "seed": "v-a"
+    },
+    {
+      "answer": [
+        "paper-A/v1#p2",
+        "paper-A/v2#p1",
+        "paper-B/v1#fig1",
+        "paper-B/v1#methods"
+      ],
+      "mask": "111100",
+      "seed": "v-twin"
+    },
+    {
+      "answer": [
+        "paper-A/v1#p1",
+        "paper-B/v1#fig1",
+        "paper-B/v1#methods",
+        "paper-C/v1#s2"
+      ],
+      "mask": "111101",
+      "seed": "v-a"
+    },
+    {
+      "answer": [
+        "paper-A/v1#p2",
+        "paper-A/v2#p1",
+        "paper-B/v1#fig1",
+        "paper-B/v1#methods",
+        "paper-C/v1#s2"
+      ],
+      "mask": "111101",
+      "seed": "v-twin"
+    },
+    {
+      "answer": [
+        "paper-A/v1#p1",
+        "paper-B/v1#fig1",
+        "paper-B/v1#methods",
+        "paper-C/v1#s2"
+      ],
+      "mask": "111110",
+      "seed": "v-a"
+    },
+    {
+      "answer": [
+        "paper-A/v1#p2",
+        "paper-A/v2#p1",
+        "paper-B/v1#fig1",
+        "paper-B/v1#methods",
+        "paper-C/v1#s2"
+      ],
+      "mask": "111110",
+      "seed": "v-twin"
+    },
+    {
+      "answer": [
+        "paper-A/v1#p1",
+        "paper-B/v1#fig1",
+        "paper-B/v1#methods",
+        "paper-C/v1#s2"
+      ],
+      "mask": "111111",
+      "seed": "v-a"
+    },
+    {
+      "answer": [
+        "paper-A/v1#p2",
+        "paper-A/v2#p1",
+        "paper-B/v1#fig1",
+        "paper-B/v1#methods",
+        "paper-C/v1#s2"
+      ],
+      "mask": "111111",
+      "seed": "v-twin"
+    }
+  ],
+  "census_exact": 128,
+  "paired": [
+    {
+      "answer": [
+        "g-a"
+      ],
+      "case": "I",
+      "member": "a"
+    },
+    {
+      "answer": [
+        "g-twin"
+      ],
+      "case": "I",
+      "member": "b"
+    },
+    {
+      "answer": [
+        "study-X/v1#table1"
+      ],
+      "case": "E",
+      "member": "a"
+    },
+    {
+      "answer": [
+        "study-Y/v1#table2"
+      ],
+      "case": "E",
+      "member": "b"
+    },
+    {
+      "answer": [
+        "supported"
+      ],
+      "case": "V",
+      "member": "a"
+    },
+    {
+      "answer": [
+        "challenged"
+      ],
+      "case": "V",
+      "member": "b"
+    },
+    {
+      "answer": [
+        "v-a"
+      ],
+      "case": "M",
+      "member": "a"
+    },
+    {
+      "answer": [
+        "v-twin"
+      ],
+      "case": "M",
+      "member": "b"
+    },
+    {
+      "answer": [
+        "paper-A/v1#p1",
+        "paper-B/v1#fig1",
+        "paper-C/v1#s2"
+      ],
+      "case": "C",
+      "member": "a"
+    },
+    {
+      "answer": [
+        "paper-A/v1#p1",
+        "paper-B/v1#methods"
+      ],
+      "case": "C",
+      "member": "b"
+    },
+    {
+      "answer": [
+        "open"
+      ],
+      "case": "A",
+      "member": "a"
+    },
+    {
+      "answer": [
+        "restricted"
+      ],
+      "case": "A",
+      "member": "b"
+    },
+    {
+      "answer": [
+        "agrees"
+      ],
+      "case": "F",
+      "member": "a"
+    },
+    {
+      "answer": [
+        "differs"
+      ],
+      "case": "F",
+      "member": "b"
+    },
+    {
+      "answer": [
+        "model-m"
+      ],
+      "case": "D",
+      "member": "a"
+    },
+    {
+      "answer": [
+        "model-n"
+      ],
+      "case": "D",
+      "member": "b"
+    }
+  ],
+  "paired_exact": 16,
+  "rdflib_version": "7.1.4"
+}

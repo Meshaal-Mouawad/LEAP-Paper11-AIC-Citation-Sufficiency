@@ -1,0 +1,1052 @@
+{
+  "constructed_histories": 512,
+  "development": 64,
+  "held_out": 448,
+  "candidate_blocks": [
+    "anchor_map",
+    "generation_map",
+    "model_map",
+    "declared_models",
+    "passage_evidence",
+    "review_scope",
+    "review_decision",
+    "material_roles",
+    "payload_bytes",
+    "content_digest",
+    "access_catalog"
+  ],
+  "queries": {
+    "generation": {
+      "development_minima": [
+        []
+      ],
+      "held_out_minima": [
+        [
+          "anchor_map",
+          "generation_map"
+        ]
+      ],
+      "full_family_minima": [
+        [
+          "anchor_map",
+          "generation_map"
+        ]
+      ],
+      "chosen_development": [],
+      "development_greedy": [],
+      "held_out_chosen": {
+        "determines": false,
+        "exact_safe": 0,
+        "ambiguous": 448,
+        "forced_choice_ceiling": 256,
+        "witness": [
+          {
+            "world": "000000100",
+            "answer": 0
+          },
+          {
+            "world": "010000000",
+            "answer": 1
+          }
+        ]
+      },
+      "full_family_chosen": {
+        "determines": false,
+        "exact_safe": 0,
+        "ambiguous": 512,
+        "forced_choice_ceiling": 256,
+        "witness": [
+          {
+            "world": "000000000",
+            "answer": 0
+          },
+          {
+            "world": "010000000",
+            "answer": 1
+          }
+        ]
+      },
+      "repairs_from_development": [
+        [
+          "anchor_map",
+          "generation_map"
+        ]
+      ],
+      "repair_verified_full_family": {
+        "determines": true,
+        "exact_safe": 512,
+        "ambiguous": 0,
+        "forced_choice_ceiling": 512,
+        "witness": null
+      },
+      "privacy_available_minima": [
+        [
+          "anchor_map",
+          "generation_map"
+        ]
+      ],
+      "declaration": {
+        "determines": false,
+        "exact_safe": 0,
+        "ambiguous": 448,
+        "forced_choice_ceiling": 256,
+        "witness": [
+          {
+            "world": "000000100",
+            "answer": 0
+          },
+          {
+            "world": "010000000",
+            "answer": 1
+          }
+        ]
+      },
+      "archive": {
+        "determines": true,
+        "exact_safe": 448,
+        "ambiguous": 0,
+        "forced_choice_ceiling": 448,
+        "witness": null
+      },
+      "full": {
+        "determines": true,
+        "exact_safe": 448,
+        "ambiguous": 0,
+        "forced_choice_ceiling": 448,
+        "witness": null
+      },
+      "development_block_count": 0,
+      "minimum_full_family_block_count": 2,
+      "repair_block_count": 2
+    },
+    "adopted": {
+      "development_minima": [
+        [
+          "anchor_map"
+        ],
+        [
+          "generation_map"
+        ]
+      ],
+      "held_out_minima": [
+        [
+          "anchor_map"
+        ]
+      ],
+      "full_family_minima": [
+        [
+          "anchor_map"
+        ]
+      ],
+      "chosen_development": [
+        "anchor_map"
+      ],
+      "development_greedy": [
+        "generation_map"
+      ],
+      "held_out_chosen": {
+        "determines": true,
+        "exact_safe": 448,
+        "ambiguous": 0,
+        "forced_choice_ceiling": 448,
+        "witness": null
+      },
+      "full_family_chosen": {
+        "determines": true,
+        "exact_safe": 512,
+        "ambiguous": 0,
+        "forced_choice_ceiling": 512,
+        "witness": null
+      },
+      "repairs_from_development": [
+        []
+      ],
+      "repair_verified_full_family": {
+        "determines": true,
+        "exact_safe": 512,
+        "ambiguous": 0,
+        "forced_choice_ceiling": 512,
+        "witness": null
+      },
+      "privacy_available_minima": [
+        [
+          "anchor_map"
+        ]
+      ],
+      "declaration": {
+        "determines": false,
+        "exact_safe": 0,
+        "ambiguous": 448,
+        "forced_choice_ceiling": 224,
+        "witness": [
+          {
+            "world": "000000100",
+            "answer": 0
+          },
+          {
+            "world": "100000000",
+            "answer": 1
+          }
+        ]
+      },
+      "archive": {
+        "determines": true,
+        "exact_safe": 448,
+        "ambiguous": 0,
+        "forced_choice_ceiling": 448,
+        "witness": null
+      },
+      "full": {
+        "determines": true,
+        "exact_safe": 448,
+        "ambiguous": 0,
+        "forced_choice_ceiling": 448,
+        "witness": null
+      },
+      "development_block_count": 1,
+      "minimum_full_family_block_count": 1,
+      "repair_block_count": 0
+    },
+    "evidence": {
+      "development_minima": [
+        [
+          "passage_evidence"
+        ],
+        [
+          "material_roles"
+        ]
+      ],
+      "held_out_minima": [
+        [
+          "passage_evidence"
+        ]
+      ],
+      "full_family_minima": [
+        [
+          "passage_evidence"
+        ]
+      ],
+      "chosen_development": [
+        "passage_evidence"
+      ],
+      "development_greedy": [
+        "material_roles"
+      ],
+      "held_out_chosen": {
+        "determines": true,
+        "exact_safe": 448,
+        "ambiguous": 0,
+        "forced_choice_ceiling": 448,
+        "witness": null
+      },
+      "full_family_chosen": {
+        "determines": true,
+        "exact_safe": 512,
+        "ambiguous": 0,
+        "forced_choice_ceiling": 512,
+        "witness": null
+      },
+      "repairs_from_development": [
+        []
+      ],
+      "repair_verified_full_family": {
+        "determines": true,
+        "exact_safe": 512,
+        "ambiguous": 0,
+        "forced_choice_ceiling": 512,
+        "witness": null
+      },
+      "privacy_available_minima": [],
+      "declaration": {
+        "determines": false,
+        "exact_safe": 0,
+        "ambiguous": 448,
+        "forced_choice_ceiling": 224,
+        "witness": [
+          {
+            "world": "000000100",
+            "answer": 0
+          },
+          {
+            "world": "000100000",
+            "answer": 1
+          }
+        ]
+      },
+      "archive": {
+        "determines": false,
+        "exact_safe": 0,
+        "ambiguous": 448,
+        "forced_choice_ceiling": 224,
+        "witness": [
+          {
+            "world": "000000100",
+            "answer": 0
+          },
+          {
+            "world": "000100000",
+            "answer": 1
+          }
+        ]
+      },
+      "full": {
+        "determines": true,
+        "exact_safe": 448,
+        "ambiguous": 0,
+        "forced_choice_ceiling": 448,
+        "witness": null
+      },
+      "development_block_count": 1,
+      "minimum_full_family_block_count": 1,
+      "repair_block_count": 0
+    },
+    "review": {
+      "development_minima": [
+        [
+          "anchor_map"
+        ],
+        [
+          "generation_map"
+        ]
+      ],
+      "held_out_minima": [
+        [
+          "anchor_map",
+          "review_scope",
+          "review_decision"
+        ]
+      ],
+      "full_family_minima": [
+        [
+          "anchor_map",
+          "review_scope",
+          "review_decision"
+        ]
+      ],
+      "chosen_development": [
+        "anchor_map"
+      ],
+      "development_greedy": [
+        "generation_map"
+      ],
+      "held_out_chosen": {
+        "determines": false,
+        "exact_safe": 0,
+        "ambiguous": 448,
+        "forced_choice_ceiling": 256,
+        "witness": [
+          {
+            "world": "000000100",
+            "answer": "supported"
+          },
+          {
+            "world": "000001000",
+            "answer": "challenged"
+          }
+        ]
+      },
+      "full_family_chosen": {
+        "determines": false,
+        "exact_safe": 0,
+        "ambiguous": 512,
+        "forced_choice_ceiling": 256,
+        "witness": [
+          {
+            "world": "000000000",
+            "answer": "supported"
+          },
+          {
+            "world": "000001000",
+            "answer": "challenged"
+          }
+        ]
+      },
+      "repairs_from_development": [
+        [
+          "review_scope",
+          "review_decision"
+        ]
+      ],
+      "repair_verified_full_family": {
+        "determines": true,
+        "exact_safe": 512,
+        "ambiguous": 0,
+        "forced_choice_ceiling": 512,
+        "witness": null
+      },
+      "privacy_available_minima": [
+        [
+          "anchor_map",
+          "review_scope",
+          "review_decision"
+        ]
+      ],
+      "declaration": {
+        "determines": false,
+        "exact_safe": 0,
+        "ambiguous": 448,
+        "forced_choice_ceiling": 224,
+        "witness": [
+          {
+            "world": "000000100",
+            "answer": "supported"
+          },
+          {
+            "world": "000001000",
+            "answer": "challenged"
+          }
+        ]
+      },
+      "archive": {
+        "determines": false,
+        "exact_safe": 0,
+        "ambiguous": 448,
+        "forced_choice_ceiling": 256,
+        "witness": [
+          {
+            "world": "000000100",
+            "answer": "supported"
+          },
+          {
+            "world": "000001000",
+            "answer": "challenged"
+          }
+        ]
+      },
+      "full": {
+        "determines": true,
+        "exact_safe": 448,
+        "ambiguous": 0,
+        "forced_choice_ceiling": 448,
+        "witness": null
+      },
+      "development_block_count": 1,
+      "minimum_full_family_block_count": 3,
+      "repair_block_count": 2
+    },
+    "correction": {
+      "development_minima": [
+        [
+          "anchor_map",
+          "passage_evidence"
+        ],
+        [
+          "generation_map",
+          "passage_evidence"
+        ],
+        [
+          "anchor_map",
+          "material_roles"
+        ],
+        [
+          "generation_map",
+          "material_roles"
+        ]
+      ],
+      "held_out_minima": [
+        [
+          "anchor_map",
+          "material_roles"
+        ]
+      ],
+      "full_family_minima": [
+        [
+          "anchor_map",
+          "material_roles"
+        ]
+      ],
+      "chosen_development": [
+        "anchor_map",
+        "passage_evidence"
+      ],
+      "development_greedy": [
+        "generation_map",
+        "material_roles"
+      ],
+      "held_out_chosen": {
+        "determines": false,
+        "exact_safe": 0,
+        "ambiguous": 448,
+        "forced_choice_ceiling": 256,
+        "witness": [
+          {
+            "world": "000000100",
+            "answer": [
+              "P",
+              "P3"
+            ]
+          },
+          {
+            "world": "000001000",
+            "answer": [
+              "P",
+              "P2",
+              "P3"
+            ]
+          }
+        ]
+      },
+      "full_family_chosen": {
+        "determines": false,
+        "exact_safe": 0,
+        "ambiguous": 512,
+        "forced_choice_ceiling": 256,
+        "witness": [
+          {
+            "world": "000000000",
+            "answer": [
+              "P",
+              "P2",
+              "P3"
+            ]
+          },
+          {
+            "world": "000000100",
+            "answer": [
+              "P",
+              "P3"
+            ]
+          }
+        ]
+      },
+      "repairs_from_development": [
+        [
+          "material_roles"
+        ]
+      ],
+      "repair_verified_full_family": {
+        "determines": true,
+        "exact_safe": 512,
+        "ambiguous": 0,
+        "forced_choice_ceiling": 512,
+        "witness": null
+      },
+      "privacy_available_minima": [],
+      "declaration": {
+        "determines": false,
+        "exact_safe": 0,
+        "ambiguous": 448,
+        "forced_choice_ceiling": 112,
+        "witness": [
+          {
+            "world": "000000100",
+            "answer": [
+              "P",
+              "P3"
+            ]
+          },
+          {
+            "world": "000001000",
+            "answer": [
+              "P",
+              "P2",
+              "P3"
+            ]
+          }
+        ]
+      },
+      "archive": {
+        "determines": false,
+        "exact_safe": 0,
+        "ambiguous": 448,
+        "forced_choice_ceiling": 224,
+        "witness": [
+          {
+            "world": "000000100",
+            "answer": [
+              "P",
+              "P3"
+            ]
+          },
+          {
+            "world": "000001000",
+            "answer": [
+              "P",
+              "P2",
+              "P3"
+            ]
+          }
+        ]
+      },
+      "full": {
+        "determines": true,
+        "exact_safe": 448,
+        "ambiguous": 0,
+        "forced_choice_ceiling": 448,
+        "witness": null
+      },
+      "development_block_count": 2,
+      "minimum_full_family_block_count": 2,
+      "repair_block_count": 1
+    },
+    "model_at_use": {
+      "development_minima": [
+        []
+      ],
+      "held_out_minima": [
+        [
+          "anchor_map",
+          "generation_map",
+          "model_map"
+        ],
+        [
+          "anchor_map",
+          "generation_map",
+          "declared_models"
+        ]
+      ],
+      "full_family_minima": [
+        [
+          "anchor_map",
+          "generation_map",
+          "model_map"
+        ],
+        [
+          "anchor_map",
+          "generation_map",
+          "declared_models"
+        ]
+      ],
+      "chosen_development": [],
+      "development_greedy": [],
+      "held_out_chosen": {
+        "determines": false,
+        "exact_safe": 0,
+        "ambiguous": 448,
+        "forced_choice_ceiling": 320,
+        "witness": [
+          {
+            "world": "000000100",
+            "answer": "model-A"
+          },
+          {
+            "world": "011000000",
+            "answer": "model-B"
+          }
+        ]
+      },
+      "full_family_chosen": {
+        "determines": false,
+        "exact_safe": 0,
+        "ambiguous": 512,
+        "forced_choice_ceiling": 384,
+        "witness": [
+          {
+            "world": "000000000",
+            "answer": "model-A"
+          },
+          {
+            "world": "011000000",
+            "answer": "model-B"
+          }
+        ]
+      },
+      "repairs_from_development": [
+        [
+          "anchor_map",
+          "generation_map",
+          "model_map"
+        ],
+        [
+          "anchor_map",
+          "generation_map",
+          "declared_models"
+        ]
+      ],
+      "repair_verified_full_family": {
+        "determines": true,
+        "exact_safe": 512,
+        "ambiguous": 0,
+        "forced_choice_ceiling": 512,
+        "witness": null
+      },
+      "privacy_available_minima": [
+        [
+          "anchor_map",
+          "generation_map",
+          "model_map"
+        ],
+        [
+          "anchor_map",
+          "generation_map",
+          "declared_models"
+        ]
+      ],
+      "declaration": {
+        "determines": false,
+        "exact_safe": 224,
+        "ambiguous": 224,
+        "forced_choice_ceiling": 352,
+        "witness": [
+          {
+            "world": "001000100",
+            "answer": "model-A"
+          },
+          {
+            "world": "011000000",
+            "answer": "model-B"
+          }
+        ]
+      },
+      "archive": {
+        "determines": true,
+        "exact_safe": 448,
+        "ambiguous": 0,
+        "forced_choice_ceiling": 448,
+        "witness": null
+      },
+      "full": {
+        "determines": true,
+        "exact_safe": 448,
+        "ambiguous": 0,
+        "forced_choice_ceiling": 448,
+        "witness": null
+      },
+      "development_block_count": 0,
+      "minimum_full_family_block_count": 3,
+      "repair_block_count": 3
+    },
+    "fixity": {
+      "development_minima": [
+        [
+          "payload_bytes"
+        ],
+        [
+          "content_digest"
+        ]
+      ],
+      "held_out_minima": [
+        [
+          "payload_bytes"
+        ],
+        [
+          "content_digest"
+        ]
+      ],
+      "full_family_minima": [
+        [
+          "payload_bytes"
+        ],
+        [
+          "content_digest"
+        ]
+      ],
+      "chosen_development": [
+        "payload_bytes"
+      ],
+      "development_greedy": [
+        "content_digest"
+      ],
+      "held_out_chosen": {
+        "determines": true,
+        "exact_safe": 448,
+        "ambiguous": 0,
+        "forced_choice_ceiling": 448,
+        "witness": null
+      },
+      "full_family_chosen": {
+        "determines": true,
+        "exact_safe": 512,
+        "ambiguous": 0,
+        "forced_choice_ceiling": 512,
+        "witness": null
+      },
+      "repairs_from_development": [
+        []
+      ],
+      "repair_verified_full_family": {
+        "determines": true,
+        "exact_safe": 512,
+        "ambiguous": 0,
+        "forced_choice_ceiling": 512,
+        "witness": null
+      },
+      "privacy_available_minima": [],
+      "declaration": {
+        "determines": false,
+        "exact_safe": 0,
+        "ambiguous": 448,
+        "forced_choice_ceiling": 224,
+        "witness": [
+          {
+            "world": "000000100",
+            "answer": "agrees"
+          },
+          {
+            "world": "000000110",
+            "answer": "differs"
+          }
+        ]
+      },
+      "archive": {
+        "determines": true,
+        "exact_safe": 448,
+        "ambiguous": 0,
+        "forced_choice_ceiling": 448,
+        "witness": null
+      },
+      "full": {
+        "determines": true,
+        "exact_safe": 448,
+        "ambiguous": 0,
+        "forced_choice_ceiling": 448,
+        "witness": null
+      },
+      "development_block_count": 1,
+      "minimum_full_family_block_count": 1,
+      "repair_block_count": 0
+    },
+    "access": {
+      "development_minima": [
+        [
+          "access_catalog"
+        ]
+      ],
+      "held_out_minima": [
+        [
+          "access_catalog"
+        ]
+      ],
+      "full_family_minima": [
+        [
+          "access_catalog"
+        ]
+      ],
+      "chosen_development": [
+        "access_catalog"
+      ],
+      "development_greedy": [
+        "access_catalog"
+      ],
+      "held_out_chosen": {
+        "determines": true,
+        "exact_safe": 448,
+        "ambiguous": 0,
+        "forced_choice_ceiling": 448,
+        "witness": null
+      },
+      "full_family_chosen": {
+        "determines": true,
+        "exact_safe": 512,
+        "ambiguous": 0,
+        "forced_choice_ceiling": 512,
+        "witness": null
+      },
+      "repairs_from_development": [
+        []
+      ],
+      "repair_verified_full_family": {
+        "determines": true,
+        "exact_safe": 512,
+        "ambiguous": 0,
+        "forced_choice_ceiling": 512,
+        "witness": null
+      },
+      "privacy_available_minima": [
+        [
+          "access_catalog"
+        ]
+      ],
+      "declaration": {
+        "determines": false,
+        "exact_safe": 0,
+        "ambiguous": 448,
+        "forced_choice_ceiling": 224,
+        "witness": [
+          {
+            "world": "000000100",
+            "answer": "open"
+          },
+          {
+            "world": "000000101",
+            "answer": "restricted"
+          }
+        ]
+      },
+      "archive": {
+        "determines": true,
+        "exact_safe": 448,
+        "ambiguous": 0,
+        "forced_choice_ceiling": 448,
+        "witness": null
+      },
+      "full": {
+        "determines": true,
+        "exact_safe": 448,
+        "ambiguous": 0,
+        "forced_choice_ceiling": 448,
+        "witness": null
+      },
+      "development_block_count": 1,
+      "minimum_full_family_block_count": 1,
+      "repair_block_count": 0
+    }
+  },
+  "workloads": {
+    "figure": {
+      "queries": [
+        "generation",
+        "adopted",
+        "fixity"
+      ],
+      "minimal_sets": [
+        [
+          "anchor_map",
+          "generation_map",
+          "payload_bytes"
+        ],
+        [
+          "anchor_map",
+          "generation_map",
+          "content_digest"
+        ]
+      ],
+      "minimum_blocks": 3
+    },
+    "literature": {
+      "queries": [
+        "evidence",
+        "review"
+      ],
+      "minimal_sets": [
+        [
+          "anchor_map",
+          "passage_evidence",
+          "review_scope",
+          "review_decision"
+        ]
+      ],
+      "minimum_blocks": 4
+    },
+    "code": {
+      "queries": [
+        "adopted",
+        "generation",
+        "fixity",
+        "review"
+      ],
+      "minimal_sets": [
+        [
+          "anchor_map",
+          "generation_map",
+          "review_scope",
+          "review_decision",
+          "payload_bytes"
+        ],
+        [
+          "anchor_map",
+          "generation_map",
+          "review_scope",
+          "review_decision",
+          "content_digest"
+        ]
+      ],
+      "minimum_blocks": 5
+    },
+    "analysis": {
+      "queries": [
+        "evidence",
+        "review",
+        "correction",
+        "access"
+      ],
+      "minimal_sets": [
+        [
+          "anchor_map",
+          "passage_evidence",
+          "review_scope",
+          "review_decision",
+          "material_roles",
+          "access_catalog"
+        ]
+      ],
+      "minimum_blocks": 6
+    },
+    "all": {
+      "queries": [
+        "generation",
+        "adopted",
+        "evidence",
+        "review",
+        "correction",
+        "model_at_use",
+        "fixity",
+        "access"
+      ],
+      "minimal_sets": [
+        [
+          "anchor_map",
+          "generation_map",
+          "model_map",
+          "passage_evidence",
+          "review_scope",
+          "review_decision",
+          "material_roles",
+          "payload_bytes",
+          "access_catalog"
+        ],
+        [
+          "anchor_map",
+          "generation_map",
+          "declared_models",
+          "passage_evidence",
+          "review_scope",
+          "review_decision",
+          "material_roles",
+          "payload_bytes",
+          "access_catalog"
+        ],
+        [
+          "anchor_map",
+          "generation_map",
+          "model_map",
+          "passage_evidence",
+          "review_scope",
+          "review_decision",
+          "material_roles",
+          "content_digest",
+          "access_catalog"
+        ],
+        [
+          "anchor_map",
+          "generation_map",
+          "declared_models",
+          "passage_evidence",
+          "review_scope",
+          "review_decision",
+          "material_roles",
+          "content_digest",
+          "access_catalog"
+        ]
+      ],
+      "minimum_blocks": 9
+    }
+  },
+  "checks": {
+    "all_subsets_compared_per_family": 2048,
+    "agreement_exact_solvers": true,
+    "repair_minimality_verified": true,
+    "missing_truth_control": {
+      "determines": false,
+      "exact_safe": 0,
+      "ambiguous": 2,
+      "forced_choice_ceiling": 1,
+      "witness": [
+        {
+          "world": "U0",
+          "answer": "true"
+        },
+        {
+          "world": "U1",
+          "answer": "false"
+        }
+      ]
+    },
+    "privacy_blocked_queries": [
+      "evidence",
+      "correction",
+      "fixity"
+    ],
+    "full_record_semantic_replay": 4096
+  }
+}

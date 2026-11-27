@@ -1,0 +1,130 @@
+{
+  "record_dois": {
+    "0.17.0": "10.5281/zenodo.21667684",
+    "0.18.0": "10.5281/zenodo.21836247"
+  },
+  "tag_commit": "5cac5009802107d80a32a01bd08f7d46e48acb05",
+  "last_metrics_commit": "75ff0c3eeb66bc6733dd75ee6958276e980f8f1d",
+  "metrics_generated_utc": "2026-07-28T11:53:18+00:00",
+  "quantities": [
+    {
+      "quantity": "triples",
+      "reported": 3323,
+      "v0.17.0_graph": 3366,
+      "v0.18.0_graph": 3652,
+      "historical_graph": 3323
+    },
+    {
+      "quantity": "sources",
+      "reported": 75,
+      "v0.17.0_graph": 75,
+      "v0.18.0_graph": 90,
+      "historical_graph": 75
+    },
+    {
+      "quantity": "claims",
+      "reported": 8,
+      "v0.17.0_graph": 8,
+      "v0.18.0_graph": 8,
+      "historical_graph": 8
+    }
+  ],
+  "claim_records": [
+    {
+      "claim": "https://noheton.org/f-ai2-r/prov/claim/c1",
+      "generating_activity": [
+        "https://noheton.org/f-ai2-r/prov/activity/s01-bootstrap"
+      ],
+      "attributed_agent": [
+        "https://noheton.org/f-ai2-r/prov/agent/claude-code"
+      ],
+      "verification_state": [
+        "https://noheton.org/f-ai2-r/prov/verification/ai-confirmed"
+      ]
+    },
+    {
+      "claim": "https://noheton.org/f-ai2-r/prov/claim/c2",
+      "generating_activity": [
+        "https://noheton.org/f-ai2-r/prov/activity/s01-bootstrap"
+      ],
+      "attributed_agent": [
+        "https://noheton.org/f-ai2-r/prov/agent/claude-code"
+      ],
+      "verification_state": [
+        "https://noheton.org/f-ai2-r/prov/verification/ai-confirmed"
+      ]
+    },
+    {
+      "claim": "https://noheton.org/f-ai2-r/prov/claim/c3",
+      "generating_activity": [
+        "https://noheton.org/f-ai2-r/prov/activity/s05-literature-sweep"
+      ],
+      "attributed_agent": [
+        "https://noheton.org/f-ai2-r/prov/agent/claude-code"
+      ],
+      "verification_state": [
+        "https://noheton.org/f-ai2-r/prov/verification/ai-confirmed"
+      ]
+    },
+    {
+      "claim": "https://noheton.org/f-ai2-r/prov/claim/c4",
+      "generating_activity": [
+        "https://noheton.org/f-ai2-r/prov/activity/s06-dilution-section"
+      ],
+      "attributed_agent": [
+        "https://noheton.org/f-ai2-r/prov/agent/claude-code"
+      ],
+      "verification_state": [
+        "https://noheton.org/f-ai2-r/prov/verification/ai-confirmed"
+      ]
+    },
+    {
+      "claim": "https://noheton.org/f-ai2-r/prov/claim/c5",
+      "generating_activity": [
+        "https://noheton.org/f-ai2-r/prov/activity/s07-eu-ai-act"
+      ],
+      "attributed_agent": [
+        "https://noheton.org/f-ai2-r/prov/agent/claude-code"
+      ],
+      "verification_state": [
+        "https://noheton.org/f-ai2-r/prov/verification/ai-confirmed"
+      ]
+    },
+    {
+      "claim": "https://noheton.org/f-ai2-r/prov/claim/c6",
+      "generating_activity": [
+        "https://noheton.org/f-ai2-r/prov/activity/s08-paper-scaffolding"
+      ],
+      "attributed_agent": [
+        "https://noheton.org/f-ai2-r/prov/agent/claude-code"
+      ],
+      "verification_state": [
+        "https://noheton.org/f-ai2-r/prov/verification/ai-confirmed"
+      ]
+    },
+    {
+      "claim": "https://noheton.org/f-ai2-r/prov/claim/c7",
+      "generating_activity": [
+        "https://noheton.org/f-ai2-r/prov/activity/s22-vendored-gate"
+      ],
+      "attributed_agent": [
+        "https://noheton.org/f-ai2-r/prov/agent/claude-code"
+      ],
+      "verification_state": [
+        "https://noheton.org/f-ai2-r/prov/verification/ai-confirmed"
+      ]
+    },
+    {
+      "claim": "https://noheton.org/f-ai2-r/prov/claim/c8",
+      "generating_activity": [
+        "https://noheton.org/f-ai2-r/prov/activity/s47-novelty-sweep"
+      ],
+      "attributed_agent": [
+        "https://noheton.org/f-ai2-r/prov/agent/claude-code"
+      ],
+      "verification_state": [
+        "https://noheton.org/f-ai2-r/prov/verification/ai-confirmed"
+      ]
+    }
+  ]
+}

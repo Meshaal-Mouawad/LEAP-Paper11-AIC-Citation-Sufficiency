@@ -1,0 +1,29 @@
+test_ambiguous_selector_rejected (test_profile.ProfileTests.test_ambiguous_selector_rejected) ... ok
+test_closed_dependency_hidden_from_otherwise_open_review (test_profile.ProfileTests.test_closed_dependency_hidden_from_otherwise_open_review) ... ok
+test_current_review_excludes_stale_version (test_profile.ProfileTests.test_current_review_excludes_stale_version) ... ok
+test_cycle_mixing_material_and_context_rejected (test_profile.ProfileTests.test_cycle_mixing_material_and_context_rejected) ... ok
+test_deletion_of_unreferenced_historical_record_rejected (test_profile.ProfileTests.test_deletion_of_unreferenced_historical_record_rejected) ... ok
+test_docx_selector_across_runs (test_profile.ProfileTests.test_docx_selector_across_runs) ... ok
+test_duplicate_identity_rejected_across_types (test_profile.ProfileTests.test_duplicate_identity_rejected_across_types) ... ok
+test_event_identity_stays_distinct_for_equal_bytes (test_profile.ProfileTests.test_event_identity_stays_distinct_for_equal_bytes) ... ok
+test_full_custody_vs_open_export (test_profile.ProfileTests.test_full_custody_vs_open_export) ... ok
+test_future_and_context_only_uses_excluded_from_material_closure (test_profile.ProfileTests.test_future_and_context_only_uses_excluded_from_material_closure) ... ok
+test_integrity_checks_actual_decoded_bytes (test_profile.ProfileTests.test_integrity_checks_actual_decoded_bytes) ... ok
+test_invalid_base64_rejected (test_profile.ProfileTests.test_invalid_base64_rejected) ... ok
+test_later_snapshot_preserves_every_historical_record (test_profile.ProfileTests.test_later_snapshot_preserves_every_historical_record) ... ok
+test_manuscript_hash_and_unique_selector (test_profile.ProfileTests.test_manuscript_hash_and_unique_selector) ... ok
+test_missing_open_bytes_rejected (test_profile.ProfileTests.test_missing_open_bytes_rejected) ... ok
+test_mixed_agent_dependencies (test_profile.ProfileTests.test_mixed_agent_dependencies) ... ok
+test_multiple_roles_for_same_edge_rejected (test_profile.ProfileTests.test_multiple_roles_for_same_edge_rejected) ... ok
+test_resolution_isolation (test_profile.ProfileTests.test_resolution_isolation) ... ok
+test_same_generation_can_have_multiple_cited_versions (test_profile.ProfileTests.test_same_generation_can_have_multiple_cited_versions) ... ok
+test_schema_is_valid_draft2020_12 (test_profile.ProfileTests.test_schema_is_valid_draft2020_12) ... ok
+test_support_points_to_specific_use_and_source_selector (test_profile.ProfileTests.test_support_points_to_specific_use_and_source_selector) ... ok
+test_unknown_fields_fail_closed (test_profile.ProfileTests.test_unknown_fields_fail_closed) ... ok
+test_unresolved_dependency_rejected (test_profile.ProfileTests.test_unresolved_dependency_rejected) ... ok
+test_unsupported_provider_attestation_rejected (test_profile.ProfileTests.test_unsupported_provider_attestation_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 24 tests in 0.092s
+
+OK

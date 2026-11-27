@@ -1,0 +1,2 @@
+-r ../profile/requirements.txt
+rdflib==7.1.4

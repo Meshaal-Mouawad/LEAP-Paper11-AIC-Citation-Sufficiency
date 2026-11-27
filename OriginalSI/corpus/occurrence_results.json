@@ -1,0 +1,93 @@
+{
+  "n_occurrences": 636,
+  "n_papers_with_citations": 84,
+  "n_topics": 42,
+  "fabrication_codings": {
+    "0": 441,
+    "1": 195
+  },
+  "by_model": {
+    "3.5": {
+      "occurrences": 222,
+      "coded_fabricated": 121
+    },
+    "4": {
+      "occurrences": 414,
+      "coded_fabricated": 74
+    }
+  },
+  "keys": {
+    "model": {
+      "distinct_keys": 2,
+      "uniquely_recovered_occurrences": 0,
+      "ambiguous_occurrences": 636,
+      "collision_groups": 2,
+      "largest_candidate_set": 414,
+      "mixed_fabrication_groups": 2,
+      "occurrences_in_mixed_fabrication_groups": 636
+    },
+    "topic": {
+      "distinct_keys": 42,
+      "uniquely_recovered_occurrences": 0,
+      "ambiguous_occurrences": 636,
+      "collision_groups": 42,
+      "largest_candidate_set": 22,
+      "mixed_fabrication_groups": 40,
+      "occurrences_in_mixed_fabrication_groups": 608
+    },
+    "model_topic": {
+      "distinct_keys": 84,
+      "uniquely_recovered_occurrences": 0,
+      "ambiguous_occurrences": 636,
+      "collision_groups": 84,
+      "largest_candidate_set": 17,
+      "mixed_fabrication_groups": 58,
+      "occurrences_in_mixed_fabrication_groups": 459
+    },
+    "citation_number": {
+      "distinct_keys": 418,
+      "uniquely_recovered_occurrences": 200,
+      "ambiguous_occurrences": 436,
+      "collision_groups": 218,
+      "largest_candidate_set": 2,
+      "mixed_fabrication_groups": 120,
+      "occurrences_in_mixed_fabrication_groups": 240
+    },
+    "raw_string": {
+      "distinct_keys": 636,
+      "uniquely_recovered_occurrences": 636,
+      "ambiguous_occurrences": 0,
+      "collision_groups": 0,
+      "largest_candidate_set": 1,
+      "mixed_fabrication_groups": 0,
+      "occurrences_in_mixed_fabrication_groups": 0
+    },
+    "folded_string": {
+      "distinct_keys": 632,
+      "uniquely_recovered_occurrences": 628,
+      "ambiguous_occurrences": 8,
+      "collision_groups": 4,
+      "largest_candidate_set": 2,
+      "mixed_fabrication_groups": 0,
+      "occurrences_in_mixed_fabrication_groups": 0
+    },
+    "model_plus_raw_string": {
+      "distinct_keys": 636,
+      "uniquely_recovered_occurrences": 636,
+      "ambiguous_occurrences": 0,
+      "collision_groups": 0,
+      "largest_candidate_set": 1,
+      "mixed_fabrication_groups": 0,
+      "occurrences_in_mixed_fabrication_groups": 0
+    },
+    "model_topic_citation_number": {
+      "distinct_keys": 636,
+      "uniquely_recovered_occurrences": 636,
+      "ambiguous_occurrences": 0,
+      "collision_groups": 0,
+      "largest_candidate_set": 1,
+      "mixed_fabrication_groups": 0,
+      "occurrences_in_mixed_fabrication_groups": 0
+    }
+  }
+}

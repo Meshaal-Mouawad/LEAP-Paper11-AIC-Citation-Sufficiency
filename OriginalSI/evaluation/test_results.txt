@@ -1,0 +1,17 @@
+test_affect_requires_material_path (test_evaluation.EvaluationChecks.test_affect_requires_material_path) ... ok
+test_all_declared_worlds_are_distinct (test_evaluation.EvaluationChecks.test_all_declared_worlds_are_distinct) ... ok
+test_archive_collision_members (test_evaluation.EvaluationChecks.test_archive_collision_members) ... ok
+test_census_preserves_known_margins (test_evaluation.EvaluationChecks.test_census_preserves_known_margins) ... ok
+test_distinct_versions_of_one_event_can_have_distinct_dependencies (test_evaluation.EvaluationChecks.test_distinct_versions_of_one_event_can_have_distinct_dependencies) ... ok
+test_evidence_swap_preserves_each_article_versions_declaration (test_evaluation.EvaluationChecks.test_evidence_swap_preserves_each_article_versions_declaration) ... ok
+test_independent_roots_with_same_bytes_are_not_merged (test_evaluation.EvaluationChecks.test_independent_roots_with_same_bytes_are_not_merged) ... ok
+test_outputs_are_correct_or_abstain (test_evaluation.EvaluationChecks.test_outputs_are_correct_or_abstain) ... ok
+test_pair_answers_always_differ (test_evaluation.EvaluationChecks.test_pair_answers_always_differ) ... ok
+test_published_outputs_reproduce_byte_for_byte (test_evaluation.EvaluationChecks.test_published_outputs_reproduce_byte_for_byte) ... ok
+test_restore_only_targeted_bindings (test_evaluation.EvaluationChecks.test_restore_only_targeted_bindings) ... ok
+test_reversing_graph_node_order_does_not_change_results (test_evaluation.EvaluationChecks.test_reversing_graph_node_order_does_not_change_results) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.407s
+
+OK

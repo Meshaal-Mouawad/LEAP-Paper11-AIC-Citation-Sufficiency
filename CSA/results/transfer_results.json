@@ -1,0 +1,112 @@
+{
+  "generation": {
+    "frozen_development_lookup": {
+      "exact": 192,
+      "wrong": 256
+    },
+    "wrong_examples": [
+      {
+        "world": "010000000",
+        "predicted": 0,
+        "actual": 1
+      },
+      {
+        "world": "010000001",
+        "predicted": 0,
+        "actual": 1
+      }
+    ]
+  },
+  "adopted": {
+    "frozen_development_lookup": {
+      "exact": 448
+    },
+    "wrong_examples": []
+  },
+  "evidence": {
+    "frozen_development_lookup": {
+      "exact": 448
+    },
+    "wrong_examples": []
+  },
+  "review": {
+    "frozen_development_lookup": {
+      "exact": 192,
+      "wrong": 256
+    },
+    "wrong_examples": [
+      {
+        "world": "000001000",
+        "predicted": "supported",
+        "actual": "challenged"
+      },
+      {
+        "world": "000001001",
+        "predicted": "supported",
+        "actual": "challenged"
+      }
+    ]
+  },
+  "correction": {
+    "frozen_development_lookup": {
+      "wrong": 256,
+      "exact": 192
+    },
+    "wrong_examples": [
+      {
+        "world": "000000100",
+        "predicted": [
+          "P",
+          "P2",
+          "P3"
+        ],
+        "actual": [
+          "P",
+          "P3"
+        ]
+      },
+      {
+        "world": "000000101",
+        "predicted": [
+          "P",
+          "P2",
+          "P3"
+        ],
+        "actual": [
+          "P",
+          "P3"
+        ]
+      }
+    ]
+  },
+  "model_at_use": {
+    "frozen_development_lookup": {
+      "exact": 320,
+      "wrong": 128
+    },
+    "wrong_examples": [
+      {
+        "world": "011000000",
+        "predicted": "model-A",
+        "actual": "model-B"
+      },
+      {
+        "world": "011000001",
+        "predicted": "model-A",
+        "actual": "model-B"
+      }
+    ]
+  },
+  "fixity": {
+    "frozen_development_lookup": {
+      "exact": 448
+    },
+    "wrong_examples": []
+  },
+  "access": {
+    "frozen_development_lookup": {
+      "exact": 448
+    },
+    "wrong_examples": []
+  }
+}
